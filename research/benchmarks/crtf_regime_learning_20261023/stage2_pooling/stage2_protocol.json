@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-10-23",
+  "tensor_sha256": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "method": "geographic centroid Ward; 7-nearest-neighbor connectivity",
+  "geometry_policy": "static lat/long ONLY; no future CVLI features",
+  "geometry_warning": "coordinate graph connectivity does not prove official polygon contiguity",
+  "scales": [
+    121,
+    60,
+    35,
+    20,
+    12
+  ],
+  "random_controls": [
+    "random_12",
+    "random_20"
+  ],
+  "real_cutoffs": [
+    "2023-12-31",
+    "2024-06-30",
+    "2024-12-31",
+    "2025-06-30",
+    "2025-12-31",
+    "2026-08-31"
+  ],
+  "simulation_exposure": "actual daily city CVLI 2025-08..2025-12",
+  "simulation_baseline": "node shares estimated from preceding 150d, smoothed Jeffreys",
+  "simulation_intervention_day": 75,
+  "simulation_target_sampling": "4 share quantiles [10%,35%,65%,90%] fixed ex ante",
+  "simulation_replicates": 12,
+  "synthetic": true,
+  "null_global_false_alarm": "BH-FDR and Bonferroni within partitions, all units",
+  "non_null_power": "exact target state plus Bonferroni / unit count",
+  "caution": "not a supervised predictor, no holdout test of intervention effects",
+  "production_untouched": true,
+  "no_commit": true,
+  "no_neighborhood_names_or_person_data_exported": true
+}

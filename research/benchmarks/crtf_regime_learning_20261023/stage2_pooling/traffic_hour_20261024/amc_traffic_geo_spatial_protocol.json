@@ -1,0 +1,58 @@
+{
+  "traffic_sha256": "e7494480c7baed2aaca9aaacb78749deefd9586be92f22924d0cf6e624632ceb",
+  "sensor_count_total": 759,
+  "sensor_count_bad_coordinates": 1,
+  "sensor_count_within_3km_of_centroid": 759,
+  "site_annual_matched_rows": 18245,
+  "method": "sensor volume YoY excess normalized within month, grouped by nearest neighborhood centroid",
+  "spatial_groups": [
+    20,
+    35
+  ],
+  "geolocation_caveat": "centroid nearest matching is an approximation, not polygon geocoding",
+  "source_period": "AMC 2017-01 through 2025-06; missing 2023-01",
+  "crime_period": "monthly CVLI counts from frozen corrected tensor",
+  "feature_timing": "traffic at month M-1 compared same sensor M-13; crimes prior 365d",
+  "output": "next-month conditional distribution over territories, not CVLI total",
+  "beta_selected": "from 2023-24 only, 2025 Jan-Jun no refit",
+  "vmd_warning": "VMD is traffic volume, not speed or congestion",
+  "zero_imputation": "when fewer than 2 cameras a group has zero excess vs city, never a zero vehicle count",
+  "coverage_warning": "matched sensor coverage changes over time; no causal claim",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true,
+  "results": [
+    {
+      "scale": 20,
+      "train_months": 22,
+      "test_months": 6,
+      "beta_from_2023_2024": -1.0,
+      "mean_train_nll_best": 2.8110812311531883,
+      "mean_train_nll_no_traffic": 2.8122058260954876,
+      "test_nll_with_traffic": 2.7944551065747345,
+      "test_nll_without_traffic": 2.7978292943665295,
+      "test_nll_past120": 2.838257906322454,
+      "mean_test_nll_gain": 0.003374187791794029,
+      "test_months_traffic_better": 6,
+      "test_months_traffic_worse": 0,
+      "mean_test_covered_sites": 201.0,
+      "mean_test_covered_regions": 15.5
+    },
+    {
+      "scale": 35,
+      "train_months": 22,
+      "test_months": 6,
+      "beta_from_2023_2024": -0.5,
+      "mean_train_nll_best": 3.4003249287856447,
+      "mean_train_nll_no_traffic": 3.40070536273778,
+      "test_nll_with_traffic": 3.365522782603773,
+      "test_nll_without_traffic": 3.366942005040015,
+      "test_nll_past120": 3.430899180041166,
+      "mean_test_nll_gain": 0.0014192224362414851,
+      "test_months_traffic_better": 5,
+      "test_months_traffic_worse": 1,
+      "mean_test_covered_sites": 199.0,
+      "mean_test_covered_regions": 22.5
+    }
+  ]
+}

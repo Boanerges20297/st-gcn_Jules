@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-24",
+  "data": "corrected CVLI tensor, SHA256 checked in run_pooling",
+  "test": "multivariate hypergeometric conditional randomization of year assignment with unequal year totals",
+  "pairs": [
+    [
+      2022,
+      2023
+    ],
+    [
+      2023,
+      2024
+    ],
+    [
+      2024,
+      2025
+    ],
+    [
+      2025,
+      2026
+    ]
+  ],
+  "period": "Jan-Aug each year, only 8 fully observed months",
+  "scales": [
+    121,
+    60,
+    35,
+    20,
+    12
+  ],
+  "replicates": 5000,
+  "multiplicity": "BH FDR across 4 year-pairs and 5 geographic resolutions, exploratory",
+  "criticism": "Year-label exchangeability assumes common stable spatial allocation under null; no causal conclusion",
+  "data_quality": "2026 local total 199 vs publicly reported 193; 2025 local 522 vs official 524, exact record reconciliation pending",
+  "effect_interpretation": "total variation between spatial fractions of lethality; not probability of offender movement",
+  "not_forecast": "requires full 2025 and 2026 outcomes, is an ex-post diagnostic",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

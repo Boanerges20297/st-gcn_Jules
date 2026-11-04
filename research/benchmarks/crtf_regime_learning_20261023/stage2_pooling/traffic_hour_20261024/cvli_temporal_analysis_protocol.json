@@ -1,0 +1,27 @@
+{
+  "source_sha256": "9416f1b709e27739f700daa613cc2219f2ed90362c8b947059b8b683bbc07df1",
+  "fortaleza_cvli_2022_2025": 3182,
+  "fortaleza_cvli_2026_jan_aug": 201,
+  "bad_timestamps": 0,
+  "years_included": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "hour6_change_by_year_chi2": 12.985788397590296,
+  "hour6_change_by_year_p": 0.16325037726603797,
+  "hour6_change_by_year_cramers_v": 0.036882762827037924,
+  "weekday_exposure_adjusted_weekend_vs_weekday_daily_rate_ratio": 1.2166945158382376,
+  "weekend_rate_ratio_approx_ci95": [
+    1.1298853233459054,
+    1.3101732665109123
+  ],
+  "weekend_rate_exposure_chi2_p": 1.9735542818451072e-07,
+  "weekend_hour6_interaction_p": 0.00010900818200608838,
+  "hour_quality_note": "Times may be rounded and have 59-second endpoints. Six-hour blocks improve robustness but do not eliminate potential timestamp imputation.",
+  "traffic_notice": "No hourly traffic measurements in official AMC monthly VMD dataset: hour-of-day causality or correlation with traffic cannot be tested from VMD.",
+  "outcome_severity": "record-level CVLI, not cross-validated time of death or identity of offenders",
+  "no_deploy": true,
+  "no_commit": true
+}

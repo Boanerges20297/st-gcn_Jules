@@ -1,0 +1,25 @@
+{
+  "task": "continuous 60d future deviation after a 30d lead buffer",
+  "holdout_year": 2025,
+  "train_years": [
+    2023,
+    2024
+  ],
+  "regression_hyperparam_selected_on_year": 2024,
+  "final_training_data": "2023+2024",
+  "data": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "STGAT_weights_frozen": true,
+  "model_score_provenance": "out-of-time fold ST-GAT scratch checkpoints; fixed Poisson",
+  "features": "ONLY past history and frozen model scores as of issue date",
+  "future_target": "log of future 60d share vs prior 120d territorial share, clipped +/-3",
+  "hard_target_only_for_diagnostic": "20 percent with 61 consecutive future 30d windows and >=2 CVLI in each 30d confirmation window",
+  "historical_years_explored": "2025 is not pristine holdout for the overall CRTF research program",
+  "training_model": "ridge regression head; no full STGAT retrain",
+  "alpha_selected": 100.0,
+  "simple_baseline_alpha": 0.1,
+  "n_rows": 1260,
+  "holdout_rows": 420,
+  "holdout_hard_episodes": 7,
+  "do_not_operationalize": true,
+  "no_git_commit_or_push": true
+}

@@ -1,0 +1,15 @@
+{
+  "test": "real centroid-distance neighbor diffusion vs permuted relabeled graph",
+  "candidate": "0.15 fixed spatial diffusion from momentum 80/.65",
+  "negative_control": "256 SAME topology / edge weights relabeled across 121 neighborhoods",
+  "shuffles_global": "same 256 permutations applied to all issues",
+  "prior_hypothesis": "real geographic neighbors should add value beyond arbitrary smoothing",
+  "cutoffs": "four disjoint 2025 future60 and three disjoint 2026 future60",
+  "data": "121-bairro corrected Fortaleza CVLI tensor",
+  "outcome": "next 60d positive change in citywide territorial share, not an offender trajectory",
+  "small_samples": "4+3 time periods already explored, empirical percentiles exploratory, not confirmatory p-values",
+  "no_future_features": true,
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

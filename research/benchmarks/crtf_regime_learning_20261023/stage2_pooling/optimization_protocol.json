@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-23",
+  "source_sha256": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "no_fixed_percent_threshold": true,
+  "injected_effect_ratios_up": "log-uniform 1.15 to 3.25",
+  "injected_effect_ratios_down": "log-uniform 0.30 to 0.87",
+  "classification_targets": "sustained step or ramp; negate stable, pulse, temporary return",
+  "false_alarm_budgets_per_territory_issue": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "objective": "maximize sensitivity minus 4x false positive rate",
+  "selection": "2024 synthetic calibration only; 2025 & 2026 synthetic heldout",
+  "caution": "injected events are NOT actual regime history; chosen scales are exploratory",
+  "dates": {
+    "calibration_2024": "2024-10-01",
+    "holdout_2025": "2025-10-01",
+    "holdout_2026": "2026-08-31"
+  },
+  "reps_per_case_and_quantile": 12,
+  "partitions": [
+    "geo_121",
+    "geo_60",
+    "geo_35",
+    "geo_20",
+    "geo_12",
+    "random_12",
+    "random_20"
+  ],
+  "T_windows": [
+    90,
+    150,
+    240
+  ],
+  "min_split_candidates": [
+    21,
+    35,
+    50
+  ],
+  "modes": [
+    "change_evidence",
+    "persisted_change",
+    "recent_shift"
+  ],
+  "no_commit": true,
+  "no_push": true,
+  "main_model_or_production_unchanged": true
+}

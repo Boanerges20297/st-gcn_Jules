@@ -720,3 +720,71 @@ Este arquivo registra a performance das predições do sistema (Champion + Chall
 | INTERIOR  |      9       |     4      | 40.0% | 20.0% | 44.4%  | 44.4%  |   ✅    |
 
 ---
+
+<!-- validation-session: merge_new_data|2026-10-07|2026-10-20|Poisson Ranker Estadual -->
+
+### 🔄 Sessão de Validação: 2026-10-22 14:57
+**Período Gabarito:** 2026-10-07 a 2026-10-20
+
+**Origem:** merge_new_data
+
+**Arquitetura:** Poisson Ranker Estadual
+
+| Região    | N_CVLI Bruto | Hits Bruto | P@10  |  P@20 |  R@10  |  R@20  | Status |
+|:----------|:------------:|:----------:|:-----:|:-----:|:------:|:------:|:------:|
+| FORTALEZA |      6       |     2      | 20.0% | 10.0% | 33.3%  | 33.3%  |   ⚠️   |
+| RMF       |      3       |     3      | 30.0% | 15.0% | 100.0% | 100.0% |   ⚠️   |
+| INTERIOR  |      2       |     2      | 20.0% | 10.0% | 100.0% | 100.0% |   ⚠️   |
+
+---
+
+<!-- validation-session: startup|2026-09-21|2026-10-20|Híbrido Poisson 80% + ST-GAT v5 20% -->
+
+### 🔄 Sessão de Validação: 2026-10-22 15:05
+**Período Gabarito:** 2026-09-21 a 2026-10-20
+
+**Origem:** startup
+
+**Arquitetura:** Híbrido Poisson 80% + ST-GAT v5 20%
+
+| Região    | N_CVLI Bruto | Hits Bruto | P@10  |  P@20 |  R@10  |  R@20  | Status |
+|:----------|:------------:|:----------:|:-----:|:-----:|:------:|:------:|:------:|
+| FORTALEZA |      9       |     4      | 40.0% | 20.0% | 44.4%  | 44.4%  |   ✅    |
+| RMF       |      4       |     3      | 30.0% | 20.0% | 75.0%  | 100.0% |   ⚠️   |
+| INTERIOR  |      5       |     2      | 20.0% | 15.0% | 40.0%  | 60.0%  |   ⚠️   |
+
+---
+
+<!-- validation-session: merge_new_data|2026-10-22|2026-11-03|Poisson Ranker Estadual -->
+
+### 🔄 Sessão de Validação: 2026-11-04 15:17
+**Período Gabarito:** 2026-10-22 a 2026-11-03
+
+**Origem:** merge_new_data
+
+**Arquitetura:** Poisson Ranker Estadual
+
+| Região    | N_CVLI Bruto | Hits Bruto | P@10  |  P@20 |  R@10  |  R@20  | Status |
+|:----------|:------------:|:----------:|:-----:|:-----:|:------:|:------:|:------:|
+| FORTALEZA |      3       |     2      | 20.0% | 10.0% | 66.7%  | 66.7%  |   ⚠️   |
+| RMF       |      1       |     1      | 10.0% | 5.0%  | 100.0% | 100.0% |   🚨    |
+| INTERIOR  |      3       |     2      | 20.0% | 10.0% | 66.7%  | 66.7%  |   ⚠️   |
+
+---
+
+<!-- validation-session: startup|2026-10-05|2026-11-03|Híbrido Poisson 80% + ST-GAT v5 20% -->
+
+### 🔄 Sessão de Validação: 2026-11-04 15:18
+**Período Gabarito:** 2026-10-05 a 2026-11-03
+
+**Origem:** startup
+
+**Arquitetura:** Híbrido Poisson 80% + ST-GAT v5 20%
+
+| Região    | N_CVLI Bruto | Hits Bruto | P@10  |  P@20 |  R@10  |  R@20  | Status |
+|:----------|:------------:|:----------:|:-----:|:-----:|:------:|:------:|:------:|
+| FORTALEZA |      9       |     4      | 40.0% | 25.0% | 44.4%  | 55.6%  |   ✅    |
+| RMF       |      4       |     3      | 30.0% | 20.0% | 75.0%  | 100.0% |   ⚠️   |
+| INTERIOR  |      6       |     3      | 30.0% | 15.0% | 50.0%  | 50.0%  |   ⚠️   |
+
+---

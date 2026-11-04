@@ -1,0 +1,21 @@
+{
+  "source": "corrected CVLI tensor, SHA256 enforced by run_pooling.load_data",
+  "counterfactual": "city-conditional stationary neighborhood shares",
+  "counterfactual_prior": "245d baseline t-365..t-121, .5 smoothing per unit",
+  "n_simulations_per_cutoff_and_scale": 2000,
+  "test_sizes": [
+    121,
+    35,
+    20
+  ],
+  "geographic_polygon_warning": "clusters use centroid adjacency, not strict polygon contiguity",
+  "windows": "past60 t-120..t-61 versus future60 t+30..t+89",
+  "simulation_preserves": "observed total CVLI in each 60-day window",
+  "no_future_features": true,
+  "multiple_looks_warning": "21 dates overlap across months; no familywise significance reported",
+  "hypothesis_warning": "TV/centroid change cannot identify movement of perpetrators",
+  "synthetic_null_warning": "one stationary q conditioned on 245d history is a simplified reference",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

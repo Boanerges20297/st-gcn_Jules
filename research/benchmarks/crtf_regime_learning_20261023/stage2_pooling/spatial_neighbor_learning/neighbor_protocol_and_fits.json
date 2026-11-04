@@ -1,0 +1,101 @@
+{
+  "date": "2026-10-24",
+  "research_only": true,
+  "hypothesis": "adjacent territorial risk-share acceleration adds info about future geographic CVLI allocation",
+  "input": "historical 365d prior, recent30 vs last120 local and centroid neighbor scores",
+  "label": "conditional 60d CVLI spatial distribution, from t+30 to t+89",
+  "training": "2023 only for 2024; 2023+24 only for 2025/26",
+  "shared_weights": "global low-dimensional coefficients, not per-neighborhood trained parameters",
+  "ridge_strength": 0.025,
+  "permutation_negative_control": "fixed random permutation of neighborhood acceleration before neighbor average",
+  "no_stgat_trained": true,
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true,
+  "cautions": [
+    "all month issue windows overlap",
+    "2025 and 2026 previously explored for CRTF hypotheses",
+    "centroid neighborhoods not administrative borders",
+    "unmeasured factors can explain spatial shift; no claim of offender movement"
+  ],
+  "models_fit2023": {
+    "local_only": {
+      "variant": "local_only",
+      "coefficients": [
+        0.06859836251732414
+      ],
+      "objective_train": 4.46605897834208,
+      "n_train_issues": 7,
+      "fit_success": true
+    },
+    "neighbors_only": {
+      "variant": "neighbors_only",
+      "coefficients": [
+        -0.09341695925680274
+      ],
+      "objective_train": 4.467345701469318,
+      "n_train_issues": 7,
+      "fit_success": true
+    },
+    "local_plus_neighbors": {
+      "variant": "local_plus_neighbors",
+      "coefficients": [
+        0.07541723489479217,
+        -0.11172924252392165
+      ],
+      "objective_train": 4.464618795572805,
+      "n_train_issues": 7,
+      "fit_success": true
+    },
+    "local_plus_shuffled_neighbors": {
+      "variant": "local_plus_shuffled_neighbors",
+      "coefficients": [
+        0.06934101971374196,
+        0.028629585270031538
+      ],
+      "objective_train": 4.465979607262718,
+      "n_train_issues": 7,
+      "fit_success": true
+    }
+  },
+  "models_fit2023_2024": {
+    "local_only": {
+      "variant": "local_only",
+      "coefficients": [
+        0.06815914873463991
+      ],
+      "objective_train": 4.40564184360322,
+      "n_train_issues": 14,
+      "fit_success": true
+    },
+    "neighbors_only": {
+      "variant": "neighbors_only",
+      "coefficients": [
+        0.036199549509979924
+      ],
+      "objective_train": 4.40772565249072,
+      "n_train_issues": 14,
+      "fit_success": true
+    },
+    "local_plus_neighbors": {
+      "variant": "local_plus_neighbors",
+      "coefficients": [
+        0.06693030638513077,
+        0.01600510512558115
+      ],
+      "objective_train": 4.405611457918827,
+      "n_train_issues": 14,
+      "fit_success": true
+    },
+    "local_plus_shuffled_neighbors": {
+      "variant": "local_plus_shuffled_neighbors",
+      "coefficients": [
+        0.06830025569975083,
+        0.06484047829015617
+      ],
+      "objective_train": 4.405218940480286,
+      "n_train_issues": 14,
+      "fit_success": true
+    }
+  }
+}

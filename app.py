@@ -215,6 +215,22 @@ def classify_exogenous_event(event: dict):
         str(event.get('raw_text') or ''),
     ]).upper()
     base_suppression = bool(event.get('is_suppression', False))
+    event_class = str(event.get('event_class') or '').strip().lower()
+    explicit_classes = {
+        'conflict': (True, False, False, 'conflict'),
+        'qualified_suppression': (False, True, True, 'qualified_suppression'),
+        'administrative_police': (False, False, False, 'administrative_police'),
+        'neutral': (False, False, False, 'neutral'),
+    }
+    if event_class in explicit_classes:
+        is_conflict, is_suppression, is_qualified, signal_class = explicit_classes[event_class]
+        return {
+            'is_conflict': is_conflict,
+            'is_suppression': is_suppression,
+            'is_qualified_suppression': is_qualified,
+            'signal_class': signal_class,
+        }
+
     is_conflict = any(keyword in text for keyword in CONFLICT_EVENT_KEYWORDS)
     has_qualified_signal = any(keyword in text for keyword in QUALIFIED_SUPPRESSION_KEYWORDS)
     has_admin_signal = any(keyword in text for keyword in ADMIN_POLICE_KEYWORDS)
@@ -3150,7 +3166,7 @@ def simulate_risk():
                 
                 if name_norm not in temp_shocks:
                     temp_shocks[name_norm] = {
-                        'intensity': 0.0,
+                        'conflict_intensity': 0.0,
                         'suppression_intensity': 0.0,
                         'is_critical': not is_supp,
                         'is_suppression': is_supp
@@ -3163,10 +3179,10 @@ def simulate_risk():
                     if temp_shocks[name_norm]['suppression_intensity'] > 1.0:
                         temp_shocks[name_norm]['suppression_intensity'] = 1.0
                 else:
-                    temp_shocks[name_norm]['intensity'] += intensity_per_point
+                    temp_shocks[name_norm]['conflict_intensity'] += intensity_per_point
                     # Cap de 1.0 (100%) para evitar valores irreais
-                    if temp_shocks[name_norm]['intensity'] > 1.0:
-                        temp_shocks[name_norm]['intensity'] = 1.0
+                    if temp_shocks[name_norm]['conflict_intensity'] > 1.0:
+                        temp_shocks[name_norm]['conflict_intensity'] = 1.0
                     
             except Exception as e:
                 print(f"Erro ao processar ponto de simulação {pt}: {e}")
@@ -4231,7 +4247,7 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
 
 @app.route('/api/exogenous/parse', methods=['POST'])
 def parse_exogenous():
-    """Parse raw CIOPS-like text into structured events using llm_service.process_exogenous_text
+    """Parse raw event text locally; optional LLM enrichment is disabled by default.
     Expects JSON: { text: '...raw lines...' }
     Returns: { points: [ {bairro, municipio, resumo, ...}, ... ] }
     """
@@ -4246,9 +4262,9 @@ def parse_exogenous():
         except Exception as e:
             # Friendly JSON response that frontend can render in a user-facing modal
             friendly = {
-                'error': 'llm_service_unavailable',
-                'title': 'Serviço de extração temporariamente indisponível',
-                'message': 'Não foi possível processar automaticamente o texto de origem. Tente novamente em alguns minutos ou entre com os pontos manualmente.',
+                'error': 'event_parser_unavailable',
+                'title': 'Parser de eventos indisponível',
+                'message': 'Não foi possível carregar o parser local de eventos.',
                 'detail': str(e)
             }
             return jsonify(friendly), 503
@@ -4257,7 +4273,7 @@ def parse_exogenous():
             parsed = process_exogenous_text(text)
         except Exception as e:
             friendly = {
-                'error': 'llm_processing_failed',
+                'error': 'event_parse_failed',
                 'title': 'Erro ao processar o texto',
                 'message': 'O servidor encontrou um problema ao tentar interpretar os dados. Tente novamente ou informe o problema ao suporte.',
                 'detail': str(e)
@@ -4265,7 +4281,8 @@ def parse_exogenous():
             return jsonify(friendly), 503
 
         # Return parsed items as 'points' for frontend compatibility
-        return jsonify({'points': parsed, 'count': len(parsed)})
+        parser_mode = 'llm_opt_in' if os.environ.get('EXOGENOUS_LLM_ENRICH') == '1' else 'deterministic'
+        return jsonify({'points': parsed, 'count': len(parsed), 'parser': parser_mode})
     except Exception as e:
         return jsonify({'error': str(e)}), 500
 
@@ -4280,13 +4297,45 @@ def save_exogenous():
         payload = request.get_json(force=True) or {}
         points = payload.get('points') or []
         original = payload.get('original_text', '')
+        structured = bool(payload.get('structured', False))
 
         if not isinstance(points, list) or len(points) == 0:
             return jsonify({'error': 'no_points'}), 400
 
+        if structured:
+            allowed_classes = {'conflict', 'qualified_suppression', 'administrative_police', 'neutral'}
+            allowed_severities = {'HIGH', 'MEDIUM', 'LOW'}
+            for index, event in enumerate(points):
+                if not isinstance(event, dict):
+                    return jsonify({'error': 'invalid_event', 'index': index}), 400
+                required = {
+                    'natureza': event.get('natureza') or event.get('type'),
+                    'descricao': event.get('descricao') or event.get('description'),
+                    'date': event.get('date'),
+                    'area': event.get('bairro') or event.get('municipio'),
+                }
+                missing = [key for key, value in required.items() if not str(value or '').strip()]
+                if missing:
+                    return jsonify({'error': 'missing_fields', 'index': index, 'fields': missing}), 400
+                try:
+                    datetime.fromisoformat(str(event['date']).replace('Z', '+00:00'))
+                except (TypeError, ValueError):
+                    return jsonify({'error': 'invalid_date', 'index': index}), 400
+                if str(event.get('event_class') or '') not in allowed_classes:
+                    return jsonify({'error': 'invalid_event_class', 'index': index}), 400
+                if str(event.get('conflict_severity') or '').upper() not in allowed_severities:
+                    return jsonify({'error': 'invalid_conflict_severity', 'index': index}), 400
+
         # Normalize minimal fields and add ingest metadata
         for p in points:
             if isinstance(p, dict):
+                p['natureza'] = str(p.get('natureza') or p.get('type') or 'OCORRENCIA').strip()
+                p['type'] = str(p.get('type') or p['natureza']).strip()
+                p['descricao'] = str(p.get('descricao') or p.get('description') or p.get('raw_text') or '').strip()
+                p['description'] = str(p.get('description') or p['descricao']).strip()
+                p['bairro'] = str(p.get('bairro') or '').strip()
+                p['municipio'] = str(p.get('municipio') or '').strip()
+                p['conflict_severity'] = str(p.get('conflict_severity') or 'LOW').upper()
                 p.setdefault('ingested_at', datetime.now().strftime('%Y-%m-%d %H:%M:%S'))
                 
                 date_val = p.get('date')
@@ -4360,6 +4409,12 @@ def save_exogenous():
                 # Substituir p pelo novo dicionário ordenado
                 p.clear()
                 p.update(event_data)
+
+                classification = classify_exogenous_event(p)
+                p['is_conflict'] = classification['is_conflict']
+                p['is_suppression'] = classification['is_suppression']
+                p['is_qualified_suppression'] = classification['is_qualified_suppression']
+                p['suppression_class'] = classification['signal_class']
 
         # Save raw parsed to exogenous_events.json
         raw_path = os.path.join(BASE_DIR, 'data', 'exogenous_events.json')

@@ -1,0 +1,42 @@
+{
+  "method": "shuffle group index of traffic anomaly, keep fixed beta from 2023+2024",
+  "null_1": "one static permutation shared across 6 months",
+  "null_2": "independent monthly permutations",
+  "year": "2025-Jan-Jun",
+  "permutations": 2000,
+  "permutation_limitation": "group cameras uneven, months only 6, mapping by centroid; not causal significance",
+  "results": [
+    {
+      "scale": 20,
+      "beta": -1.0,
+      "n_2025_months": 6,
+      "mean_nll_gain_actual": 0.003374187791794029,
+      "months_better": 6,
+      "exploratory_month_bootstrap_95": [
+        0.0019253679948068776,
+        0.004986861376995
+      ],
+      "static_site_geo_shuffle_mean_gain": -0.0004341743203661659,
+      "static_site_geo_shuffle_p_greater_equal_actual": 0.053973013493253376,
+      "monthly_random_geo_shuffle_mean_gain": -0.0005326225820173043,
+      "monthly_random_geo_shuffle_p_greater_equal_actual": 0.01999000499750125
+    },
+    {
+      "scale": 35,
+      "beta": -0.5,
+      "n_2025_months": 6,
+      "mean_nll_gain_actual": 0.0014192224362414112,
+      "months_better": 5,
+      "exploratory_month_bootstrap_95": [
+        5.2670284077146095e-06,
+        0.0026306489397916652
+      ],
+      "static_site_geo_shuffle_mean_gain": -0.00014242564432431112,
+      "static_site_geo_shuffle_p_greater_equal_actual": 0.07946026986506746,
+      "monthly_random_geo_shuffle_mean_gain": -0.000123689605887015,
+      "monthly_random_geo_shuffle_p_greater_equal_actual": 0.06146926536731634
+    }
+  ],
+  "no_commit": true,
+  "no_push": true
+}

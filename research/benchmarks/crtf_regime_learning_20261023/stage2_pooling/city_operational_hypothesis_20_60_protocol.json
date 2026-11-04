@@ -1,0 +1,17 @@
+{
+  "hypothesis_source": "Field-operational user hypothesis, not posthoc invented threshold",
+  "threshold_change_abs_pct": 20,
+  "minimum_persistence_calendar_days": 61,
+  "reference": "30-day trailing sum versus same trailing 30-day period one calendar year before",
+  "monthly_crosscheck": "3 or more complete calendar months with same-sign absolute YoY >=20%",
+  "tensor_hash": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "reported_through": "2026-08-31",
+  "n_eligible_daily_observations": 1310,
+  "n_61day_runs": 2,
+  "n_monthly_3period_runs": 2,
+  "limits": "A >=61 day run of overlapping 30-day windows is not 61 independent observations, and does not prove causal structural regime shift.",
+  "next_test": "compare against null historical distribution; then test territorial scales / ST-GAT lead time and alarm precision",
+  "no_future_data_for_detection": "The historical comparison and 30d trailing sum use data <= issue date.",
+  "no_commit": true,
+  "no_push": true
+}

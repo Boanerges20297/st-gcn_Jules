@@ -1,0 +1,17 @@
+{
+  "stage": "robustness check only",
+  "selected_config": {
+    "partition": "geo_12",
+    "window": 600,
+    "min_split": 70,
+    "score_family": "persisted_change"
+  },
+  "geography": "static coordinates, 12 connected centroids groups",
+  "threshold_method": "2026 exposures and historic shares; 1080 negative synthetic curves per share quantile",
+  "threshold_budget": 0.05,
+  "no_effect_pct_threshold": true,
+  "holdout_label_blind": true,
+  "limitations": "Simulation generated from same null family as calibration. Matched threshold can be optimistic. Only synthetic change detection and 4 selected share quantiles.",
+  "no_commit": true,
+  "no_push": true
+}

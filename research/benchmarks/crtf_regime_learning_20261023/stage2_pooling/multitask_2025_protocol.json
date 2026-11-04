@@ -1,0 +1,45 @@
+{
+  "task": "multitask continuous magnitude and longest up/down run duration",
+  "data_sha256": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "temporal_training": {
+    "tune_train": 2023,
+    "tune_validation": 2024,
+    "final_fit": [
+      2023,
+      2024
+    ],
+    "retrospective_test": 2025
+  },
+  "n_train_rows": 840,
+  "n_test_rows": 420,
+  "n_issues_per_year": 7,
+  "pool_size_per_issue": 60,
+  "target_log_magnitude": "future t+30..89 city-normalized share vs past 120d, clipped",
+  "target_run_duration": "longest 20% threshold exceedance in 61 overlapping 30-day future windows t+30..t+90, separately upward/downward, output 0..61 days",
+  "strict_episode": "run61 up/down + >=2 deaths in each distinct future30d block; evaluation only",
+  "strict_2025_cases": 7,
+  "fraction_strict_support_2025": 0.1,
+  "label_noise_warning": "up/down duration counts are NOT 61 independent days; zero-heavy low-count CVLI confounds targets",
+  "network": "frozen ST-GAT checkpoint scores; Ridge experimental multioutput readout only",
+  "historical_2025_holdout_warning": "2025 already explored, no clean confirmatory test",
+  "optimization_objective": "equal-weight mean validation MAE of 3 normalized outputs",
+  "monthly_issue_bootstrap_not_confirmatory": {
+    "magnitude_mae_gain": {
+      "mean": 0.0068596721918835,
+      "95pct_exploratory_month_bootstrap": [
+        0.001606518150548559,
+        0.01190415857433867
+      ]
+    },
+    "mean_streak_day_mae_gain": {
+      "mean": 0.038916426847177936,
+      "95pct_exploratory_month_bootstrap": [
+        -0.06359843974632944,
+        0.14180974371245167
+      ]
+    }
+  },
+  "no_git_commit": true,
+  "no_git_push": true,
+  "no_deploy": true
+}

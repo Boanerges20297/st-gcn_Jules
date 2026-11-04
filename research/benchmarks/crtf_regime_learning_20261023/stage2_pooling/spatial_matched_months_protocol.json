@@ -1,0 +1,11 @@
+{
+  "comparison": "identical Feb-Jun issue months every year",
+  "parameters": "frozen candidates from 2023-24",
+  "forecast_window": "t+30..89, city volume only used for conditional evaluation",
+  "dates_for_2026": "all complete by Aug31 2026, no Sep",
+  "primary_limit": "monthly issues contain strongly overlapping future events",
+  "data_source": "corrected 121-bairro CVLI tensor; checksum enforced in load_data",
+  "no_future_features": true,
+  "no_commit": true,
+  "no_push": true
+}

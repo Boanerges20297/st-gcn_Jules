@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-24",
+  "task": "predict spatial CVLI allocation, not count or offender movement",
+  "tensor": "corrected_cvli_rebuilt_20261022",
+  "city_future_counts": "only in scoring target, never used as model features",
+  "feature": "TV(recent30 share versus previous90 share), fully historic at issue",
+  "gate": "sigmoid(a+b*(historic_instability - train_mean)/train_std)",
+  "adaptive_slope_constraint": "b >= 0 (higher prior instability cannot directly reduce dynamic weight)",
+  "baseline": "long365 365-day historic shares",
+  "dynamic_methods": {
+    "drift": "spatial_drift_g0.15",
+    "diffusion": "spatial_diffuse_g0.15",
+    "reverse_direction_control": "reverse_drift_g0.15"
+  },
+  "alternatives": "static learned mixing coefficient vs adaptive gate, plus reversed-direction placebo",
+  "ridge_slope": 0.01,
+  "training_2024_backtest": "fit on 2023 only",
+  "training_for_2025_2026": "fit on 2023+2024 only, never 2025 or 2026",
+  "data_as_of": "2026-08-31; do not use Sep2026 coverage-divergent data",
+  "month_overlap": "60-day truth windows at monthly issues overlap; exploratory CIs are NOT independent-event significance tests",
+  "not_completely_untouched_holdouts": "2025 and 2026 have already been explored in CRTF, no confirmatory claims",
+  "models_2023_only": [
+    {
+      "variant": "static",
+      "method": "drift",
+      "intercept": -0.877742299963138,
+      "slope": 0.0,
+      "feature_mean_train": 0.33929217291013486,
+      "feature_std_train": 0.024466343856157043,
+      "mean_training_loss": 4.460246661291692,
+      "n_training_issuances": 7,
+      "fit_success": true
+    },
+    {
+      "variant": "adaptive",
+      "method": "drift",
+      "intercept": -0.8788976046088006,
+      "slope": 0.006261307013891278,
+      "feature_mean_train": 0.33929217291013486,
+      "feature_std_train": 0.024466343856157043,
+      "mean_training_loss": 4.460246118886018,
+      "n_training_issuances": 7,
+      "fit_success": true
+    },
+    {
+      "variant": "static",
+      "method": "diffusion",
+      "intercept": -0.9256383463019348,
+      "slope": 0.0,
+      "feature_mean_train": 0.33929217291013486,
+      "feature_std_train": 0.024466343856157043,
+      "mean_training_loss": 4.460939702432536,
+      "n_training_issuances": 7,
+      "fit_success": true
+    },
+    {
+      "variant": "adaptive",
+      "method": "diffusion",
+      "intercept": -0.9291517193271941,
+      "slope": 0.028177892516271473,
+      "feature_mean_train": 0.33929217291013486,
+      "feature_std_train": 0.024466343856157043,
+      "mean_training_loss": 4.460928952789971,
+      "n_training_issuances": 7,
+      "fit_success": true
+    },
+    {
+      "variant": "static",
+      "method": "reverse_direction_control",
+      "intercept": -1.0468031679364407,
+      "slope": 0.0,
+      "feature_mean_train": 0.33929217291013486,
+      "feature_std_train": 0.024466343856157043,
+      "mean_training_loss": 4.461324463051467,
+      "n_training_issuances": 7,
+      "fit_success": true
+    },
+    {
+      "variant": "adaptive",
+      "method": "reverse_direction_control",
+      "intercept": -1.0511161537664693,
+      "slope": 0.06418680547956593,
+      "feature_mean_train": 0.33929217291013486,
+      "feature_std_train": 0.024466343856157043,
+      "mean_training_loss": 4.4612682968082495,
+      "n_training_issuances": 7,
+      "fit_success": true
+    }
+  ],
+  "models_2023_2024": [
+    {
+      "variant": "static",
+      "method": "drift",
+      "intercept": -0.8573198111406558,
+      "slope": 0.0,
+      "feature_mean_train": 0.33619076021983574,
+      "feature_std_train": 0.025689063624622657,
+      "mean_training_loss": 4.39988325734373,
+      "n_training_issuances": 14,
+      "fit_success": true
+    },
+    {
+      "variant": "adaptive",
+      "method": "drift",
+      "intercept": -0.8579056376452169,
+      "slope": 0.09208109382190996,
+      "feature_mean_train": 0.33619076021983574,
+      "feature_std_train": 0.025689063624622657,
+      "mean_training_loss": 4.399764660549632,
+      "n_training_issuances": 14,
+      "fit_success": true
+    },
+    {
+      "variant": "static",
+      "method": "diffusion",
+      "intercept": -0.8882999818017514,
+      "slope": 0.0,
+      "feature_mean_train": 0.33619076021983574,
+      "feature_std_train": 0.025689063624622657,
+      "mean_training_loss": 4.400642140590395,
+      "n_training_issuances": 14,
+      "fit_success": true
+    },
+    {
+      "variant": "adaptive",
+      "method": "diffusion",
+      "intercept": -0.8864173626957342,
+      "slope": 0.10360774900347483,
+      "feature_mean_train": 0.33619076021983574,
+      "feature_std_train": 0.025689063624622657,
+      "mean_training_loss": 4.400495145978385,
+      "n_training_issuances": 14,
+      "fit_success": true
+    },
+    {
+      "variant": "static",
+      "method": "reverse_direction_control",
+      "intercept": -1.0130466779966543,
+      "slope": 0.0,
+      "feature_mean_train": 0.33619076021983574,
+      "feature_std_train": 0.025689063624622657,
+      "mean_training_loss": 4.40138554113494,
+      "n_training_issuances": 14,
+      "fit_success": true
+    },
+    {
+      "variant": "adaptive",
+      "method": "reverse_direction_control",
+      "intercept": -1.0106539514230481,
+      "slope": 0.10814527624205818,
+      "feature_mean_train": 0.33619076021983574,
+      "feature_std_train": 0.025689063624622657,
+      "mean_training_loss": 4.401228775265624,
+      "n_training_issuances": 14,
+      "fit_success": true
+    }
+  ],
+  "no_git_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

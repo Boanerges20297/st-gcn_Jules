@@ -1735,5 +1735,117 @@
         "f1_score": 0.0
       }
     }
+  },
+  {
+    "date": "2026-10-21 00:00:00",
+    "timestamp": "2026-10-22T15:05:30.296788",
+    "global": {
+      "p10": 1.0,
+      "p20": 0.85,
+      "precision": 1.0,
+      "recall": 0.9444,
+      "recall10": 0.5556,
+      "recall20": 0.9444,
+      "active_locations": 18,
+      "total_nodes": 79,
+      "total_events": 41,
+      "assigned_total_events": 41,
+      "unmapped_total_events": 0,
+      "f1_score": 0.9714
+    },
+    "regions": {
+      "fortaleza": {
+        "p10": 0.3,
+        "p20": 0.15,
+        "precision": 0.3,
+        "recall": 1.0,
+        "recall10": 1.0,
+        "recall20": 1.0,
+        "active_locations": 3,
+        "total_nodes": 40,
+        "total_events": 3,
+        "f1_score": 0.0
+      },
+      "rmf": {
+        "p10": 0.7,
+        "p20": 0.3684,
+        "precision": 0.7,
+        "recall": 1.0,
+        "recall10": 1.0,
+        "recall20": 1.0,
+        "active_locations": 7,
+        "total_nodes": 19,
+        "total_events": 13,
+        "f1_score": 0.0
+      },
+      "interior": {
+        "p10": 0.8,
+        "p20": 0.4,
+        "precision": 0.8,
+        "recall": 1.0,
+        "recall10": 1.0,
+        "recall20": 1.0,
+        "active_locations": 8,
+        "total_nodes": 20,
+        "total_events": 25,
+        "f1_score": 0.0
+      }
+    }
+  },
+  {
+    "date": "2026-11-04 00:00:00",
+    "timestamp": "2026-11-04T15:46:54.453105",
+    "global": {
+      "p10": 0.9,
+      "p20": 0.85,
+      "precision": 0.9,
+      "recall": 0.7083,
+      "recall10": 0.375,
+      "recall20": 0.7083,
+      "active_locations": 24,
+      "total_nodes": 79,
+      "total_events": 56,
+      "assigned_total_events": 56,
+      "unmapped_total_events": 0,
+      "f1_score": 0.7927
+    },
+    "regions": {
+      "fortaleza": {
+        "p10": 0.3,
+        "p20": 0.15,
+        "precision": 0.3,
+        "recall": 1.0,
+        "recall10": 1.0,
+        "recall20": 1.0,
+        "active_locations": 3,
+        "total_nodes": 40,
+        "total_events": 3,
+        "f1_score": 0.0
+      },
+      "rmf": {
+        "p10": 0.8,
+        "p20": 0.5263,
+        "precision": 0.8,
+        "recall": 1.0,
+        "recall10": 0.8,
+        "recall20": 1.0,
+        "active_locations": 10,
+        "total_nodes": 19,
+        "total_events": 23,
+        "f1_score": 0.0
+      },
+      "interior": {
+        "p10": 1.0,
+        "p20": 0.55,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall10": 0.9091,
+        "recall20": 1.0,
+        "active_locations": 11,
+        "total_nodes": 20,
+        "total_events": 30,
+        "f1_score": 0.0
+      }
+    }
   }
 ]

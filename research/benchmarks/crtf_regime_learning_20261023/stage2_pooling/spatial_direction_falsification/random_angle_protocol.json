@@ -1,0 +1,30 @@
+{
+  "method": "128 independently oriented simulated neighbor diffusion forecasts per historical issue, preserving momentum and 15% allocation, fixed algorithm",
+  "test_years": [
+    2025,
+    2026
+  ],
+  "2025_months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "2026_months": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "disclosure": "post-hoc exploratory falsification; windows overlap and years previously explored",
+  "p_value_caution": "random orientation percentile only, NOT formal test of all model/target selection",
+  "interpretation": "spatial CVLI allocation, never displacement of perpetrators",
+  "feature_guard": "all predictions only t-365..t-1; direction based on p30 vs p_older90",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

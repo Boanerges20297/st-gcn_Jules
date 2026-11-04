@@ -1,0 +1,18 @@
+{
+  "selection": "calibrate evidence threshold 2024, choose parameters based on 2025, re-calibrate fixed config on 2024+2025, evaluate 2026 unseen",
+  "years": [
+    "calibration_2024",
+    "holdout_2025",
+    "holdout_2026"
+  ],
+  "detection_target": "persistent regime up/down with no fixed percentage",
+  "false_alarm_budgets": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "relative_magnitude": "model score independent of % labels",
+  "limitations": "synthetic scenarios in real municipal exposures; no real rupture ground truth; no deployment",
+  "no_commit": true,
+  "no_push": true
+}

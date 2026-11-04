@@ -1,0 +1,46 @@
+{
+  "run_date": "2026-10-24",
+  "mission": "Learn from past-state spatial reorganization whether to trust longterm persistence, diffusion or direction",
+  "base_dataset": "corrected 121-bairro CVLI tensor, hash checked by run_pooling",
+  "source_model": "spatial_redistribution_forecast, normalized conditional city totals, no ST-GAT",
+  "selection_period": [
+    2023,
+    2024
+  ],
+  "retrospective_later_periods": [
+    2025,
+    2026
+  ],
+  "2026_months": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "future_window": "t+30..t+89 (never a feature)",
+  "state_features": "observed changes between t-120..-61 and t-60..-1 relative to Monte Carlo fixed-geography null from t-365..-121",
+  "null_repeats": 512,
+  "policy": "convex blend of long365 and one spatial alternative, weight from prior-state feature percentile",
+  "selected_best_overall": "fixed_drift_0.25",
+  "best_adaptive": "adaptive_diffuse_past_centroid_null_percentile_0.9",
+  "best_fixed": "fixed_drift_0.25",
+  "target_metric": "negative log-likelihood per future CVLI; lower better",
+  "controls": [
+    "stationary 365d",
+    "fixed mixtures",
+    "reversed drift"
+  ],
+  "important_limitations": [
+    "all prior research has explored 2025 and 2026 before this run",
+    "cutoffs and 60d future windows overlap; dependent evaluations",
+    "simulation null assumes fixed geography and overlooks seasonal movement",
+    "only 14 training cutoffs, extensive policy search may overfit",
+    "relative spatial shares do not predict citywide crime count",
+    "geospatial distribution of recorded CVLI cannot establish offender migration"
+  ],
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true,
+  "production_modified": false
+}

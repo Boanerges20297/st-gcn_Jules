@@ -1,239 +1,235 @@
 {
-  "generated_at": "2026-10-13T16:11:52",
-  "reference_date": "2026-10-09",
+  "generated_at": "2026-11-04T15:46:43",
+  "reference_date": "2026-11-04",
   "window_days": 14,
-  "total_rows": 244,
-  "date_min": "2026-09-26",
-  "date_max": "2026-10-09",
+  "total_rows": 276,
+  "date_min": "2026-10-22",
+  "date_max": "2026-11-04",
   "top_cities": [
     {
       "cidade": "FORTALEZA",
-      "count": 120
+      "count": 121
     },
     {
       "cidade": "SOBRAL",
-      "count": 39
-    },
-    {
-      "cidade": "MARACANAU",
-      "count": 11
-    },
-    {
-      "cidade": "CAUCAIA",
-      "count": 7
+      "count": 31
     },
     {
       "cidade": "JUAZEIRO DO NORTE",
-      "count": 4
+      "count": 17
     },
     {
-      "cidade": "ITAPAJE",
-      "count": 4
+      "cidade": "MARACANAU",
+      "count": 12
     },
     {
-      "cidade": "TIANGUA",
-      "count": 3
+      "cidade": "CAUCAIA",
+      "count": 11
+    },
+    {
+      "cidade": "SAO GONCALO DO AMARANTE",
+      "count": 6
+    },
+    {
+      "cidade": "ITAPIPOCA",
+      "count": 5
     },
     {
       "cidade": "ITAITINGA",
-      "count": 2
+      "count": 5
     },
     {
-      "cidade": "MADALENA",
-      "count": 2
+      "cidade": "TIANGUA",
+      "count": 4
     },
     {
-      "cidade": "TAUA",
-      "count": 2
+      "cidade": "AQUIRAZ",
+      "count": 4
     }
   ],
   "top_bairros_fortaleza": [
     {
-      "bairro": "MESSEJANA",
-      "count": 9
-    },
-    {
-      "bairro": "CENTRO",
-      "count": 9
-    },
-    {
-      "bairro": "JANGURURSSU",
-      "count": 4
+      "bairro": "ALDEOTA",
+      "count": 11
     },
     {
       "bairro": "FATIMA",
-      "count": 4
+      "count": 7
     },
     {
-      "bairro": "MONTESE",
-      "count": 4
+      "bairro": "PASSARE",
+      "count": 6
     },
     {
-      "bairro": "PAUPINA",
-      "count": 3
-    },
-    {
-      "bairro": "ALDEOTA",
-      "count": 3
-    },
-    {
-      "bairro": "CIDADE DOS FUNCIONARIOS",
-      "count": 3
-    },
-    {
-      "bairro": "PARANGABA",
-      "count": 3
-    },
-    {
-      "bairro": "JOSE DE ALENCAR",
-      "count": 3
+      "bairro": "JACARECANGA",
+      "count": 5
     },
     {
       "bairro": "BENFICA",
+      "count": 5
+    },
+    {
+      "bairro": "MONDUBIM",
+      "count": 4
+    },
+    {
+      "bairro": "PRESIDENTE KENNEDY",
+      "count": 4
+    },
+    {
+      "bairro": "CENTRO",
+      "count": 4
+    },
+    {
+      "bairro": "SIQUEIRA",
       "count": 3
     },
     {
-      "bairro": "BELA VISTA",
+      "bairro": "RODOLFO TEOFILO",
       "count": 3
     },
     {
-      "bairro": "PARQUELANDIA",
+      "bairro": "MONTESE",
       "count": 3
     },
     {
-      "bairro": "PEDRAS",
+      "bairro": "JANGURURSSU",
       "count": 2
     },
     {
-      "bairro": "GRANJA PORTUGAL",
+      "bairro": "JOQUEI CLUBE",
+      "count": 2
+    },
+    {
+      "bairro": "JOSE BONIFACIO",
+      "count": 2
+    },
+    {
+      "bairro": "MESSEJANA",
       "count": 2
     }
   ],
   "top_tipos_evento": [
     {
       "tipo_evento": "ROUBO A PESSOA",
-      "count": 92
+      "count": 104
+    },
+    {
+      "tipo_evento": "HOMICIDIO DOLOSO",
+      "count": 51
+    },
+    {
+      "tipo_evento": "ROUBO DE VEÍCULO MOTO",
+      "count": 41
     },
     {
       "tipo_evento": "ROUBO TENTATIVA",
       "count": 37
     },
     {
-      "tipo_evento": "HOMICIDIO DOLOSO",
-      "count": 33
-    },
-    {
-      "tipo_evento": "ROUBO DE VEÍCULO MOTO",
-      "count": 33
-    },
-    {
       "tipo_evento": "ROUBO A ESTABELECIMENTO COMERCIAL",
-      "count": 17
+      "count": 13
     },
     {
       "tipo_evento": "ROUBO A RESIDÊNCIA",
-      "count": 11
-    },
-    {
-      "tipo_evento": "ROUBO A FARMÁCIA",
-      "count": 4
-    },
-    {
-      "tipo_evento": "ROUBO A ESTABELECIMENTO DE ENSINO",
-      "count": 3
-    },
-    {
-      "tipo_evento": "ROUBO DE VEÍCULO BICICLETA",
-      "count": 3
+      "count": 9
     },
     {
       "tipo_evento": "ROUBO DE VEÍCULO CARRO",
-      "count": 3
+      "count": 7
+    },
+    {
+      "tipo_evento": "ROUBO A FARMÁCIA",
+      "count": 5
+    },
+    {
+      "tipo_evento": "ROUBO DE VEÍCULO MOTO DE APLICATIVO",
+      "count": 4
+    },
+    {
+      "tipo_evento": "FEMINICÍDIO",
+      "count": 1
     }
   ],
   "fortaleza": {
-    "row_count": 120,
+    "row_count": 121,
     "top_bairros": [
       {
-        "bairro": "MESSEJANA",
-        "count": 9
-      },
-      {
-        "bairro": "CENTRO",
-        "count": 9
-      },
-      {
-        "bairro": "JANGURURSSU",
-        "count": 4
+        "bairro": "ALDEOTA",
+        "count": 11
       },
       {
         "bairro": "FATIMA",
-        "count": 4
+        "count": 7
       },
       {
-        "bairro": "MONTESE",
-        "count": 4
+        "bairro": "PASSARE",
+        "count": 6
       },
       {
-        "bairro": "PAUPINA",
-        "count": 3
-      },
-      {
-        "bairro": "ALDEOTA",
-        "count": 3
-      },
-      {
-        "bairro": "CIDADE DOS FUNCIONARIOS",
-        "count": 3
-      },
-      {
-        "bairro": "PARANGABA",
-        "count": 3
-      },
-      {
-        "bairro": "JOSE DE ALENCAR",
-        "count": 3
+        "bairro": "JACARECANGA",
+        "count": 5
       },
       {
         "bairro": "BENFICA",
+        "count": 5
+      },
+      {
+        "bairro": "MONDUBIM",
+        "count": 4
+      },
+      {
+        "bairro": "PRESIDENTE KENNEDY",
+        "count": 4
+      },
+      {
+        "bairro": "CENTRO",
+        "count": 4
+      },
+      {
+        "bairro": "SIQUEIRA",
         "count": 3
       },
       {
-        "bairro": "BELA VISTA",
+        "bairro": "RODOLFO TEOFILO",
         "count": 3
       },
       {
-        "bairro": "PARQUELANDIA",
+        "bairro": "MONTESE",
         "count": 3
       },
       {
-        "bairro": "PEDRAS",
+        "bairro": "JANGURURSSU",
         "count": 2
       },
       {
-        "bairro": "GRANJA PORTUGAL",
+        "bairro": "JOQUEI CLUBE",
+        "count": 2
+      },
+      {
+        "bairro": "JOSE BONIFACIO",
+        "count": 2
+      },
+      {
+        "bairro": "MESSEJANA",
         "count": 2
       }
     ],
     "top_tipos_evento": [
       {
         "tipo_evento": "ROUBO A PESSOA",
-        "count": 52
+        "count": 62
       },
       {
         "tipo_evento": "ROUBO TENTATIVA",
-        "count": 17
+        "count": 20
       },
       {
         "tipo_evento": "ROUBO DE VEÍCULO MOTO",
-        "count": 14
+        "count": 18
       },
       {
         "tipo_evento": "ROUBO A ESTABELECIMENTO COMERCIAL",
-        "count": 13
-      },
-      {
-        "tipo_evento": "ROUBO A RESIDÊNCIA",
         "count": 5
       },
       {
@@ -245,91 +241,91 @@
         "count": 3
       },
       {
-        "tipo_evento": "ROUBO DE VEÍCULO BICICLETA",
-        "count": 3
-      },
-      {
         "tipo_evento": "ROUBO DE VEÍCULO CARRO",
         "count": 3
       },
       {
-        "tipo_evento": "ROUBO A ESTABELECIMENTO DE ENSINO",
+        "tipo_evento": "ROUBO DE VEÍCULO MOTO DE APLICATIVO",
         "count": 2
+      },
+      {
+        "tipo_evento": "FEMINICÍDIO",
+        "count": 1
+      },
+      {
+        "tipo_evento": "ROUBO A COLETIVO",
+        "count": 1
       }
     ]
   },
   "rmf": {
-    "row_count": 29,
+    "row_count": 46,
     "top_cidades": [
       {
         "cidade": "MARACANAU",
-        "count": 11
+        "count": 12
       },
       {
         "cidade": "CAUCAIA",
-        "count": 7
-      },
-      {
-        "cidade": "BEBERIBE",
-        "count": 2
-      },
-      {
-        "cidade": "CASCAVEL",
-        "count": 2
-      },
-      {
-        "cidade": "ITAITINGA",
-        "count": 2
-      },
-      {
-        "cidade": "AQUIRAZ",
-        "count": 1
-      },
-      {
-        "cidade": "EUSEBIO",
-        "count": 1
-      },
-      {
-        "cidade": "PACAJUS",
-        "count": 1
-      },
-      {
-        "cidade": "PINDORETAMA",
-        "count": 1
+        "count": 11
       },
       {
         "cidade": "SAO GONCALO DO AMARANTE",
+        "count": 6
+      },
+      {
+        "cidade": "ITAITINGA",
+        "count": 5
+      },
+      {
+        "cidade": "AQUIRAZ",
+        "count": 4
+      },
+      {
+        "cidade": "PACAJUS",
+        "count": 3
+      },
+      {
+        "cidade": "EUSEBIO",
+        "count": 2
+      },
+      {
+        "cidade": "HORIZONTE",
+        "count": 2
+      },
+      {
+        "cidade": "BEBERIBE",
         "count": 1
       }
     ],
     "top_tipos_evento": [
       {
         "tipo_evento": "ROUBO A PESSOA",
+        "count": 13
+      },
+      {
+        "tipo_evento": "HOMICIDIO DOLOSO",
         "count": 11
       },
       {
-        "tipo_evento": "ROUBO DE VEÍCULO MOTO",
-        "count": 4
+        "tipo_evento": "ROUBO TENTATIVA",
+        "count": 6
       },
       {
-        "tipo_evento": "ROUBO TENTATIVA",
-        "count": 4
+        "tipo_evento": "ROUBO DE VEÍCULO MOTO",
+        "count": 5
       },
       {
         "tipo_evento": "ROUBO A ESTABELECIMENTO COMERCIAL",
-        "count": 3
+        "count": 4
       },
       {
         "tipo_evento": "ROUBO A RESIDÊNCIA",
         "count": 3
       },
       {
-        "tipo_evento": "ROUBO DE CARGA",
-        "count": 2
-      },
-      {
-        "tipo_evento": "HOMICIDIO DOLOSO",
-        "count": 1
+        "tipo_evento": "ROUBO DE VEÍCULO CARRO",
+        "count": 3
       },
       {
         "tipo_evento": "ROUBO DE VEÍCULO MOTO DE APLICATIVO",
@@ -338,80 +334,88 @@
     ]
   },
   "interior": {
-    "row_count": 95,
+    "row_count": 109,
     "top_cidades": [
       {
         "cidade": "SOBRAL",
-        "count": 39
+        "count": 31
       },
       {
         "cidade": "JUAZEIRO DO NORTE",
-        "count": 4
+        "count": 17
       },
       {
-        "cidade": "ITAPAJE",
-        "count": 4
+        "cidade": "ITAPIPOCA",
+        "count": 5
       },
       {
         "cidade": "TIANGUA",
-        "count": 3
+        "count": 4
       },
       {
         "cidade": "ICO",
+        "count": 3
+      },
+      {
+        "cidade": "BOA VIAGEM",
+        "count": 3
+      },
+      {
+        "cidade": "CRATO",
+        "count": 3
+      },
+      {
+        "cidade": "ARACATI",
+        "count": 3
+      },
+      {
+        "cidade": "TABULEIRO DO NORTE",
         "count": 2
       },
       {
-        "cidade": "TAUA",
+        "cidade": "ITAPAJE",
         "count": 2
-      },
-      {
-        "cidade": "NOVA RUSSAS",
-        "count": 2
-      },
-      {
-        "cidade": "GRANJA",
-        "count": 2
-      },
-      {
-        "cidade": "MADALENA",
-        "count": 2
-      },
-      {
-        "cidade": "ACOPIARA",
-        "count": 1
       }
     ],
     "top_tipos_evento": [
       {
         "tipo_evento": "HOMICIDIO DOLOSO",
-        "count": 29
+        "count": 37
       },
       {
         "tipo_evento": "ROUBO A PESSOA",
         "count": 29
       },
       {
-        "tipo_evento": "ROUBO TENTATIVA",
-        "count": 16
+        "tipo_evento": "ROUBO DE VEÍCULO MOTO",
+        "count": 18
       },
       {
-        "tipo_evento": "ROUBO DE VEÍCULO MOTO",
-        "count": 15
+        "tipo_evento": "ROUBO TENTATIVA",
+        "count": 11
       },
       {
         "tipo_evento": "ROUBO A RESIDÊNCIA",
-        "count": 3
-      },
-      {
-        "tipo_evento": "LESAO CORPORAL SEGUIDA DE MORTE",
-        "count": 1
+        "count": 5
       },
       {
         "tipo_evento": "ROUBO A ESTABELECIMENTO COMERCIAL",
+        "count": 4
+      },
+      {
+        "tipo_evento": "ROUBO A FARMÁCIA",
         "count": 1
       },
       {
-        "tipo_evento": "ROUBO A ESTABELECIMENTO DE ENSINO",
+        "tipo_evento": "ROUBO A POSTO DE GASOLINA",
+        "count": 1
+      },
+      {
+        "tipo_evento": "ROUBO DE VEÍCULO BICICLETA",
+        "count": 1
+      },
+      {
+        "tipo_evento": "ROUBO DE VEÍCULO CARRO",
         "count": 1
       }
     ]

@@ -602,12 +602,23 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <p class="text-muted small">Cole os dados brutos de ocorrências (formato CIOPS) abaixo. O sistema identificará automaticamente as áreas e atualizará o termômetro de tensão territorial.</p>
-        <textarea class="form-control" id="ciops-text" rows="10" placeholder="Exemplo:&#10;01 - M20260051891 - RAIO 04 CAUCAIA - ... - CENTRO DE FORTALEZA ..."></textarea>
+        <p class="text-muted small">Cadastre os dados do evento nos campos abaixo. Município, data, natureza, gravidade e classe alimentam diretamente o arquivo de eventos exógenos.</p>
+        <div class="row g-2">
+          <div class="col-sm-4"><label class="form-label" for="exo-date">Data</label><input class="form-control" id="exo-date" type="date" required></div>
+          <div class="col-sm-3"><label class="form-label" for="exo-time">Hora</label><input class="form-control" id="exo-time" type="time" value="00:00" required></div>
+          <div class="col-sm-5"><label class="form-label" for="exo-class">Classe do evento</label><select class="form-select" id="exo-class" required><option value="" selected disabled>Selecione...</option><option value="conflict">Conflito</option><option value="qualified_suppression">Ação policial qualificada</option><option value="administrative_police">Ação policial administrativa</option><option value="neutral">Outro evento</option></select></div>
+          <div class="col-sm-6"><label class="form-label" for="exo-nature">Natureza</label><input class="form-control" id="exo-nature" maxlength="120" placeholder="Ex.: homicídio, apreensão de arma" required></div>
+          <div class="col-sm-6"><label class="form-label" for="exo-severity">Gravidade do conflito</label><select class="form-select" id="exo-severity" required><option value="" selected disabled>Selecione...</option><option value="HIGH">Alta</option><option value="MEDIUM">Média</option><option value="LOW">Baixa</option></select></div>
+          <div class="col-sm-6"><label class="form-label" for="exo-municipio">Município</label><input class="form-control" id="exo-municipio" maxlength="100" placeholder="Município" required></div>
+          <div class="col-sm-6"><label class="form-label" for="exo-bairro">Bairro ou localidade <span class="text-muted">(opcional)</span></label><input class="form-control" id="exo-bairro" maxlength="120" placeholder="Bairro"></div>
+          <div class="col-12"><label class="form-label" for="exo-description">Descrição</label><textarea class="form-control" id="exo-description" rows="3" maxlength="2000" placeholder="Resumo objetivo do evento" required></textarea></div>
+        </div>
+        <button type="button" class="btn btn-outline-primary btn-sm mt-3" id="btn-add-exo-event">Adicionar à lista</button>
+        <div id="exo-event-list" class="list-group mt-2" aria-live="polite"></div>
       </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-        <button type="button" class="btn btn-primary" id="btn-process-ciops">Processar e Atualizar Mapa</button>
+        <button type="button" class="btn btn-primary" id="btn-process-ciops">Salvar eventos e atualizar mapa</button>
       </div>
     </div>
   </div>
@@ -2500,150 +2511,97 @@
             map.closePopup();
         });
 
-        // Exogenous Data Handler
-        $('#btn-process-ciops').on('click', function() {
-            var text = $('#ciops-text').val();
-            if (!text.trim()) {
-                alert('Por favor, insira os dados.');
+        // Structured exogenous event form: no LLM or geocoding request is needed.
+        var exogenousDrafts = [];
+        var localToday = new Date();
+        localToday.setMinutes(localToday.getMinutes() - localToday.getTimezoneOffset());
+        $('#exo-date').val(localToday.toISOString().slice(0, 10));
+
+        function renderExogenousDrafts() {
+            var list = $('#exo-event-list').empty();
+            exogenousDrafts.forEach(function(event, index) {
+                var item = $('<div class="list-group-item d-flex justify-content-between align-items-start gap-2"></div>');
+                var summary = $('<div class="small"></div>');
+                summary.text(event.date.replace('T', ' ') + ' · ' + event.natureza + ' · ' + (event.bairro || event.municipio));
+                var details = $('<div class="text-muted"></div>');
+                details.text(event.conflict_severity + ' · ' + event.event_class);
+                summary.append($('<div></div>').append(details));
+                var remove = $('<button type="button" class="btn btn-sm btn-outline-danger">Remover</button>');
+                remove.attr('data-index', index);
+                item.append(summary, remove);
+                list.append(item);
+            });
+        }
+
+        $('#btn-add-exo-event').on('click', function() {
+            var eventDate = $('#exo-date').val();
+            var eventTime = $('#exo-time').val();
+            var nature = $('#exo-nature').val().trim();
+            var municipality = $('#exo-municipio').val().trim();
+            var neighborhood = $('#exo-bairro').val().trim();
+            var description = $('#exo-description').val().trim();
+            var eventClass = $('#exo-class').val();
+            var severity = $('#exo-severity').val();
+            if (!eventDate || !eventTime || !nature || !municipality || !description || !eventClass || !severity) {
+                alert('Preencha data, hora, classe, natureza, gravidade, município e descrição.');
                 return;
             }
+            exogenousDrafts.push({
+                date: eventDate + 'T' + eventTime + ':00',
+                timestamp: eventTime,
+                type: nature,
+                natureza: nature,
+                municipio: municipality,
+                bairro: neighborhood,
+                descricao: description,
+                description: description,
+                resumo: description,
+                raw_text: description,
+                event_class: eventClass,
+                conflict_severity: severity,
+                is_suppression: eventClass === 'qualified_suppression'
+            });
+            $('#exo-date, #exo-time, #exo-class, #exo-nature, #exo-severity, #exo-municipio, #exo-bairro, #exo-description').val('');
+            renderExogenousDrafts();
+        });
 
-            // Hide Modal
-            var modalEl = document.getElementById('exogenousModal');
-            var modal = bootstrap.Modal.getInstance(modalEl);
-            modal.hide();
+        $('#exo-event-list').on('click', 'button[data-index]', function() {
+            exogenousDrafts.splice(Number($(this).attr('data-index')), 1);
+            renderExogenousDrafts();
+        });
 
-            showLoading('Geolocalizando Eventos...', 'Identificando coordenadas e bairros.');
-
+        $('#btn-process-ciops').on('click', function() {
+            if (!exogenousDrafts.length) {
+                alert('Adicione pelo menos um evento à lista.');
+                return;
+            }
+            showLoading('Salvando eventos...', 'Validando os campos e atualizando a análise de risco.');
             $.ajax({
-                url: '/api/exogenous/parse',
+                url: '/api/exogenous/save',
                 type: 'POST',
                 contentType: 'application/json',
-                data: JSON.stringify({ text: text }),
-                success: function(resp) {
-                    if (resp.points && resp.points.length > 0) {
-                        // Register exogenous events for server-side processing only
-                        // IMPORTANT: Exogenous events (like conflicts, arrests, etc.) should NOT appear as 
-                        // visual markers on the map. They are processed server-side and only surface as 
-                        // explanatory text in the sidebar's "motivos" section when justifying critical states.
-                        // This prevents map clutter while maintaining data transparency.
-                        resp.points.forEach(function(pt) {
-                            var latlng = [pt.lat, pt.lng];
-                            // Register for server-side processing only - NO visual marker creation
-                            simulationPoints.push(latlng);
-                        });
-
-                        // SAVE changes permanently (as requested)
-                        showLoading('Registrando e Adaptando Malha...', 'Salvando eventos e recalculando modelo global.');
-
-                        $.ajax({
-                            url: '/api/exogenous/save',
-                            type: 'POST',
-                            contentType: 'application/json',
-                            data: JSON.stringify({
-                                points: resp.points,
-                                original_text: text
-                            }),
-                            success: function(saveResp) {
-                                // Clear Form
-                                $('#ciops-text').val('');
-
-                                // Refresh Risk Data and Reload Map Layer Completely
-                                showLoading('Sincronizando Mapa...', 'Atualizando visualização com novos dados de tensão.');
-                                
-                                // Reload the entire map layer to ensure all changes are reflected
-                                reloadMapLayer().then(function() {
-                                    // Update dashboard AFTER map rendering completes
-                                    updateDashboard('CVLI');
-                                    hideLoading();
-                                    alert('Eventos salvos com sucesso!\nA malha foi adaptada permanentemente e o mapa foi atualizado.');
-
-                                    // Ensure simulation mode is NOT left active after malha adaptation.
-                                    simulationMode = false;
-                                    simulationType = 'suppression';
-                                    // Reset button visual states
-                                    $('#btn-simulate').removeClass('active btn-primary').addClass('btn-outline-primary');
-                                    $('#btn-simulate-exo').removeClass('active btn-danger').addClass('btn-outline-danger');
-                                    $('.leaflet-container').removeClass('simulation-active');
-
-                                    // Clean up any exogenous markers that may have been added
-                                    cleanupExogenousMarkers();
-
-                                    // Ensure view resets to Fortaleza and region filter applied so managers see the primary view
-                                    try {
-                                        $('#region-filter').val('fortaleza').trigger('change');
-                                        applyRegionFilter('fortaleza');
-                                        map.closePopup();
-                                        // Refresh visible micronodes layer if visible
-                                        refreshVisibleMicronodes();
-                                        // Update dashboard again to ensure counts reflect saved events
-                                        updateDashboard('CVLI');
-                                    } catch (e) { console.warn('Error restoring initial view after exogenous save', e); }
-
-                                    // Exogenous events are saved server-side and will surface in the 'motivos' UI
-                                    // when justifying critical states - no visual markers needed.
-
-                                    // Trigger immediate model update check
-                                    checkModelUpdateStatus();
-                                    // Final assurance: after a short delay, retry reload and dashboard
-                                    // This gives the backend a small window to finish recalculation
-                                    setTimeout(function() {
-                                        showLoading('Sincronizando (final)...', 'Verificando atualizações de risco e atualizando painéis.');
-                                        reloadMapLayer().then(function() {
-                                            updateDashboard('CVLI');
-                                            hideLoading(true);
-                                        }).catch(function(err){
-                                            console.warn('Final sync failed', err);
-                                            hideLoading(true);
-                                        });
-                                    }, 3000);
-                                }).catch(function(err) {
-                                    console.error('Error during reloadMapLayer', err);
-                                    hideLoading();
-                                    alert('Erro ao atualizar mapa: ' + err);
-                                });
-                            },
-                            error: function(err) {
-                                hideLoading();
-                                console.error("Save error", err);
-                                alert("Erro ao salvar eventos: " + err.statusText);
-                            }
-                        });
-
-                    } else {
+                data: JSON.stringify({ points: exogenousDrafts, structured: true }),
+                success: function() {
+                    exogenousDrafts = [];
+                    renderExogenousDrafts();
+                    $('#exogenousModal').modal('hide');
+                    showLoading('Sincronizando mapa...', 'Atualizando os indicadores com os eventos cadastrados.');
+                    reloadMapLayer().then(function() {
+                        updateDashboard('CVLI');
                         hideLoading();
-                        alert('Nenhuma localização válida identificada nos dados fornecidos.');
-                    }
-                },
-                error: function(jqXHR) {
-                    hideLoading();
-                    console.error("[ExogenousParseError]", {
-                        status: jqXHR.status,
-                        statusText: jqXHR.statusText,
-                        responseJSON: jqXHR.responseJSON,
-                        responseText: (jqXHR.responseText || '').substring(0, 300)
+                        checkModelUpdateStatus();
+                        alert('Eventos salvos e mapa atualizado.');
+                    }).catch(function(error) {
+                        console.error('Erro ao recarregar o mapa após salvar eventos', error);
+                        hideLoading();
+                        alert('Eventos salvos; não foi possível recarregar o mapa automaticamente.');
                     });
-                    
-                    try {
-                        var body = jqXHR.responseJSON || {};
-                        if (jqXHR.status === 400 && body.error) {
-                            // If server provided missing_city details, show them to user
-                            if (body.missing_city && Array.isArray(body.missing_city) && body.missing_city.length > 0) {
-                                var msg = body.error + "\n\nOcorrências faltando cidade:\n";
-                                body.missing_city.forEach(function(it, i) {
-                                    var raw = it.raw || (it.description || JSON.stringify(it));
-                                    msg += (i+1) + '. ' + raw + '\n';
-                                });
-                                alert(msg);
-                                return;
-                            }
-                            alert('Erro: ' + body.error);
-                            return;
-                        }
-                    } catch (e) {
-                        console.warn('[ExogenousParseError] Error handling parse error', e);
-                    }
-                    alert("Erro ao processar dados (HTTP " + jqXHR.status + "): " + (jqXHR.statusText || 'Erro desconhecido'));
+                },
+                error: function(xhr) {
+                    hideLoading();
+                    var body = xhr.responseJSON || {};
+                    var detail = body.fields ? ' Campos: ' + body.fields.join(', ') : '';
+                    alert('Não foi possível salvar os eventos: ' + (body.error || xhr.statusText) + detail);
                 }
             });
         });

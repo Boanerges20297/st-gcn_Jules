@@ -1,0 +1,48 @@
+{
+  "traffic_source": "AMC Fortaleza - Dados Abertos Volume Trafego Mensal (2017-2025/06)",
+  "url": "https://dados.fortaleza.ce.gov.br/dataset/94e77a67-a8a5-4f54-a27c-f9f58c4fe176/resource/fcccc36d-50ee-488a-a814-e7e7e27f9872/download/dadosabertos_volumetrafegomensal.csv",
+  "traffic_sha256": "e7494480c7baed2aaca9aaacb78749deefd9586be92f22924d0cf6e624632ceb",
+  "cvli_source": "corrected Fortaleza tensor checked SHA in run_pooling.load_data",
+  "cities": "Fortaleza only",
+  "coverage": "2023-02 to 2025-06, no Jan 2023 AMC and 0 annual site pairs in Jan 2024",
+  "paired_sites_minimum": 30,
+  "explanatory_vmd": "monthly mean daily traffic VOLUME per camera, not congestion",
+  "traffic_variable": "median log(VMD_month / VMD_same_site_year_ago)",
+  "city_cvli_variable": "log( monthly CVLI / same calendar month last year )",
+  "temporal_policy": "descriptive same month shown only as association; previous month is available before outcome period",
+  "year_demeaning": "controls shared year drift within each year only, still confounded by temporal dependence",
+  "correlation_warning": "not causal, year demean is not a full seasonal/spatial causal adjustment",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true,
+  "results": {
+    "same_month": {
+      "n": 26,
+      "pearson": -0.3483300947630459,
+      "pearson_nominal_p": 0.08118014681416424,
+      "spearman": -0.39240515514705265,
+      "spearman_nominal_p": 0.04738710365146289
+    },
+    "same_month_centered_year": {
+      "n": 26,
+      "pearson": -0.32029143002964183,
+      "pearson_nominal_p": 0.11066695384333165,
+      "spearman": -0.3091126733500434,
+      "spearman_nominal_p": 0.12439969542423457
+    },
+    "previous_month_only": {
+      "n": 26,
+      "pearson": -0.3946044877374703,
+      "pearson_nominal_p": 0.04605015668411097,
+      "spearman": -0.3205611424348634,
+      "spearman_nominal_p": 0.11035008311892079
+    },
+    "previous_month_centered_year": {
+      "n": 26,
+      "pearson": -0.37771940033870266,
+      "pearson_nominal_p": 0.05711399834109226,
+      "spearman": -0.3248418580559084,
+      "spearman_nominal_p": 0.1054102553135278
+    }
+  }
+}

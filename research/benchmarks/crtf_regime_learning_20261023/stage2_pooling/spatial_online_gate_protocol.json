@@ -1,0 +1,44 @@
+{
+  "title": "feedback-based sequential gate for CVLI spatial redistribution",
+  "run_date": "2026-10-24",
+  "selection_years": [
+    2023,
+    2024
+  ],
+  "later_retro_years": [
+    2025,
+    2026
+  ],
+  "prior_expert_mix": {
+    "long365": 0.75,
+    "drift": 0.125,
+    "diffuse": 0.125
+  },
+  "selection_rates": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "selection_memories": [
+    3,
+    6,
+    12
+  ],
+  "decay_per_completed_issue": 0.85,
+  "maturity_constraint": "past issue future outcome ending at t_old+89 must be STRICTLY earlier than current issue t",
+  "frozen_selection_policy": "eta0_mem3",
+  "end_time_2026": "all future labels <= 2026-08-31",
+  "concentration": "normalized spatial distributions; condition on actual future city count for evaluation ONLY",
+  "negative_controls": [
+    "long365",
+    "pure drift",
+    "pure diffusion",
+    "fixed 75/25 mixture"
+  ],
+  "disclaimer": "retrospective windows overlap, 2025/2026 explored before, not independent prospective proof",
+  "no_offender_tracking": true,
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

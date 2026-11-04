@@ -1,0 +1,29 @@
+{
+  "question": "where CVLI share concentrates NEXT rather than how many CVLI",
+  "data": "corrected 121-bairro tensor, hash checked by run_pooling",
+  "input": "t-365..t-1 only",
+  "actual_future": "t+30..t+89, exactly 60 days",
+  "target_definition": "positive change in city's CVLI share per partition vs long365 spatial reference",
+  "primary_resolution": "35 groups, choose five recipient groups; sensitivity=12 groups choose three",
+  "methods": [
+    "static_historical_hotspot",
+    "recent_local_gain",
+    "recent_momentum_gain",
+    "directional_gain",
+    "reversed_direction_gain",
+    "neighbor_diffusion_gain"
+  ],
+  "control": "3000 random same-size destination selections per cutoff + reversed directional forecast",
+  "random_null_warning": "Uniform random picks do not model all real-world selection bias",
+  "oracle_note": "oracle upper bound sees future and is never a forecast",
+  "city_total_role": "future city CVLI used only to evaluate observed distribution",
+  "neighborhood_names_not_exported": true,
+  "tuning": "none on 2025 or 2026",
+  "nonoverlap": "future 60-day windows do not share dates within each year",
+  "hypothesis": "20% sustained >60d is a separate field hypothesis, not imposed here",
+  "not_a_crime_flow": "No offender identity, path, or causal movement inference possible",
+  "holdout_warning": "2025 and 2026 were previously explored in CRTF; diagnostic is not independently confirmatory",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

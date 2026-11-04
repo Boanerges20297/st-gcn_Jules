@@ -1,0 +1,24 @@
+{
+  "comparison": "disjoint future intervals",
+  "dates": {
+    "2025": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "2026": [
+      "2026-02-01",
+      "2026-04-02",
+      "2026-06-02"
+    ]
+  },
+  "target": "t+30..t+89 (60 days, city total conditioned)",
+  "parametric_models_frozen": "all fits on 2023+2024 only",
+  "holdout_reuse_warning": "2025/26 not clean untouched holdouts in overall CRTF research",
+  "non_independence_warning": "spatial neighborhoods within each target are related; 4 vs 3 windows are too few for statistical validation",
+  "source": "official corrected 121-bairro tensor; 2026 September excluded",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

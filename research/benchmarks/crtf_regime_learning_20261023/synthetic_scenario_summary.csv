@@ -1,0 +1,11 @@
+scenario,cases,confirmed_high,confirmed_low,confirmed_total,recovered_baseline,sparse_evidence,pulse_or_reversion,median_observed_share_change_pct,median_p_scan_adjusted,median_historic_events,median_current_events,confirmed_rate_pct
+estavel,50,0,1,1,0,0,0,10.905000000000001,1.0,294.0,320.0,2.0
+alta_20pct,50,13,0,13,0,0,6,25.525,0.087087995,243.0,427.0,26.0
+alta_50pct,50,46,0,46,0,0,2,49.230000000000004,4.1e-07,234.0,540.0,92.0
+queda_20pct,50,0,17,17,0,0,2,-22.195,0.05798885,243.5,281.0,34.0
+queda_50pct,50,0,49,49,0,0,1,-49.4,0.0,236.0,183.0,98.0
+pico_isolado,50,1,1,2,0,0,20,18.925,0.028124725,317.5,337.5,4.0
+crescimento_municipal_comum,50,1,0,1,0,0,0,-5.515000000000001,1.0,351.5,518.5,2.0
+transicao_gradual_alta,50,45,0,45,0,0,0,60.41,0.0,389.0,378.0,90.0
+reversao_ao_nivel_anterior,50,1,1,2,42,0,4,-35.334999999999994,5.4999999999999996e-08,552.0,238.0,4.0
+territorio_raro_dobra,50,0,0,0,0,7,0,194.395,0.62622712,3.0,13.0,0.0

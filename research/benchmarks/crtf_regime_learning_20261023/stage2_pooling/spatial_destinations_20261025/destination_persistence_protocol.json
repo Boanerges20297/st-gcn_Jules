@@ -1,0 +1,14 @@
+{
+  "threshold": 0.2,
+  "hypothesis": "Field 20% persistence beyond 60d; currently descriptive, not a confirmed scientific rupture",
+  "min_events": "2 events in EACH of two future independent 30-day blocks",
+  "preliminary_label": "positive share change vs historical365 group baseline in both future t+30..59 and t+60..89",
+  "strict_label": "61 consecutive overlapping trailing30 CVLI-share observations above/below 20% reference, windows ending t+30..90, support2 in each future30d block",
+  "strict_limitation": "overlapping windows not 61 independent observations and partly overlap the 30d lead buffer",
+  "issue_cutoffs": "2025 4 disjoint 60d outcomes; 2026 3 disjoint 60d outcomes through Aug31",
+  "point_in_time": "predictions only use t-365..t-1",
+  "research_uses_existing_study": "no parameter tuning, only checks receiver-label overlap",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

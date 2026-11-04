@@ -1,0 +1,21 @@
+{
+  "output_type": "supervised continuous target only, NOT a fitted forecaster",
+  "years": [
+    2024,
+    2025,
+    2026
+  ],
+  "previous_years_required": "2022 & 2023 to initialize 2024 scales",
+  "same_months_every_year": "January-August",
+  "reference": "simple mean absolute year-to-year changes from prior completed pairs only",
+  "city_change": "signed current vs year-ago same-month CVLI count in %",
+  "city_normalizer": "mean historical abs YoY monthly % Jan-Aug, before target year",
+  "territory_change": "log ratio of adjusted shares of municipal CVLI between matching Jan-Aug totals",
+  "territory_normalizer": "mean (across earlier pairs) of weighted mean absolute log-share changes",
+  "critical_guard": "continuous targets calculated only once outcome period closed; forecast features must be cut off BEFORE target period",
+  "tensor_hash": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "not_a_regime_detector": true,
+  "no_fixed_percent_threshold": true,
+  "no_commit": true,
+  "no_push": true
+}

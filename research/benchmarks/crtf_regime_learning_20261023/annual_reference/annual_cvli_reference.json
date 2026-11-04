@@ -1,0 +1,99 @@
+{
+  "method": "empirical mean absolute smoothed symmetric annual change",
+  "formula": "200*(current CVLI - prior CVLI)/(current CVLI + prior CVLI + 2)",
+  "current_complete_years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "comparison_count": 3,
+  "territory_year_pairs": 363,
+  "global_reference_mean_abs_pct": 46.70940178873743,
+  "global_reference_median_abs_pct": 40.0,
+  "global_reference_mean_abs_count_cvli": 3.286501377410468,
+  "global_reference_mean_abs_city_share_pct": 55.92888254603996,
+  "global_absolute_change_quantiles_pct": {
+    "q25": 11.145510835913313,
+    "median": 40.0,
+    "q75": 73.20574162679426
+  },
+  "asof_for_full_reference": "2025-12-31",
+  "no_use_of_partial_2026_in_baseline": true,
+  "training_leakage_guard": "Each row uses only historical mean deviations completed BEFORE current year; 2023 has no previous standard",
+  "not_a_rupture_threshold": true,
+  "warning_low_counts": "Even this smoothed percent exaggerates small count changes; provide counts as model feature",
+  "no_commit": true,
+  "no_operational_changes": true,
+  "source_tensor_sha256": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "annual_totals": [
+    {
+      "year": 2022,
+      "city_cvli": 840,
+      "territories_with_cvli": 105,
+      "territory_median_cvli": 4.0
+    },
+    {
+      "year": 2023,
+      "city_cvli": 733,
+      "territories_with_cvli": 107,
+      "territory_median_cvli": 4.0
+    },
+    {
+      "year": 2024,
+      "city_cvli": 840,
+      "territories_with_cvli": 102,
+      "territory_median_cvli": 3.0
+    },
+    {
+      "year": 2025,
+      "city_cvli": 743,
+      "territories_with_cvli": 96,
+      "territory_median_cvli": 3.0
+    }
+  ],
+  "yearly_deviation_statistics": [
+    {
+      "comparison": "2022->2023",
+      "previous_year": 2022,
+      "current_year": 2023,
+      "city_previous": 840,
+      "city_current": 733,
+      "city_change_pct": -12.738095238095237,
+      "mean_abs_count_change": 3.165289256198347,
+      "median_abs_count_change": 2.0,
+      "mean_abs_smoothed_sym_pct": 43.808759722568574,
+      "median_abs_smoothed_sym_pct": 40.0,
+      "mean_abs_city_adjusted_share_pct": 52.48338436230082,
+      "training_reference_from_prior_completed_pairs_pct": NaN
+    },
+    {
+      "comparison": "2023->2024",
+      "previous_year": 2023,
+      "current_year": 2024,
+      "city_previous": 733,
+      "city_current": 840,
+      "city_change_pct": 14.597544338335599,
+      "mean_abs_count_change": 3.1983471074380163,
+      "median_abs_count_change": 2.0,
+      "mean_abs_smoothed_sym_pct": 45.58767024158659,
+      "median_abs_smoothed_sym_pct": 40.0,
+      "mean_abs_city_adjusted_share_pct": 54.71467572171807,
+      "training_reference_from_prior_completed_pairs_pct": 43.808759722568574
+    },
+    {
+      "comparison": "2024->2025",
+      "previous_year": 2024,
+      "current_year": 2025,
+      "city_previous": 840,
+      "city_current": 743,
+      "city_change_pct": -11.547619047619051,
+      "mean_abs_count_change": 3.4958677685950414,
+      "median_abs_count_change": 2.0,
+      "mean_abs_smoothed_sym_pct": 50.73177540205711,
+      "median_abs_smoothed_sym_pct": 47.05882352941177,
+      "mean_abs_city_adjusted_share_pct": 60.58858755410099,
+      "training_reference_from_prior_completed_pairs_pct": 44.69821498207759
+    }
+  ]
+}

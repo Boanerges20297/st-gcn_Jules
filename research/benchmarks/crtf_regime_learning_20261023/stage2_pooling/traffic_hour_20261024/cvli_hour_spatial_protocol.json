@@ -1,0 +1,93 @@
+{
+  "source_hash_enriched": "9416f1b709e27739f700daa613cc2219f2ed90362c8b947059b8b683bbc07df1",
+  "population": "Fortaleza CVLI source 2022-25, 3182 source rows before invalid geo exclusion",
+  "comparison_to_tensor_warning": "Yearly enriched hour counts exceed corrected tensor by 2-10 events; temporal source used only in exploratory hourly study.",
+  "coordinate_assignment": "nearest of 121 historical neighborhood centroids; aggregate into 20 or 35 static clusters",
+  "train": [
+    2022,
+    2023
+  ],
+  "tune": [
+    2024
+  ],
+  "test": [
+    2025
+  ],
+  "models": [
+    "global",
+    "weekend",
+    "hourblock",
+    "weekend_hourblock"
+  ],
+  "conditional_score_interpretation": "P(territory | planned time window, weekend), not future event time leakage",
+  "calendar_features": "hour6 block and calendar weekday/weekend",
+  "evaluation": "conditional log probability of observed event's territory, lower NLL better",
+  "warnings": "cannot attribute crime to traffic without hourly traffic series; conditional spatial map not a monthly allocation forecast",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true,
+  "selections": [
+    {
+      "scale": 20,
+      "best_model_from_2024": "hourblock",
+      "best_alpha_from_2024": 640.0,
+      "excluded_invalid_hour_geo": 1,
+      "train_2022_23": 1589,
+      "validation_2024": 847,
+      "test_2025": 745
+    },
+    {
+      "scale": 35,
+      "best_model_from_2024": "global",
+      "best_alpha_from_2024": 160.0,
+      "excluded_invalid_hour_geo": 1,
+      "train_2022_23": 1589,
+      "validation_2024": 847,
+      "test_2025": 745
+    }
+  ],
+  "monthly_summary": [
+    {
+      "scale": 20,
+      "model": "weekend",
+      "n_months": 12,
+      "months_better_than_unconditional": 5,
+      "mean_unweighted_monthly_nll_gain": -0.0023040861615392094
+    },
+    {
+      "scale": 20,
+      "model": "hourblock",
+      "n_months": 12,
+      "months_better_than_unconditional": 5,
+      "mean_unweighted_monthly_nll_gain": -0.0020455462031666962
+    },
+    {
+      "scale": 20,
+      "model": "weekend_hourblock",
+      "n_months": 12,
+      "months_better_than_unconditional": 3,
+      "mean_unweighted_monthly_nll_gain": -0.004300043233208946
+    },
+    {
+      "scale": 35,
+      "model": "weekend",
+      "n_months": 12,
+      "months_better_than_unconditional": 4,
+      "mean_unweighted_monthly_nll_gain": -0.005458437660693242
+    },
+    {
+      "scale": 35,
+      "model": "hourblock",
+      "n_months": 12,
+      "months_better_than_unconditional": 3,
+      "mean_unweighted_monthly_nll_gain": -0.006079894695159016
+    },
+    {
+      "scale": 35,
+      "model": "weekend_hourblock",
+      "n_months": 12,
+      "months_better_than_unconditional": 2,
+      "mean_unweighted_monthly_nll_gain": -0.009773246292413754
+    }
+  ]
+}

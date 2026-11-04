@@ -1,0 +1,21 @@
+{
+  "protocol_date": "2026-10-24",
+  "question": "When was the same-months YoY spatial CVLI redistribution visible using only data already available?",
+  "issue": "first of month, compare completed Jan..prior month with same months previous year",
+  "null": "conditional two-sample hypergeometric at same spatial resolution, unequal year totals",
+  "replicates": 4000,
+  "scales": [
+    12,
+    20,
+    35,
+    121
+  ],
+  "sequential_threshold": "p<.05 used descriptively, consecutive months correlated; not calibrated familywise early-warning precision",
+  "lookahead_guard": "date mask prevents accessing any crime observed on/after issue date",
+  "sep_2026_handling": "Sep1 issue can use Jan-Aug; September occurrences never accessed",
+  "source_quality": "2026 local 199 vs SSPDS 193; 2025 522 vs 524, reconciliation needed",
+  "interpretation": "descriptive shifts of geographic victimization shares, no offender paths",
+  "no_commit": true,
+  "no_push": true,
+  "no_deploy": true
+}

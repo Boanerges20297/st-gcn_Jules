@@ -1,0 +1,66 @@
+{
+  "tensor_sha256": "aa32f5fe829ab8345d68e67e2a19523f3886d8740c2f2b392943d29324807d24",
+  "reference_years_start": 2022,
+  "city_n_yoy_month_pairs": 44,
+  "city_jan_aug_baseline_month_pairs_2023_2025": 24,
+  "city_jan_aug_baseline_mean_abs_yoy_pct": 21.746,
+  "city_jan_aug_baseline_median_abs_yoy_pct": 18.586,
+  "city_jan_aug_2026_mean_abs_yoy_pct": 61.524,
+  "city_jan_aug_2026_to_prior_norm_ratio": 2.829,
+  "territorial_log_reference_excluding_2026": 0.570859,
+  "city_jan_aug_pairs": [
+    {
+      "year_pair": "2022->2023",
+      "months": 8,
+      "mean_abs_yoy_pct": 22.652821644261504,
+      "median_abs_yoy_pct": 23.797678275290213,
+      "mean_signed_yoy_pct": -20.98615497759484
+    },
+    {
+      "year_pair": "2023->2024",
+      "months": 8,
+      "mean_abs_yoy_pct": 30.536395807263567,
+      "median_abs_yoy_pct": 26.8003512880562,
+      "mean_signed_yoy_pct": 30.536395807263567
+    },
+    {
+      "year_pair": "2024->2025",
+      "months": 8,
+      "mean_abs_yoy_pct": 12.047475767724922,
+      "median_abs_yoy_pct": 11.817480223808609,
+      "mean_signed_yoy_pct": -8.878461683217878
+    },
+    {
+      "year_pair": "2025->2026",
+      "months": 8,
+      "mean_abs_yoy_pct": 61.52378388993955,
+      "median_abs_yoy_pct": 64.66666666666667,
+      "mean_signed_yoy_pct": -61.52378388993955
+    }
+  ],
+  "city_typical_mean_absolute_yoy_pct": 28.039,
+  "city_median_absolute_yoy_pct": 23.016,
+  "city_p75_absolute_yoy_pct": 35.111,
+  "territorial_reference_mean_abs_log_share_yoy_weighted": 0.631059,
+  "territorial_equivalent_increase_pct": 87.96,
+  "territorial_equivalent_decrease_pct": 46.797,
+  "mean_abs_weighted_local_share_pct_by_pair": {
+    "2022->2023": 72.19,
+    "2023->2024": 57.96,
+    "2024->2025": 78.46,
+    "2025->2026": 105.38
+  },
+  "year_pairs": [
+    "2022->2023",
+    "2023->2024",
+    "2024->2025",
+    "2025->2026"
+  ],
+  "partial_2026_handling": "Jan-Aug 2026 versus Jan-Aug 2025 only; Sep 2026 excluded",
+  "zero_handling": "add half event to each of 121 territory shares",
+  "local_weights": "sqrt(prior+current+0.5), for a common citywide scale",
+  "interpretation": "This is OBSERVED historical variability; not learned rupture probability, not a fixed threshold",
+  "training_leakage_guard": "In any future temporal fold, fit scale only using year pairs COMPLETED before the fold's forecast date",
+  "production_untouched": true,
+  "git_unchanged": true
+}

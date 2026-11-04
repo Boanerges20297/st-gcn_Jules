@@ -213,6 +213,12 @@ def process_exogenous_text(text: str, block_type: str = None) -> List[Dict[str, 
     if not text or not text.strip():
         return []
 
+    # Parsing must remain available without credentials, network access, or an
+    # LLM quota. The deterministic parser is the production default; model
+    # enrichment is an explicit opt-in for deployments that want it.
+    if os.environ.get('EXOGENOUS_LLM_ENRICH') != '1':
+        return _deterministic_parse(text)
+
     # Detection logic for "Ações Policiais" header
     is_police_header = False
     header_date = None
@@ -316,7 +322,7 @@ def process_exogenous_text(text: str, block_type: str = None) -> List[Dict[str, 
         return _deterministic_parse(text)
 
 def _deterministic_parse(text: str) -> List[Dict[str, Any]]:
-    '''Basic fallback parser for police logs.'''
+    '''Parse police and conflict logs locally without an external model.'''
     results = []
     lines = [l.strip() for l in text.strip().split('\n') if l.strip()]
     if not lines: return []

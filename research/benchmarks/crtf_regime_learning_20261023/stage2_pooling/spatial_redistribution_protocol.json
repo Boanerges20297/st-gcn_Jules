@@ -1,0 +1,62 @@
+{
+  "task": "next-60d spatial allocation of CVLI conditioned on actual citywide total",
+  "citywide_count_ignored": "all methods are normalized distributions, so city count trends do not drive geographic score",
+  "issue_months": "April-October 2023/2024/2025",
+  "history_features": "only t-365..t-1",
+  "future_truth": "t+30..t+89, not a model feature",
+  "tune_years": [
+    2023,
+    2024
+  ],
+  "test_year": 2025,
+  "test_year_prior_exploration": "2025 not untouched in CRTF",
+  "objective": "mean negative log likelihood per future CVLI, lower better",
+  "spatial_aggregation": "35 centroid-neighborhood connected groups, fixed before evaluation",
+  "negative_controls": [
+    "stationary spatial prior",
+    "reverse recent centroid displacement direction"
+  ],
+  "stgat_in_this_trial": false,
+  "displacement_interpretation": "geographic CVLI distribution shift only, not identifiable offender displacement",
+  "no_new_commit": true,
+  "no_push": true,
+  "no_deploy": true,
+  "trained_method_per_family": [
+    {
+      "family": "longterm",
+      "method": "long365",
+      "mean_nll": 4.407884844770149
+    },
+    {
+      "family": "diffusion",
+      "method": "spatial_diffuse_g0.15",
+      "mean_nll": 4.4355765156999345
+    },
+    {
+      "family": "drift",
+      "method": "spatial_drift_g0.15",
+      "mean_nll": 4.437079107070501
+    },
+    {
+      "family": "reverse_direction_control",
+      "method": "reverse_drift_g0.15",
+      "mean_nll": 4.441957018591019
+    },
+    {
+      "family": "momentum",
+      "method": "momentum_a80_b0.65",
+      "mean_nll": 4.4811467914004055
+    },
+    {
+      "family": "recent",
+      "method": "recent30_a80",
+      "mean_nll": 4.502791411612347
+    },
+    {
+      "family": "persistence",
+      "method": "persist120_a80",
+      "mean_nll": 4.519009496511528
+    }
+  ],
+  "chosen_best_overall_2023_2024": "long365"
+}

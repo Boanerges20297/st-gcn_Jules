@@ -1282,7 +1282,8 @@ class StateOrchestrator:
             cache_items = []
             for k, v in sorted(exogenous_shocks.items()):
                 if isinstance(v, dict):
-                    cache_items.append((k, float(v.get('intensity', 0.0)), float(v.get('suppression_intensity', 0.0))))
+                    conflict_intensity = v.get('conflict_intensity', v.get('intensity', 0.0))
+                    cache_items.append((k, float(conflict_intensity), float(v.get('suppression_intensity', 0.0))))
                 else:
                     cache_items.append((k, float(v)))
             cache_key = tuple(cache_items)
@@ -1322,7 +1323,10 @@ class StateOrchestrator:
                 for loc_name, info in exogenous_shocks.items():
                     norm_target = normalize_name(loc_name)
                     if isinstance(info, dict):
-                        intensity = float(info.get('intensity', 0.0))
+                        # ``conflict_intensity`` is the canonical field used by
+                        # live exogenous events; ``intensity`` remains supported
+                        # for older callers and saved payloads.
+                        intensity = float(info.get('conflict_intensity', info.get('intensity', 0.0)))
                         suppression = float(info.get('suppression_intensity', 0.0))
                         impact_value = (3.0 if region != 'fortaleza' else 2.5) * intensity
                         relief_value = (1.6 if region != 'fortaleza' else 1.3) * suppression

@@ -417,6 +417,11 @@ def incremental_update_streets_cache(df_new_rows):
 
 def merge(new_data_path):
     print(f"--- INICIANDO MESCLAGEM EM CSV: {new_data_path} ---")
+    # Registrar a versao da base antes da mesclagem. O hash e conferido
+    # novamente antes da gravacao atomica para evitar sobrescrever mudancas
+    # feitas por outro processo enquanto o lote era enriquecido.
+    source_path = Path(OFFICIAL_CSV)
+    original_csv_sha = sha(source_path) if source_path.exists() else None
     
     if os.path.exists(OFFICIAL_CSV):
         df_official = pd.read_csv(OFFICIAL_CSV, low_memory=False)
