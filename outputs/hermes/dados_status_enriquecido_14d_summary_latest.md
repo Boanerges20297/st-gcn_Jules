@@ -1,6 +1,6 @@
 # Resumo Tatico Independente - Ultimos 14 Dias
 
-- Gerado em: 2026-11-04T15:46:43
+- Gerado em: 2026-11-15T17:49:11
 - Janela: 2026-10-22 ate 2026-11-04
 - Data de referencia: 2026-11-04
 - Total de registros: 276

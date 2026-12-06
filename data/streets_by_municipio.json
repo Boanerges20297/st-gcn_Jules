@@ -1,11 +1,6 @@
 {
   "MARACANAU": [
     {
-      "loc": "PARQUE PRESIDENTE VARGAS",
-      "cvli": 1,
-      "score": 8
-    },
-    {
       "loc": "MARACANAU",
       "cvli": 1,
       "score": 4
@@ -49,26 +44,26 @@
       "loc": "ALTO DA MANGUEIRA",
       "cvli": 0,
       "score": 16
+    },
+    {
+      "loc": "MULTIRAO",
+      "cvli": 0,
+      "score": 16
     }
   ],
   "CAUCAIA": [
-    {
-      "loc": "PARQUE SOLEDADE",
-      "cvli": 2,
-      "score": 8
-    },
     {
       "loc": "ANTONIO BEZERRA",
       "cvli": 1,
       "score": 7
     },
     {
-      "loc": "RUA ACAPULCO",
+      "loc": "PARQUE SOLEDADE",
       "cvli": 1,
-      "score": 4
+      "score": 5
     },
     {
-      "loc": "RUA GUSTAVO GOMES DO NASCIMENTO",
+      "loc": "RUA ACAPULCO",
       "cvli": 1,
       "score": 4
     },
@@ -99,6 +94,11 @@
     },
     {
       "loc": "TAQUARA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "COMUNIDADE DOS CARIOCAS",
       "cvli": 0,
       "score": 16
     }
@@ -260,18 +260,54 @@
       "score": 2
     }
   ],
-  "SOLONOPOLE": [
+  "MORAUJO": [
     {
-      "loc": "SOLONOPOLE",
+      "loc": "MORAUJO",
       "cvli": 1,
+      "score": 3
+    }
+  ],
+  "PINDORETAMA": [
+    {
+      "loc": "PINDORETAMA",
+      "cvli": 1,
+      "score": 3
+    }
+  ],
+  "PACAJUS": [
+    {
+      "loc": "RUA DORALICE MARQUÊS DA SILVA",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "PACAJUS",
+      "cvli": 0,
+      "score": 10
+    }
+  ],
+  "SANTANA DO ACARAU": [
+    {
+      "loc": "JOAO ALFREDO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "BAIRRO PEDRAGAL",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "SANTANA DO ACARAU",
+      "cvli": 0,
       "score": 3
     }
   ],
   "ITAITINGA": [
     {
       "loc": "ANCURI",
-      "cvli": 2,
-      "score": 6
+      "cvli": 1,
+      "score": 3
     },
     {
       "loc": "PEDRAS",
@@ -297,88 +333,6 @@
       "loc": "LAJE DOS GATOS",
       "cvli": 0,
       "score": 16
-    }
-  ],
-  "IPUEIRAS": [
-    {
-      "loc": "IPUEIRAS",
-      "cvli": 1,
-      "score": 3
-    }
-  ],
-  "MORAUJO": [
-    {
-      "loc": "MORAUJO",
-      "cvli": 1,
-      "score": 3
-    }
-  ],
-  "PINDORETAMA": [
-    {
-      "loc": "PINDORETAMA",
-      "cvli": 1,
-      "score": 3
-    }
-  ],
-  "PACAJUS": [
-    {
-      "loc": "PACAJUS",
-      "cvli": 1,
-      "score": 13
-    },
-    {
-      "loc": "RUA DORALICE MARQUÊS DA SILVA",
-      "cvli": 1,
-      "score": 4
-    }
-  ],
-  "SANTANA DO ACARAU": [
-    {
-      "loc": "JOAO ALFREDO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "BAIRRO PEDRAGAL",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "SANTANA DO ACARAU",
-      "cvli": 0,
-      "score": 3
-    }
-  ],
-  "JUAZEIRO DO NORTE": [
-    {
-      "loc": "JUAZEIRO DO NORTE",
-      "cvli": 2,
-      "score": 7
-    },
-    {
-      "loc": "RUA MANOEL PIRACA DE SOUZA",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "HORTO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "SANTO ANTONIO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "LAGOA SECA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "RESIDENCIAL NOSSA SENHORA DAS DORES",
-      "cvli": 0,
-      "score": 8
     }
   ],
   "BATURITE": [
@@ -434,11 +388,6 @@
   ],
   "SOBRAL": [
     {
-      "loc": "RUA SANCHO CANAFÍSTULA",
-      "cvli": 1,
-      "score": 14
-    },
-    {
       "loc": "BR-222;BR-403",
       "cvli": 1,
       "score": 5
@@ -452,6 +401,11 @@
       "loc": "COMUNIDADE DO GATO MORTO",
       "cvli": 0,
       "score": 16
+    },
+    {
+      "loc": "RUA SANCHO CANAFÍSTULA",
+      "cvli": 0,
+      "score": 8
     },
     {
       "loc": "JOCELY DANTAS DE ANDRADE TORRES",
@@ -475,11 +429,6 @@
     },
     {
       "loc": "RUA VEREADOR JOÃO LEÔNCIO",
-      "cvli": 0,
-      "score": 1
-    },
-    {
-      "loc": "RODOVIA DEPUTADO ELÍSIO AGUIAR",
       "cvli": 0,
       "score": 1
     }
@@ -515,33 +464,11 @@
       "score": 1
     }
   ],
-  "GROAIRAS": [
+  "IRACEMA": [
     {
-      "loc": "GROAIRAS",
-      "cvli": 0,
-      "score": 1
-    }
-  ],
-  "CRATEUS": [
-    {
-      "loc": "RUA LUIZ LOPES VERAS",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "COHAB",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "RUA CORONEL LÚCIO",
-      "cvli": 0,
-      "score": 9
-    },
-    {
-      "loc": "CRATEUS",
-      "cvli": 0,
-      "score": 1
+      "loc": "AVENIDA MARIA NILDE DE QUEIROZ FARIAS",
+      "cvli": 2,
+      "score": 8
     }
   ],
   "QUITERIANOPOLIS": [
@@ -551,10 +478,66 @@
       "score": 8
     }
   ],
-  "IRACEMA": [
+  "JUCAS": [
     {
-      "loc": "AVENIDA MARIA NILDE DE QUEIROZ FARIAS",
-      "cvli": 2,
+      "loc": "RODOVIA JOSÉ CORREIA BRAGA FILHO",
+      "cvli": 1,
+      "score": 4
+    }
+  ],
+  "SAO BENEDITO": [
+    {
+      "loc": "RUA CORONEL ARISTIDES BARRETO",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "PIMENTEIRA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "INHUCU",
+      "cvli": 0,
+      "score": 8
+    },
+    {
+      "loc": "FAVEIRA CARNAUBAL",
+      "cvli": 0,
+      "score": 8
+    }
+  ],
+  "JAGUARIBE": [
+    {
+      "loc": "CENTRO",
+      "cvli": 1,
+      "score": 4
+    }
+  ],
+  "JUAZEIRO DO NORTE": [
+    {
+      "loc": "RUA MANOEL PIRACA DE SOUZA",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "HORTO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "SANTO ANTONIO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "LAGOA SECA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "RESIDENCIAL NOSSA SENHORA DAS DORES",
+      "cvli": 0,
       "score": 8
     }
   ],
@@ -610,50 +593,21 @@
       "score": 8
     }
   ],
-  "JUCAS": [
+  "MARTINOPOLE": [
     {
-      "loc": "RODOVIA JOSÉ CORREIA BRAGA FILHO",
+      "loc": "RUA RUFINO PEREIRA",
       "cvli": 1,
       "score": 4
-    }
-  ],
-  "JAGUARIBE": [
-    {
-      "loc": "CENTRO",
-      "cvli": 1,
-      "score": 4
-    }
-  ],
-  "SAO BENEDITO": [
-    {
-      "loc": "RUA CORONEL ARISTIDES BARRETO",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "PIMENTEIRA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "INHUCU",
-      "cvli": 0,
-      "score": 8
-    },
-    {
-      "loc": "FAVEIRA CARNAUBAL",
-      "cvli": 0,
-      "score": 8
     }
   ],
   "IPU": [
     {
-      "loc": "PEREIROS",
+      "loc": "AVENIDA JOSÉ CARVALHO DE ARAGÃO",
       "cvli": 1,
       "score": 4
     },
     {
-      "loc": "AVENIDA JOSÉ CARVALHO DE ARAGÃO",
+      "loc": "PEREIROS",
       "cvli": 1,
       "score": 4
     },
@@ -663,84 +617,45 @@
       "score": 5
     }
   ],
-  "INDEPENDENCIA": [
+  "RUSSAS": [
     {
-      "loc": "RUA MAJOR VIERA",
+      "loc": "TRAVESSA MARIA GOMES",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "BOQUEIRAO DE CESARIO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "PEIXE",
+      "cvli": 0,
+      "score": 8
+    },
+    {
+      "loc": "SITIO CANTO",
+      "cvli": 0,
+      "score": 8
+    }
+  ],
+  "MILHA": [
+    {
+      "loc": "RUA JOAQUIM NEMÉSIO PINHEIRO",
       "cvli": 1,
       "score": 4
     }
   ],
-  "PIQUET CARNEIRO": [
+  "MISSAO VELHA": [
     {
-      "loc": "RUA JOSÉ MIGUEL DA SILVA",
-      "cvli": 1,
-      "score": 4
-    }
-  ],
-  "PEDRA BRANCA": [
-    {
-      "loc": "RUA JOAQUIM ALVES TEIXEIRA",
+      "loc": "RUA TABELIÃO JOSÉ JACOME",
       "cvli": 1,
       "score": 4
     },
     {
-      "loc": "TRAVESSA JOSÉ LINDOLFO",
-      "cvli": 1,
-      "score": 4
-    }
-  ],
-  "PARAMBU": [
-    {
-      "loc": "RUA FRANCISCO COTA",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "SANTA RITA",
+      "loc": "ACOAFA",
       "cvli": 0,
       "score": 16
-    },
-    {
-      "loc": "BELEZA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "PLANALTO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "VILA NOVA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "CAIXA D AGUA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "BAIRRO BRASILIA",
-      "cvli": 0,
-      "score": 16
-    }
-  ],
-  "PARACURU": [
-    {
-      "loc": "BECO 2",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "LAGOA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "RUA CORONEL JOSÉ AUSTRAGÉSILO RODRIGUES",
-      "cvli": 0,
-      "score": 1
     }
   ],
   "MORADA NOVA": [
@@ -790,74 +705,87 @@
       "score": 16
     }
   ],
-  "RUSSAS": [
+  "PARACURU": [
     {
-      "loc": "TRAVESSA MARIA GOMES",
+      "loc": "BECO 2",
       "cvli": 1,
       "score": 4
     },
     {
-      "loc": "BOQUEIRAO DE CESARIO",
+      "loc": "LAGOA",
       "cvli": 0,
       "score": 16
     },
     {
-      "loc": "PEIXE",
+      "loc": "RUA CORONEL JOSÉ AUSTRAGÉSILO RODRIGUES",
       "cvli": 0,
-      "score": 8
-    },
-    {
-      "loc": "SITIO CANTO",
-      "cvli": 0,
-      "score": 8
+      "score": 1
     }
   ],
-  "MISSAO VELHA": [
+  "PARAMBU": [
     {
-      "loc": "RUA TABELIÃO JOSÉ JACOME",
+      "loc": "RUA FRANCISCO COTA",
       "cvli": 1,
       "score": 4
     },
     {
-      "loc": "ACOAFA",
+      "loc": "SANTA RITA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "BELEZA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "PLANALTO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "VILA NOVA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "CAIXA D AGUA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "BAIRRO BRASILIA",
       "cvli": 0,
       "score": 16
     }
   ],
-  "MILHA": [
+  "PEDRA BRANCA": [
     {
-      "loc": "RUA JOAQUIM NEMÉSIO PINHEIRO",
-      "cvli": 1,
-      "score": 4
-    }
-  ],
-  "MARTINOPOLE": [
-    {
-      "loc": "RUA RUFINO PEREIRA",
-      "cvli": 1,
-      "score": 4
-    }
-  ],
-  "HORIZONTE": [
-    {
-      "loc": "RUA PROFESSORA MARIA OZELIA COSTA DE OLIVEIRA",
+      "loc": "TRAVESSA JOSÉ LINDOLFO",
       "cvli": 1,
       "score": 4
     },
     {
-      "loc": "VILA CATU",
-      "cvli": 0,
-      "score": 16
+      "loc": "RUA JOAQUIM ALVES TEIXEIRA",
+      "cvli": 1,
+      "score": 4
+    }
+  ],
+  "PIQUET CARNEIRO": [
+    {
+      "loc": "RUA JOSÉ MIGUEL DA SILVA",
+      "cvli": 1,
+      "score": 4
     }
   ],
   "BOA VIAGEM": [
     {
-      "loc": "RUA ANTÔNIO ROCHA BEZERRA",
+      "loc": "RUA MARIA DE ASSIS UCHOA",
       "cvli": 1,
       "score": 4
     },
     {
-      "loc": "RUA MARIA DE ASSIS UCHOA",
+      "loc": "RUA ANTÔNIO ROCHA BEZERRA",
       "cvli": 1,
       "score": 4
     },
@@ -880,40 +808,6 @@
   "CAMPOS SALES": [
     {
       "loc": "TRANSAMAZÔNICA",
-      "cvli": 1,
-      "score": 4
-    }
-  ],
-  "CAMOCIM": [
-    {
-      "loc": "RUA JOSÉ BERNARDINO DE MELO",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "GURIU",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "MACEIO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "RUA GENERAL TIBURCIO CAVALCANTE",
-      "cvli": 0,
-      "score": 5
-    },
-    {
-      "loc": "RUA JOSÉ DE ALENCAR",
-      "cvli": 0,
-      "score": 1
-    }
-  ],
-  "TAUA": [
-    {
-      "loc": "RUA BIBIANA PEREIRA",
       "cvli": 1,
       "score": 4
     }
@@ -961,6 +855,97 @@
     },
     {
       "loc": "ESTRELA",
+      "cvli": 0,
+      "score": 8
+    }
+  ],
+  "CASCAVEL": [
+    {
+      "loc": "AVENIDA OTÁVIO FELICIANO DE SOUZA",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "PLANALTO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "MIRANTE DA SERRA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "BICA",
+      "cvli": 0,
+      "score": 16
+    }
+  ],
+  "CRATEUS": [
+    {
+      "loc": "RUA LUIZ LOPES VERAS",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "COHAB",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "RUA CORONEL LÚCIO",
+      "cvli": 0,
+      "score": 9
+    }
+  ],
+  "CRATO": [
+    {
+      "loc": "AVENIDA THOMAZ OSTERNE DE ALENCAR",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "RUA FRANCISCO BEZERRA",
+      "cvli": 1,
+      "score": 4
+    },
+    {
+      "loc": "GESSO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "CONJUNTO SAO BENTO 1",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "BELA VISTA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "SAO BENTO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "LAGOA ENCANTADA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "VILA LOBOS",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "BAIRRO DO SEMINARIO",
+      "cvli": 0,
+      "score": 8
+    },
+    {
+      "loc": "BATATEIRAS",
       "cvli": 0,
       "score": 8
     }
@@ -1017,85 +1002,23 @@
       "score": 16
     }
   ],
-  "CASCAVEL": [
+  "HORIZONTE": [
     {
-      "loc": "AVENIDA OTÁVIO FELICIANO DE SOUZA",
+      "loc": "RUA PROFESSORA MARIA OZELIA COSTA DE OLIVEIRA",
       "cvli": 1,
       "score": 4
     },
     {
-      "loc": "PLANALTO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "MIRANTE DA SERRA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "BICA",
+      "loc": "VILA CATU",
       "cvli": 0,
       "score": 16
     }
   ],
-  "CRATO": [
+  "PIRES FERREIRA": [
     {
-      "loc": "RUA FRANCISCO BEZERRA",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "AVENIDA THOMAZ OSTERNE DE ALENCAR",
-      "cvli": 1,
-      "score": 4
-    },
-    {
-      "loc": "GESSO",
+      "loc": "TRAVESSA JOÃO INACIO",
       "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "CONJUNTO SAO BENTO 1",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "BELA VISTA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "SAO BENTO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "LAGOA ENCANTADA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "VILA LOBOS",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "BAIRRO DO SEMINARIO",
-      "cvli": 0,
-      "score": 8
-    },
-    {
-      "loc": "BATATEIRAS",
-      "cvli": 0,
-      "score": 8
-    }
-  ],
-  "PORANGA": [
-    {
-      "loc": "RUA JUCELINO KUBITSCHEK",
-      "cvli": 1,
-      "score": 4
+      "score": 1
     }
   ],
   "QUIXERAMOBIM": [
@@ -1110,107 +1033,29 @@
       "score": 7
     }
   ],
-  "UBAJARA": [
+  "PARAMOTI": [
     {
-      "loc": "AVENIDA MONSENHOR GONÇALO EUFRÁSIO",
-      "cvli": 0,
-      "score": 5
-    }
-  ],
-  "QUIXADA": [
-    {
-      "loc": "CAMPO NOVO",
+      "loc": "ARRUDAS",
       "cvli": 0,
       "score": 16
     },
     {
-      "loc": "COHAB",
+      "loc": "MORRO DO MOINHO",
       "cvli": 0,
       "score": 16
     },
     {
-      "loc": "PLANALTO RENASCER",
+      "loc": "BELA VISTA",
       "cvli": 0,
       "score": 16
     },
     {
-      "loc": "PUTIU",
+      "loc": "SERROTE",
       "cvli": 0,
       "score": 16
     },
     {
-      "loc": "CARRASCAL",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "JUATAMA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "CAMPO VELHO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "COMBATE",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "IRAJA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "HERVAL",
-      "cvli": 0,
-      "score": 16
-    }
-  ],
-  "PIRES FERREIRA": [
-    {
-      "loc": "TRAVESSA JOÃO INACIO",
-      "cvli": 0,
-      "score": 1
-    }
-  ],
-  "CARIDADE": [
-    {
-      "loc": "RUA DOUTOR PLÁCIDO PINHO",
-      "cvli": 0,
-      "score": 1
-    }
-  ],
-  "BEBERIBE": [
-    {
-      "loc": "PLANALTO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "PLANALTO NOVO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "COHAB",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "VILA DO FELIX",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "RUA JOĀO GAMA",
-      "cvli": 0,
-      "score": 1
-    },
-    {
-      "loc": "RUA RACINE FACÓ",
+      "loc": "AVENIDA TOMÉ GOMES",
       "cvli": 0,
       "score": 1
     }
@@ -1267,109 +1112,72 @@
       "score": 5
     }
   ],
+  "BEBERIBE": [
+    {
+      "loc": "PLANALTO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "PLANALTO NOVO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "COHAB",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "VILA DO FELIX",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "RUA RACINE FACÓ",
+      "cvli": 0,
+      "score": 1
+    },
+    {
+      "loc": "RUA JOĀO GAMA",
+      "cvli": 0,
+      "score": 1
+    }
+  ],
+  "CAMOCIM": [
+    {
+      "loc": "GURIU",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "MACEIO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "RUA GENERAL TIBURCIO CAVALCANTE",
+      "cvli": 0,
+      "score": 5
+    },
+    {
+      "loc": "RUA JOSÉ DE ALENCAR",
+      "cvli": 0,
+      "score": 1
+    }
+  ],
+  "CARIDADE": [
+    {
+      "loc": "RUA DOUTOR PLÁCIDO PINHO",
+      "cvli": 0,
+      "score": 1
+    }
+  ],
   "GRANJA": [
     {
       "loc": "RUA MIGUEL RODOLFO",
       "cvli": 0,
       "score": 1
-    }
-  ],
-  "PARAMOTI": [
-    {
-      "loc": "ARRUDAS",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "MORRO DO MOINHO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "BELA VISTA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "SERROTE",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "AVENIDA TOMÉ GOMES",
-      "cvli": 0,
-      "score": 1
-    }
-  ],
-  "OROS": [
-    {
-      "loc": "RODOVIA JOSÉ PEREIRA RODRIGUES",
-      "cvli": 0,
-      "score": 1
-    }
-  ],
-  "MONSENHOR TABOSA": [
-    {
-      "loc": "TRIZIDELA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "PRADO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "JUCAS",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "CARRAPICHO",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "QUADRA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "AVENIDA DIMAS RODRIGUES",
-      "cvli": 0,
-      "score": 2
-    }
-  ],
-  "MARANGUAPE": [
-    {
-      "loc": "CACHOEIRA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "BOA VISTA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "RODOVIARIA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "PAPARA",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "LAGOA DO JUVENAL",
-      "cvli": 0,
-      "score": 16
-    },
-    {
-      "loc": "RUA MAJOR NAPOLEÃO LIMA",
-      "cvli": 0,
-      "score": 5
     }
   ],
   "GUAIUBA": [
@@ -1392,6 +1200,13 @@
       "loc": "RUA DOUTOR LEITE DE ANDRADE",
       "cvli": 0,
       "score": 5
+    }
+  ],
+  "ICO": [
+    {
+      "loc": "AVENIDA BRASIL",
+      "cvli": 0,
+      "score": 1
     }
   ],
   "ACARAU": [
@@ -1436,11 +1251,36 @@
       "score": 5
     }
   ],
-  "ICO": [
+  "MONSENHOR TABOSA": [
     {
-      "loc": "AVENIDA BRASIL",
+      "loc": "TRIZIDELA",
       "cvli": 0,
-      "score": 1
+      "score": 16
+    },
+    {
+      "loc": "PRADO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "JUCAS",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "CARRAPICHO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "QUADRA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "AVENIDA DIMAS RODRIGUES",
+      "cvli": 0,
+      "score": 2
     }
   ],
   "COMPLEXO DO PIRAMBU": [
@@ -1720,6 +1560,33 @@
     },
     {
       "loc": "SEM TERRA",
+      "cvli": 0,
+      "score": 16
+    }
+  ],
+  "MARANGUAPE": [
+    {
+      "loc": "CACHOEIRA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "BOA VISTA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "RODOVIARIA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "PAPARA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "LAGOA DO JUVENAL",
       "cvli": 0,
       "score": 16
     }
@@ -3101,6 +2968,58 @@
   "PICUI": [
     {
       "loc": "CONJUNTO METROPOLITANO",
+      "cvli": 0,
+      "score": 16
+    }
+  ],
+  "QUIXADA": [
+    {
+      "loc": "CAMPO NOVO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "COHAB",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "PLANALTO RENASCER",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "PUTIU",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "CARRASCAL",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "JUATAMA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "CAMPO VELHO",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "COMBATE",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "IRAJA",
+      "cvli": 0,
+      "score": 16
+    },
+    {
+      "loc": "HERVAL",
       "cvli": 0,
       "score": 16
     }

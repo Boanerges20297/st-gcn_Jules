@@ -3086,6 +3086,26 @@
         "memory_percent": 91.1
       },
       "resolved": false
+    },
+    {
+      "timestamp": "2026-11-15T11:18:03.086755",
+      "type": "high_error_rate",
+      "severity": "MEDIUM",
+      "message": "Taxa de erro elevada: 5.26%",
+      "details": {
+        "error_rate_percent": 5.263157894736842
+      },
+      "resolved": false
+    },
+    {
+      "timestamp": "2026-11-15T17:49:31.887152",
+      "type": "high_cpu",
+      "severity": "HIGH",
+      "message": "CPU alta: 96.0%",
+      "details": {
+        "cpu_percent": 96.0
+      },
+      "resolved": false
     }
   ]
 }

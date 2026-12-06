@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T15:46:42",
+  "generated_at": "2026-11-15T17:49:10",
   "data_limit": "2026-11-04",
   "source": "src/core/orchestrator.py:get_combined_risk",
   "model": {
@@ -136,7 +136,7 @@
         "name_normalized": "MARACANAU",
         "region": "rmf",
         "territorial_level": "cidade",
-        "risk_score": 77.38,
+        "risk_score": 77.37,
         "risk_level": "crítico",
         "confidence_pct": 95.4,
         "confidence_label": "alta",
@@ -197,7 +197,7 @@
         "name_normalized": "JUAZEIRO DO NORTE",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 61.3,
+        "risk_score": 61.16,
         "risk_level": "alto",
         "confidence_pct": 82.3,
         "confidence_label": "moderada",
@@ -208,14 +208,14 @@
           "recent_cvli_14d": 2,
           "recent_cvli_30d": 2,
           "historical_cvli": 348.0,
-          "neural_score": 45.8,
+          "neural_score": 45.6,
           "tension_score": 100.0,
           "inclusion_score": 100.0,
           "calm_penalty": 33.3,
           "territorial_support_pct": 100.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 100.0,
-          "score_z": 1.66,
+          "score_z": 1.65,
           "peer_percentile": 92.1,
           "dynamic_window_days": 14,
           "base_window_days": 14
@@ -235,13 +235,13 @@
             {
               "key": "sinal_modelo",
               "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 45.8
+              "strength_pct": 45.6
             }
           ],
-          "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | Sinal Poisson do ranking operacional: 45.8%"
+          "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | Sinal Poisson do ranking operacional: 45.6%"
         },
         "manager_feedback": {
-          "leitura_rapida": "JUAZEIRO DO NORTE aparece na posição 4 de 39, com risco 61.3 e nível alto; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "JUAZEIRO DO NORTE aparece na posição 4 de 39, com risco 61.2 e nível alto; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 2 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura consistente, mas ainda pede validação operacional pontual.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -258,7 +258,7 @@
         "name_normalized": "TIANGUA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 45.85,
+        "risk_score": 45.8,
         "risk_level": "moderado",
         "confidence_pct": 88.3,
         "confidence_label": "alta",
@@ -269,7 +269,7 @@
           "recent_cvli_14d": 2,
           "recent_cvli_30d": 5,
           "historical_cvli": 155.0,
-          "neural_score": 17.3,
+          "neural_score": 17.2,
           "tension_score": 100.0,
           "inclusion_score": 100.0,
           "calm_penalty": 10.0,
@@ -302,7 +302,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | CVLI recente na janela de 30 dias: 100.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "TIANGUA aparece na posição 5 de 39, com risco 45.9 e nível moderado; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "TIANGUA aparece na posição 5 de 39, com risco 45.8 e nível moderado; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 5 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura com boa sustentação dos sinais atuais.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -319,7 +319,7 @@
         "name_normalized": "ITAPIPOCA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 43.04,
+        "risk_score": 43.16,
         "risk_level": "moderado",
         "confidence_pct": 87.8,
         "confidence_label": "alta",
@@ -330,14 +330,14 @@
           "recent_cvli_14d": 3,
           "recent_cvli_30d": 4,
           "historical_cvli": 218.0,
-          "neural_score": 13.6,
+          "neural_score": 13.8,
           "tension_score": 100.0,
           "inclusion_score": 100.0,
           "calm_penalty": 26.7,
           "territorial_support_pct": 100.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 100.0,
-          "score_z": 0.94,
+          "score_z": 0.95,
           "peer_percentile": 86.8,
           "dynamic_window_days": 14,
           "base_window_days": 14
@@ -363,7 +363,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | CVLI recente na janela de 30 dias: 80.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "ITAPIPOCA aparece na posição 6 de 39, com risco 43.0 e nível moderado; é prioridade alta de acompanhamento.",
+          "leitura_rapida": "ITAPIPOCA aparece na posição 6 de 39, com risco 43.2 e nível moderado; é prioridade alta de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 4 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura com boa sustentação dos sinais atuais.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -380,7 +380,7 @@
         "name_normalized": "BOA VIAGEM",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 42.07,
+        "risk_score": 42.04,
         "risk_level": "moderado",
         "confidence_pct": 82.4,
         "confidence_label": "moderada",
@@ -424,7 +424,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | CVLI recente na janela de 30 dias: 60.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "BOA VIAGEM aparece na posição 7 de 39, com risco 42.1 e nível moderado; é prioridade alta de acompanhamento.",
+          "leitura_rapida": "BOA VIAGEM aparece na posição 7 de 39, com risco 42.0 e nível moderado; é prioridade alta de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 3 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura consistente, mas ainda pede validação operacional pontual.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -441,7 +441,7 @@
         "name_normalized": "CRATO",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 30.23,
+        "risk_score": 30.24,
         "risk_level": "baixo",
         "confidence_pct": 79.4,
         "confidence_label": "moderada",
@@ -563,7 +563,7 @@
         "name_normalized": "RUSSAS",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 28.6,
+        "risk_score": 28.59,
         "risk_level": "baixo",
         "confidence_pct": 79.0,
         "confidence_label": "moderada",
@@ -624,7 +624,7 @@
         "name_normalized": "ITAPAJE",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 27.85,
+        "risk_score": 27.89,
         "risk_level": "baixo",
         "confidence_pct": 83.8,
         "confidence_label": "moderada",
@@ -635,7 +635,7 @@
           "recent_cvli_14d": 1,
           "recent_cvli_30d": 3,
           "historical_cvli": 119.0,
-          "neural_score": 8.5,
+          "neural_score": 8.6,
           "tension_score": 100.0,
           "inclusion_score": 50.0,
           "calm_penalty": 10.0,
@@ -685,7 +685,7 @@
         "name_normalized": "QUIXADA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 27.44,
+        "risk_score": 27.46,
         "risk_level": "baixo",
         "confidence_pct": 78.8,
         "confidence_label": "moderada",
@@ -729,7 +729,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 50.0% | CVLI recente na janela de 30 dias: 40.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "QUIXADA aparece na posição 12 de 39, com risco 27.4 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "QUIXADA aparece na posição 12 de 39, com risco 27.5 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 2 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura consistente, mas ainda pede validação operacional pontual.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -746,7 +746,7 @@
         "name_normalized": "ARACATI",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 25.9,
+        "risk_score": 25.93,
         "risk_level": "baixo",
         "confidence_pct": 73.4,
         "confidence_label": "moderada",
@@ -1112,7 +1112,7 @@
         "name_normalized": "MORADA NOVA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 4.49,
+        "risk_score": 4.48,
         "risk_level": "baixo",
         "confidence_pct": 37.5,
         "confidence_label": "muito baixa",
@@ -1173,7 +1173,7 @@
         "name_normalized": "AMONTADA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 3.57,
+        "risk_score": 3.59,
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
@@ -1184,7 +1184,7 @@
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
           "historical_cvli": 151.0,
-          "neural_score": 3.7,
+          "neural_score": 3.8,
           "tension_score": 20.0,
           "inclusion_score": 0.0,
           "calm_penalty": 100.0,
@@ -1206,7 +1206,7 @@
             {
               "key": "sinal_modelo",
               "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 3.7
+              "strength_pct": 3.8
             },
             {
               "key": "inclusao_recente",
@@ -1214,7 +1214,7 @@
               "strength_pct": 0.0
             }
           ],
-          "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 3.7% | Atividade recente e vizinhança: 0.0%"
+          "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 3.8% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
           "leitura_rapida": "AMONTADA aparece na posição 20 de 39, com risco 3.6 e nível baixo; é território de atenção tática.",
@@ -1234,7 +1234,7 @@
         "name_normalized": "LIMOEIRO DO NORTE",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 3.56,
+        "risk_score": 3.55,
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
@@ -1278,7 +1278,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 3.7% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "LIMOEIRO DO NORTE aparece na posição 21 de 39, com risco 3.6 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "LIMOEIRO DO NORTE aparece na posição 21 de 39, com risco 3.5 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -1295,7 +1295,7 @@
         "name_normalized": "IGUATU",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 3.51,
+        "risk_score": 3.5,
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
@@ -1352,11 +1352,11 @@
       },
       {
         "rank": 23,
-        "name": "FORQUILHA",
-        "name_normalized": "FORQUILHA",
+        "name": "ITAREMA",
+        "name_normalized": "ITAREMA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 2.93,
+        "risk_score": 2.94,
         "risk_level": "baixo",
         "confidence_pct": 37.3,
         "confidence_label": "muito baixa",
@@ -1366,7 +1366,7 @@
         "metrics": {
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
-          "historical_cvli": 94.0,
+          "historical_cvli": 136.0,
           "neural_score": 2.2,
           "tension_score": 20.0,
           "inclusion_score": 0.0,
@@ -1400,7 +1400,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 2.2% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "FORQUILHA aparece na posição 23 de 39, com risco 2.9 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "ITAREMA aparece na posição 23 de 39, com risco 2.9 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -1413,11 +1413,11 @@
       },
       {
         "rank": 24,
-        "name": "ITAREMA",
-        "name_normalized": "ITAREMA",
+        "name": "FORQUILHA",
+        "name_normalized": "FORQUILHA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 2.91,
+        "risk_score": 2.93,
         "risk_level": "baixo",
         "confidence_pct": 37.3,
         "confidence_label": "muito baixa",
@@ -1427,7 +1427,7 @@
         "metrics": {
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
-          "historical_cvli": 136.0,
+          "historical_cvli": 94.0,
           "neural_score": 2.2,
           "tension_score": 20.0,
           "inclusion_score": 0.0,
@@ -1461,7 +1461,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 2.2% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "ITAREMA aparece na posição 24 de 39, com risco 2.9 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "FORQUILHA aparece na posição 24 de 39, com risco 2.9 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -1482,14 +1482,14 @@
         "risk_level": "baixo",
         "confidence_pct": 35.7,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 39.1,
+        "expressiveness_pct": 39.0,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
           "historical_cvli": 191.0,
-          "neural_score": 6.2,
+          "neural_score": 6.1,
           "tension_score": 0.0,
           "inclusion_score": 0.0,
           "calm_penalty": 100.0,
@@ -1506,7 +1506,7 @@
             {
               "key": "sinal_modelo",
               "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 6.2
+              "strength_pct": 6.1
             },
             {
               "key": "tensao_territorial",
@@ -1519,7 +1519,7 @@
               "strength_pct": 0.0
             }
           ],
-          "summary": "Sinal Poisson do ranking operacional: 6.2% | Tensão territorial: 0.0% | Atividade recente e vizinhança: 0.0%"
+          "summary": "Sinal Poisson do ranking operacional: 6.1% | Tensão territorial: 0.0% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
           "leitura_rapida": "CASCAVEL aparece na posição 25 de 39, com risco 2.6 e nível baixo; é território de atenção tática.",
@@ -1907,7 +1907,7 @@
         "name_normalized": "MARACANAU",
         "region": "rmf",
         "territorial_level": "cidade",
-        "risk_score": 77.38,
+        "risk_score": 77.37,
         "risk_level": "crítico",
         "confidence_pct": 95.4,
         "confidence_label": "alta",
@@ -2284,7 +2284,7 @@
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
           "historical_cvli": 191.0,
-          "neural_score": 6.2,
+          "neural_score": 6.1,
           "tension_score": 0.0,
           "inclusion_score": 0.0,
           "calm_penalty": 100.0,
@@ -2301,7 +2301,7 @@
             {
               "key": "sinal_modelo",
               "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 6.2
+              "strength_pct": 6.1
             },
             {
               "key": "tensao_territorial",
@@ -2314,7 +2314,7 @@
               "strength_pct": 0.0
             }
           ],
-          "summary": "Sinal Poisson do ranking operacional: 6.2% | Tensão territorial: 0.0% | Atividade recente e vizinhança: 0.0%"
+          "summary": "Sinal Poisson do ranking operacional: 6.1% | Tensão territorial: 0.0% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
           "leitura_rapida": "CASCAVEL aparece na posição 8 de 19, com risco 2.6 e nível baixo; é prioridade alta de acompanhamento.",
@@ -3068,7 +3068,7 @@
         "name_normalized": "JUAZEIRO DO NORTE",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 61.3,
+        "risk_score": 61.16,
         "risk_level": "alto",
         "confidence_pct": 82.3,
         "confidence_label": "moderada",
@@ -3079,7 +3079,7 @@
           "recent_cvli_14d": 2,
           "recent_cvli_30d": 2,
           "historical_cvli": 348.0,
-          "neural_score": 45.8,
+          "neural_score": 45.6,
           "tension_score": 100.0,
           "inclusion_score": 100.0,
           "calm_penalty": 33.3,
@@ -3106,13 +3106,13 @@
             {
               "key": "sinal_modelo",
               "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 45.8
+              "strength_pct": 45.6
             }
           ],
-          "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | Sinal Poisson do ranking operacional: 45.8%"
+          "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | Sinal Poisson do ranking operacional: 45.6%"
         },
         "manager_feedback": {
-          "leitura_rapida": "JUAZEIRO DO NORTE aparece na posição 2 de 20, com risco 61.3 e nível alto; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "JUAZEIRO DO NORTE aparece na posição 2 de 20, com risco 61.2 e nível alto; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 2 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura consistente, mas ainda pede validação operacional pontual.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -3129,18 +3129,18 @@
         "name_normalized": "TIANGUA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 45.85,
+        "risk_score": 45.8,
         "risk_level": "moderado",
         "confidence_pct": 88.3,
         "confidence_label": "alta",
-        "expressiveness_pct": 78.1,
+        "expressiveness_pct": 78.0,
         "expressiveness_label": "alta",
         "data_limit": "2026-11-04",
         "metrics": {
           "recent_cvli_14d": 2,
           "recent_cvli_30d": 5,
           "historical_cvli": 155.0,
-          "neural_score": 17.3,
+          "neural_score": 17.2,
           "tension_score": 100.0,
           "inclusion_score": 100.0,
           "calm_penalty": 10.0,
@@ -3173,7 +3173,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | CVLI recente na janela de 30 dias: 100.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "TIANGUA aparece na posição 3 de 20, com risco 45.9 e nível moderado; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "TIANGUA aparece na posição 3 de 20, com risco 45.8 e nível moderado; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 5 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura com boa sustentação dos sinais atuais.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -3190,25 +3190,25 @@
         "name_normalized": "ITAPIPOCA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 43.04,
+        "risk_score": 43.16,
         "risk_level": "moderado",
         "confidence_pct": 87.8,
         "confidence_label": "alta",
-        "expressiveness_pct": 74.3,
+        "expressiveness_pct": 74.4,
         "expressiveness_label": "alta",
         "data_limit": "2026-11-04",
         "metrics": {
           "recent_cvli_14d": 3,
           "recent_cvli_30d": 4,
           "historical_cvli": 218.0,
-          "neural_score": 13.6,
+          "neural_score": 13.8,
           "tension_score": 100.0,
           "inclusion_score": 100.0,
           "calm_penalty": 26.7,
           "territorial_support_pct": 100.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 100.0,
-          "score_z": 0.79,
+          "score_z": 0.8,
           "peer_percentile": 84.2,
           "dynamic_window_days": 14,
           "base_window_days": 14
@@ -3234,7 +3234,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | CVLI recente na janela de 30 dias: 80.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "ITAPIPOCA aparece na posição 4 de 20, com risco 43.0 e nível moderado; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "ITAPIPOCA aparece na posição 4 de 20, com risco 43.2 e nível moderado; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 4 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura com boa sustentação dos sinais atuais.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -3251,7 +3251,7 @@
         "name_normalized": "BOA VIAGEM",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 42.07,
+        "risk_score": 42.04,
         "risk_level": "moderado",
         "confidence_pct": 82.4,
         "confidence_label": "moderada",
@@ -3269,7 +3269,7 @@
           "territorial_support_pct": 100.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 100.0,
-          "score_z": 0.76,
+          "score_z": 0.75,
           "peer_percentile": 78.9,
           "dynamic_window_days": 14,
           "base_window_days": 14
@@ -3295,7 +3295,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 100.0% | CVLI recente na janela de 30 dias: 60.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "BOA VIAGEM aparece na posição 5 de 20, com risco 42.1 e nível moderado; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "BOA VIAGEM aparece na posição 5 de 20, com risco 42.0 e nível moderado; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 3 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura consistente, mas ainda pede validação operacional pontual.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -3312,7 +3312,7 @@
         "name_normalized": "CRATO",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 30.23,
+        "risk_score": 30.24,
         "risk_level": "baixo",
         "confidence_pct": 79.4,
         "confidence_label": "moderada",
@@ -3373,7 +3373,7 @@
         "name_normalized": "RUSSAS",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 28.6,
+        "risk_score": 28.59,
         "risk_level": "baixo",
         "confidence_pct": 79.0,
         "confidence_label": "moderada",
@@ -3434,7 +3434,7 @@
         "name_normalized": "ITAPAJE",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 27.85,
+        "risk_score": 27.89,
         "risk_level": "baixo",
         "confidence_pct": 83.8,
         "confidence_label": "moderada",
@@ -3445,7 +3445,7 @@
           "recent_cvli_14d": 1,
           "recent_cvli_30d": 3,
           "historical_cvli": 119.0,
-          "neural_score": 8.5,
+          "neural_score": 8.6,
           "tension_score": 100.0,
           "inclusion_score": 50.0,
           "calm_penalty": 10.0,
@@ -3495,7 +3495,7 @@
         "name_normalized": "QUIXADA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 27.44,
+        "risk_score": 27.46,
         "risk_level": "baixo",
         "confidence_pct": 78.8,
         "confidence_label": "moderada",
@@ -3539,7 +3539,7 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 50.0% | CVLI recente na janela de 30 dias: 40.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "QUIXADA aparece na posição 9 de 20, com risco 27.4 e nível baixo; é prioridade alta de acompanhamento.",
+          "leitura_rapida": "QUIXADA aparece na posição 9 de 20, com risco 27.5 e nível baixo; é prioridade alta de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 2 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura consistente, mas ainda pede validação operacional pontual.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -3556,7 +3556,7 @@
         "name_normalized": "ARACATI",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 25.9,
+        "risk_score": 25.93,
         "risk_level": "baixo",
         "confidence_pct": 73.4,
         "confidence_label": "moderada",
@@ -3678,7 +3678,7 @@
         "name_normalized": "MORADA NOVA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 4.49,
+        "risk_score": 4.48,
         "risk_level": "baixo",
         "confidence_pct": 37.5,
         "confidence_label": "muito baixa",
@@ -3739,7 +3739,7 @@
         "name_normalized": "AMONTADA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 3.57,
+        "risk_score": 3.59,
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
@@ -3750,7 +3750,7 @@
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
           "historical_cvli": 151.0,
-          "neural_score": 3.7,
+          "neural_score": 3.8,
           "tension_score": 20.0,
           "inclusion_score": 0.0,
           "calm_penalty": 100.0,
@@ -3772,7 +3772,7 @@
             {
               "key": "sinal_modelo",
               "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 3.7
+              "strength_pct": 3.8
             },
             {
               "key": "inclusao_recente",
@@ -3780,7 +3780,7 @@
               "strength_pct": 0.0
             }
           ],
-          "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 3.7% | Atividade recente e vizinhança: 0.0%"
+          "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 3.8% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
           "leitura_rapida": "AMONTADA aparece na posição 13 de 20, com risco 3.6 e nível baixo; é território de atenção tática.",
@@ -3800,7 +3800,7 @@
         "name_normalized": "LIMOEIRO DO NORTE",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 3.56,
+        "risk_score": 3.55,
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
@@ -3818,7 +3818,7 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": -0.78,
+          "score_z": -0.79,
           "peer_percentile": 31.6,
           "dynamic_window_days": 14,
           "base_window_days": 14
@@ -3844,7 +3844,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 3.7% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "LIMOEIRO DO NORTE aparece na posição 14 de 20, com risco 3.6 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "LIMOEIRO DO NORTE aparece na posição 14 de 20, com risco 3.5 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -3861,7 +3861,7 @@
         "name_normalized": "IGUATU",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 3.51,
+        "risk_score": 3.5,
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
@@ -3918,11 +3918,11 @@
       },
       {
         "rank": 16,
-        "name": "FORQUILHA",
-        "name_normalized": "FORQUILHA",
+        "name": "ITAREMA",
+        "name_normalized": "ITAREMA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 2.93,
+        "risk_score": 2.94,
         "risk_level": "baixo",
         "confidence_pct": 37.3,
         "confidence_label": "muito baixa",
@@ -3932,7 +3932,7 @@
         "metrics": {
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
-          "historical_cvli": 94.0,
+          "historical_cvli": 136.0,
           "neural_score": 2.2,
           "tension_score": 20.0,
           "inclusion_score": 0.0,
@@ -3966,7 +3966,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 2.2% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "FORQUILHA aparece na posição 16 de 20, com risco 2.9 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "ITAREMA aparece na posição 16 de 20, com risco 2.9 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -3979,11 +3979,11 @@
       },
       {
         "rank": 17,
-        "name": "ITAREMA",
-        "name_normalized": "ITAREMA",
+        "name": "FORQUILHA",
+        "name_normalized": "FORQUILHA",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 2.91,
+        "risk_score": 2.93,
         "risk_level": "baixo",
         "confidence_pct": 37.3,
         "confidence_label": "muito baixa",
@@ -3993,7 +3993,7 @@
         "metrics": {
           "recent_cvli_14d": 0,
           "recent_cvli_30d": 0,
-          "historical_cvli": 136.0,
+          "historical_cvli": 94.0,
           "neural_score": 2.2,
           "tension_score": 20.0,
           "inclusion_score": 0.0,
@@ -4027,7 +4027,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 2.2% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "ITAREMA aparece na posição 17 de 20, com risco 2.9 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "FORQUILHA aparece na posição 17 de 20, com risco 2.9 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -4166,7 +4166,7 @@
         "name_normalized": "CANINDE",
         "region": "interior",
         "territorial_level": "cidade",
-        "risk_score": 0.23,
+        "risk_score": 0.22,
         "risk_level": "baixo",
         "confidence_pct": 35.1,
         "confidence_label": "muito baixa",
@@ -4229,9 +4229,9 @@
         "name_normalized": "JANGURUSSU",
         "region": "fortaleza",
         "territorial_level": "bairro",
-        "risk_score": 72.26,
-        "risk_level": "crítico",
-        "confidence_pct": 66.3,
+        "risk_score": 55.59,
+        "risk_level": "alto",
+        "confidence_pct": 60.3,
         "confidence_label": "baixa",
         "expressiveness_pct": 100.0,
         "expressiveness_label": "muito alta",
@@ -4242,12 +4242,12 @@
           "historical_cvli": 173.0,
           "neural_score": 100.0,
           "tension_score": 50.0,
-          "inclusion_score": 66.7,
+          "inclusion_score": 0.0,
           "calm_penalty": 63.3,
           "territorial_support_pct": 50.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 50.0,
-          "score_z": 4.78,
+          "score_z": 4.44,
           "peer_percentile": 100.0,
           "dynamic_window_days": 90,
           "base_window_days": 90
@@ -4260,20 +4260,20 @@
               "strength_pct": 100.0
             },
             {
-              "key": "inclusao_recente",
-              "label": "Atividade recente e vizinhança",
-              "strength_pct": 66.7
-            },
-            {
               "key": "tensao_territorial",
               "label": "Tensão territorial",
               "strength_pct": 50.0
+            },
+            {
+              "key": "cvli_recente",
+              "label": "CVLI recente na janela de 30 dias",
+              "strength_pct": 20.0
             }
           ],
-          "summary": "Sinal Poisson do ranking operacional: 100.0% | Atividade recente e vizinhança: 66.7% | Tensão territorial: 50.0%"
+          "summary": "Sinal Poisson do ranking operacional: 100.0% | Tensão territorial: 50.0% | CVLI recente na janela de 30 dias: 20.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "JANGURUSSU aparece na posição 1 de 40, com risco 72.3 e nível crítico; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "JANGURUSSU aparece na posição 1 de 40, com risco 55.6 e nível alto; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de sinal poisson do ranking operacional, com suporte territorial de 50.0% e 1 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está bem destacado no ranking frente aos pares.",
@@ -4294,7 +4294,7 @@
         "risk_level": "moderado",
         "confidence_pct": 75.4,
         "confidence_label": "moderada",
-        "expressiveness_pct": 88.3,
+        "expressiveness_pct": 91.1,
         "expressiveness_label": "muito alta",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -4308,7 +4308,7 @@
           "territorial_support_pct": 100.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 100.0,
-          "score_z": 2.05,
+          "score_z": 2.63,
           "peer_percentile": 97.4,
           "dynamic_window_days": 90,
           "base_window_days": 90
@@ -4347,67 +4347,6 @@
       },
       {
         "rank": 3,
-        "name": "MESSEJANA",
-        "name_normalized": "MESSEJANA",
-        "region": "fortaleza",
-        "territorial_level": "bairro",
-        "risk_score": 33.4,
-        "risk_level": "moderado",
-        "confidence_pct": 44.8,
-        "confidence_label": "muito baixa",
-        "expressiveness_pct": 85.9,
-        "expressiveness_label": "muito alta",
-        "data_limit": "2026-11-04",
-        "metrics": {
-          "recent_cvli_14d": 0,
-          "recent_cvli_30d": 0,
-          "historical_cvli": 132.0,
-          "neural_score": 40.1,
-          "tension_score": 20.0,
-          "inclusion_score": 57.8,
-          "calm_penalty": 100.0,
-          "territorial_support_pct": 20.0,
-          "historical_support_pct": 100.0,
-          "live_support_pct": 0.0,
-          "score_z": 1.86,
-          "peer_percentile": 94.9,
-          "dynamic_window_days": 90,
-          "base_window_days": 90
-        },
-        "explainability": {
-          "top_drivers": [
-            {
-              "key": "inclusao_recente",
-              "label": "Atividade recente e vizinhança",
-              "strength_pct": 57.8
-            },
-            {
-              "key": "sinal_modelo",
-              "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 40.1
-            },
-            {
-              "key": "tensao_territorial",
-              "label": "Tensão territorial",
-              "strength_pct": 20.0
-            }
-          ],
-          "summary": "Atividade recente e vizinhança: 57.8% | Sinal Poisson do ranking operacional: 40.1% | Tensão territorial: 20.0%"
-        },
-        "manager_feedback": {
-          "leitura_rapida": "MESSEJANA aparece na posição 3 de 40, com risco 33.4 e nível moderado; é prioridade imediata de acompanhamento.",
-          "por_que_importa": "O peso principal vem de atividade recente e vizinhança, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
-          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
-          "expressividade_previsao": "O território está bem destacado no ranking frente aos pares.",
-          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
-        },
-        "prediction_details": {
-          "historical_fallback": false,
-          "trend": "stable"
-        }
-      },
-      {
-        "rank": 4,
         "name": "PASSARE",
         "name_normalized": "PASSARE",
         "region": "fortaleza",
@@ -4416,8 +4355,8 @@
         "risk_level": "baixo",
         "confidence_pct": 74.1,
         "confidence_label": "moderada",
-        "expressiveness_pct": 82.7,
-        "expressiveness_label": "alta",
+        "expressiveness_pct": 86.4,
+        "expressiveness_label": "muito alta",
         "data_limit": "2026-11-04",
         "metrics": {
           "recent_cvli_14d": 1,
@@ -4430,8 +4369,8 @@
           "territorial_support_pct": 100.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 100.0,
-          "score_z": 1.51,
-          "peer_percentile": 92.3,
+          "score_z": 1.98,
+          "peer_percentile": 94.9,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -4456,10 +4395,10 @@
           "summary": "Tensão territorial: 100.0% | Atividade recente e vizinhança: 50.0% | CVLI recente na janela de 30 dias: 20.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "PASSARE aparece na posição 4 de 40, com risco 28.8 e nível baixo; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "PASSARE aparece na posição 3 de 40, com risco 28.8 e nível baixo; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 100.0% e 1 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura consistente, mas ainda pede validação operacional pontual.",
-          "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
+          "expressividade_previsao": "O território está bem destacado no ranking frente aos pares.",
           "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
         },
         "prediction_details": {
@@ -4468,7 +4407,7 @@
         }
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "BARRA DO CEARA",
         "name_normalized": "BARRA DO CEARA",
         "region": "fortaleza",
@@ -4477,7 +4416,7 @@
         "risk_level": "baixo",
         "confidence_pct": 40.4,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 77.9,
+        "expressiveness_pct": 81.0,
         "expressiveness_label": "alta",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -4491,8 +4430,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": 0.85,
-          "peer_percentile": 89.7,
+          "score_z": 1.16,
+          "peer_percentile": 92.3,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -4517,7 +4456,68 @@
           "summary": "Sinal Poisson do ranking operacional: 42.5% | Tensão territorial: 20.0% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "BARRA DO CEARA aparece na posição 5 de 40, com risco 19.9 e nível baixo; é prioridade imediata de acompanhamento.",
+          "leitura_rapida": "BARRA DO CEARA aparece na posição 4 de 40, com risco 19.9 e nível baixo; é prioridade imediata de acompanhamento.",
+          "por_que_importa": "O peso principal vem de sinal poisson do ranking operacional, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
+          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
+          "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
+          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
+        },
+        "prediction_details": {
+          "historical_fallback": false,
+          "trend": "stable"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "MESSEJANA",
+        "name_normalized": "MESSEJANA",
+        "region": "fortaleza",
+        "territorial_level": "bairro",
+        "risk_score": 18.96,
+        "risk_level": "baixo",
+        "confidence_pct": 40.1,
+        "confidence_label": "muito baixa",
+        "expressiveness_pct": 79.0,
+        "expressiveness_label": "alta",
+        "data_limit": "2026-11-04",
+        "metrics": {
+          "recent_cvli_14d": 0,
+          "recent_cvli_30d": 0,
+          "historical_cvli": 132.0,
+          "neural_score": 40.1,
+          "tension_score": 20.0,
+          "inclusion_score": 0.0,
+          "calm_penalty": 100.0,
+          "territorial_support_pct": 20.0,
+          "historical_support_pct": 100.0,
+          "live_support_pct": 0.0,
+          "score_z": 1.07,
+          "peer_percentile": 89.7,
+          "dynamic_window_days": 90,
+          "base_window_days": 90
+        },
+        "explainability": {
+          "top_drivers": [
+            {
+              "key": "sinal_modelo",
+              "label": "Sinal Poisson do ranking operacional",
+              "strength_pct": 40.1
+            },
+            {
+              "key": "tensao_territorial",
+              "label": "Tensão territorial",
+              "strength_pct": 20.0
+            },
+            {
+              "key": "inclusao_recente",
+              "label": "Atividade recente e vizinhança",
+              "strength_pct": 0.0
+            }
+          ],
+          "summary": "Sinal Poisson do ranking operacional: 40.1% | Tensão territorial: 20.0% | Atividade recente e vizinhança: 0.0%"
+        },
+        "manager_feedback": {
+          "leitura_rapida": "MESSEJANA aparece na posição 5 de 40, com risco 19.0 e nível baixo; é prioridade imediata de acompanhamento.",
           "por_que_importa": "O peso principal vem de sinal poisson do ranking operacional, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
@@ -4538,7 +4538,7 @@
         "risk_level": "baixo",
         "confidence_pct": 65.8,
         "confidence_label": "baixa",
-        "expressiveness_pct": 75.0,
+        "expressiveness_pct": 76.2,
         "expressiveness_label": "alta",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -4552,7 +4552,7 @@
           "territorial_support_pct": 100.0,
           "historical_support_pct": 72.5,
           "live_support_pct": 100.0,
-          "score_z": 0.57,
+          "score_z": 0.82,
           "peer_percentile": 87.2,
           "dynamic_window_days": 90,
           "base_window_days": 90
@@ -4591,128 +4591,6 @@
       },
       {
         "rank": 7,
-        "name": "BARROSO",
-        "name_normalized": "BARROSO",
-        "region": "fortaleza",
-        "territorial_level": "bairro",
-        "risk_score": 12.14,
-        "risk_level": "baixo",
-        "confidence_pct": 39.3,
-        "confidence_label": "muito baixa",
-        "expressiveness_pct": 72.0,
-        "expressiveness_label": "alta",
-        "data_limit": "2026-11-04",
-        "metrics": {
-          "recent_cvli_14d": 0,
-          "recent_cvli_30d": 0,
-          "historical_cvli": 76.0,
-          "neural_score": 8.6,
-          "tension_score": 20.0,
-          "inclusion_score": 26.0,
-          "calm_penalty": 100.0,
-          "territorial_support_pct": 20.0,
-          "historical_support_pct": 100.0,
-          "live_support_pct": 0.0,
-          "score_z": 0.26,
-          "peer_percentile": 84.6,
-          "dynamic_window_days": 90,
-          "base_window_days": 90
-        },
-        "explainability": {
-          "top_drivers": [
-            {
-              "key": "inclusao_recente",
-              "label": "Atividade recente e vizinhança",
-              "strength_pct": 26.0
-            },
-            {
-              "key": "tensao_territorial",
-              "label": "Tensão territorial",
-              "strength_pct": 20.0
-            },
-            {
-              "key": "sinal_modelo",
-              "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 8.6
-            }
-          ],
-          "summary": "Atividade recente e vizinhança: 26.0% | Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 8.6%"
-        },
-        "manager_feedback": {
-          "leitura_rapida": "BARROSO aparece na posição 7 de 40, com risco 12.1 e nível baixo; é prioridade alta de acompanhamento.",
-          "por_que_importa": "O peso principal vem de atividade recente e vizinhança, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
-          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
-          "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
-          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
-        },
-        "prediction_details": {
-          "historical_fallback": false,
-          "trend": "stable"
-        }
-      },
-      {
-        "rank": 8,
-        "name": "CONJUNTO PALMEIRAS",
-        "name_normalized": "CONJUNTO PALMEIRAS",
-        "region": "fortaleza",
-        "territorial_level": "bairro",
-        "risk_score": 11.84,
-        "risk_level": "baixo",
-        "confidence_pct": 39.0,
-        "confidence_label": "muito baixa",
-        "expressiveness_pct": 70.4,
-        "expressiveness_label": "alta",
-        "data_limit": "2026-11-04",
-        "metrics": {
-          "recent_cvli_14d": 0,
-          "recent_cvli_30d": 0,
-          "historical_cvli": 54.0,
-          "neural_score": 4.6,
-          "tension_score": 17.0,
-          "inclusion_score": 32.9,
-          "calm_penalty": 100.0,
-          "territorial_support_pct": 17.0,
-          "historical_support_pct": 85.0,
-          "live_support_pct": 0.0,
-          "score_z": 0.24,
-          "peer_percentile": 82.1,
-          "dynamic_window_days": 90,
-          "base_window_days": 90
-        },
-        "explainability": {
-          "top_drivers": [
-            {
-              "key": "inclusao_recente",
-              "label": "Atividade recente e vizinhança",
-              "strength_pct": 32.9
-            },
-            {
-              "key": "tensao_territorial",
-              "label": "Tensão territorial",
-              "strength_pct": 17.0
-            },
-            {
-              "key": "sinal_modelo",
-              "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 4.6
-            }
-          ],
-          "summary": "Atividade recente e vizinhança: 32.9% | Tensão territorial: 17.0% | Sinal Poisson do ranking operacional: 4.6%"
-        },
-        "manager_feedback": {
-          "leitura_rapida": "CONJUNTO PALMEIRAS aparece na posição 8 de 40, com risco 11.8 e nível baixo; é prioridade alta de acompanhamento.",
-          "por_que_importa": "O peso principal vem de atividade recente e vizinhança, com suporte territorial de 17.0% e 0 registros recentes na janela de 30 dias.",
-          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
-          "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
-          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
-        },
-        "prediction_details": {
-          "historical_fallback": false,
-          "trend": "stable"
-        }
-      },
-      {
-        "rank": 9,
         "name": "GRANJA LISBOA",
         "name_normalized": "GRANJA LISBOA",
         "region": "fortaleza",
@@ -4721,8 +4599,8 @@
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 68.6,
-        "expressiveness_label": "moderada",
+        "expressiveness_pct": 72.4,
+        "expressiveness_label": "alta",
         "data_limit": "2026-11-04",
         "metrics": {
           "recent_cvli_14d": 0,
@@ -4735,8 +4613,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": 0.19,
-          "peer_percentile": 79.5,
+          "score_z": 0.35,
+          "peer_percentile": 84.6,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -4761,10 +4639,10 @@
           "summary": "Sinal Poisson do ranking operacional: 21.5% | Tensão territorial: 20.0% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "GRANJA LISBOA aparece na posição 9 de 40, com risco 11.1 e nível baixo; é prioridade alta de acompanhamento.",
+          "leitura_rapida": "GRANJA LISBOA aparece na posição 7 de 40, com risco 11.1 e nível baixo; é prioridade alta de acompanhamento.",
           "por_que_importa": "O peso principal vem de sinal poisson do ranking operacional, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
-          "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
+          "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
           "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
         },
         "prediction_details": {
@@ -4773,7 +4651,7 @@
         }
       },
       {
-        "rank": 10,
+        "rank": 8,
         "name": "PREFEITO JOSE WALTER",
         "name_normalized": "PREFEITO JOSE WALTER",
         "region": "fortaleza",
@@ -4782,8 +4660,8 @@
         "risk_level": "baixo",
         "confidence_pct": 49.7,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 66.5,
-        "expressiveness_label": "moderada",
+        "expressiveness_pct": 70.3,
+        "expressiveness_label": "alta",
         "data_limit": "2026-11-04",
         "metrics": {
           "recent_cvli_14d": 0,
@@ -4796,8 +4674,8 @@
           "territorial_support_pct": 50.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 50.0,
-          "score_z": 0.08,
-          "peer_percentile": 76.9,
+          "score_z": 0.22,
+          "peer_percentile": 82.1,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -4822,10 +4700,10 @@
           "summary": "Sinal Poisson do ranking operacional: 20.4% | CVLI recente na janela de 30 dias: 20.0% | Tensão territorial: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "PREFEITO JOSE WALTER aparece na posição 10 de 40, com risco 9.7 e nível baixo; é prioridade alta de acompanhamento.",
+          "leitura_rapida": "PREFEITO JOSE WALTER aparece na posição 8 de 40, com risco 9.7 e nível baixo; é prioridade alta de acompanhamento.",
           "por_que_importa": "O peso principal vem de sinal poisson do ranking operacional, com suporte territorial de 50.0% e 1 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
-          "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
+          "expressividade_previsao": "O território se diferencia do bloco intermediário, mas sem isolamento absoluto.",
           "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
         },
         "prediction_details": {
@@ -4834,68 +4712,7 @@
         }
       },
       {
-        "rank": 11,
-        "name": "ANCURI",
-        "name_normalized": "ANCURI",
-        "region": "fortaleza",
-        "territorial_level": "bairro",
-        "risk_score": 7.88,
-        "risk_level": "baixo",
-        "confidence_pct": 35.3,
-        "confidence_label": "muito baixa",
-        "expressiveness_pct": 64.4,
-        "expressiveness_label": "moderada",
-        "data_limit": "2026-11-04",
-        "metrics": {
-          "recent_cvli_14d": 0,
-          "recent_cvli_30d": 0,
-          "historical_cvli": 35.0,
-          "neural_score": 1.4,
-          "tension_score": 7.5,
-          "inclusion_score": 26.1,
-          "calm_penalty": 100.0,
-          "territorial_support_pct": 7.5,
-          "historical_support_pct": 37.5,
-          "live_support_pct": 0.0,
-          "score_z": -0.06,
-          "peer_percentile": 74.4,
-          "dynamic_window_days": 90,
-          "base_window_days": 90
-        },
-        "explainability": {
-          "top_drivers": [
-            {
-              "key": "inclusao_recente",
-              "label": "Atividade recente e vizinhança",
-              "strength_pct": 26.1
-            },
-            {
-              "key": "tensao_territorial",
-              "label": "Tensão territorial",
-              "strength_pct": 7.5
-            },
-            {
-              "key": "sinal_modelo",
-              "label": "Sinal Poisson do ranking operacional",
-              "strength_pct": 1.4
-            }
-          ],
-          "summary": "Atividade recente e vizinhança: 26.1% | Tensão territorial: 7.5% | Sinal Poisson do ranking operacional: 1.4%"
-        },
-        "manager_feedback": {
-          "leitura_rapida": "ANCURI aparece na posição 11 de 40, com risco 7.9 e nível baixo; é território de atenção tática.",
-          "por_que_importa": "O peso principal vem de atividade recente e vizinhança, com suporte territorial de 7.5% e 0 registros recentes na janela de 30 dias.",
-          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
-          "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
-          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
-        },
-        "prediction_details": {
-          "historical_fallback": false,
-          "trend": "stable"
-        }
-      },
-      {
-        "rank": 12,
+        "rank": 9,
         "name": "PLANALTO AYRTON SENNA",
         "name_normalized": "PLANALTO AYRTON SENNA",
         "region": "fortaleza",
@@ -4904,7 +4721,7 @@
         "risk_level": "baixo",
         "confidence_pct": 37.5,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 62.8,
+        "expressiveness_pct": 67.9,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -4918,8 +4735,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": -0.06,
-          "peer_percentile": 71.8,
+          "score_z": 0.04,
+          "peer_percentile": 79.5,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -4944,7 +4761,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 13.6% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "PLANALTO AYRTON SENNA aparece na posição 12 de 40, com risco 7.8 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "PLANALTO AYRTON SENNA aparece na posição 9 de 40, com risco 7.8 e nível baixo; é prioridade alta de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -4956,7 +4773,7 @@
         }
       },
       {
-        "rank": 13,
+        "rank": 10,
         "name": "CAJAZEIRAS",
         "name_normalized": "CAJAZEIRAS",
         "region": "fortaleza",
@@ -4965,7 +4782,7 @@
         "risk_level": "baixo",
         "confidence_pct": 53.2,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 61.0,
+        "expressiveness_pct": 66.1,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -4979,8 +4796,8 @@
           "territorial_support_pct": 50.0,
           "historical_support_pct": 57.5,
           "live_support_pct": 50.0,
-          "score_z": -0.11,
-          "peer_percentile": 69.2,
+          "score_z": -0.01,
+          "peer_percentile": 76.9,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5005,7 +4822,7 @@
           "summary": "Tensão territorial: 50.0% | CVLI recente na janela de 30 dias: 20.0% | Sinal Poisson do ranking operacional: 4.1%"
         },
         "manager_feedback": {
-          "leitura_rapida": "CAJAZEIRAS aparece na posição 13 de 40, com risco 7.2 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "CAJAZEIRAS aparece na posição 10 de 40, com risco 7.2 e nível baixo; é prioridade alta de acompanhamento.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 50.0% e 1 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5017,7 +4834,7 @@
         }
       },
       {
-        "rank": 14,
+        "rank": 11,
         "name": "SIQUEIRA",
         "name_normalized": "SIQUEIRA",
         "region": "fortaleza",
@@ -5026,7 +4843,7 @@
         "risk_level": "baixo",
         "confidence_pct": 37.6,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 59.2,
+        "expressiveness_pct": 64.2,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5040,8 +4857,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": -0.17,
-          "peer_percentile": 66.7,
+          "score_z": -0.09,
+          "peer_percentile": 74.4,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5066,7 +4883,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 10.3% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "SIQUEIRA aparece na posição 14 de 40, com risco 6.3 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "SIQUEIRA aparece na posição 11 de 40, com risco 6.3 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5078,7 +4895,7 @@
         }
       },
       {
-        "rank": 15,
+        "rank": 12,
         "name": "LAGOA REDONDA",
         "name_normalized": "LAGOA REDONDA",
         "region": "fortaleza",
@@ -5087,7 +4904,7 @@
         "risk_level": "baixo",
         "confidence_pct": 37.5,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 57.5,
+        "expressiveness_pct": 62.5,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5101,8 +4918,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": -0.2,
-          "peer_percentile": 64.1,
+          "score_z": -0.13,
+          "peer_percentile": 71.8,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5127,7 +4944,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 9.3% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "LAGOA REDONDA aparece na posição 15 de 40, com risco 5.9 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "LAGOA REDONDA aparece na posição 12 de 40, com risco 5.9 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5139,7 +4956,68 @@
         }
       },
       {
-        "rank": 16,
+        "rank": 13,
+        "name": "BARROSO",
+        "name_normalized": "BARROSO",
+        "region": "fortaleza",
+        "territorial_level": "bairro",
+        "risk_score": 5.63,
+        "risk_level": "baixo",
+        "confidence_pct": 37.5,
+        "confidence_label": "muito baixa",
+        "expressiveness_pct": 60.8,
+        "expressiveness_label": "moderada",
+        "data_limit": "2026-11-04",
+        "metrics": {
+          "recent_cvli_14d": 0,
+          "recent_cvli_30d": 0,
+          "historical_cvli": 76.0,
+          "neural_score": 8.6,
+          "tension_score": 20.0,
+          "inclusion_score": 0.0,
+          "calm_penalty": 100.0,
+          "territorial_support_pct": 20.0,
+          "historical_support_pct": 100.0,
+          "live_support_pct": 0.0,
+          "score_z": -0.15,
+          "peer_percentile": 69.2,
+          "dynamic_window_days": 90,
+          "base_window_days": 90
+        },
+        "explainability": {
+          "top_drivers": [
+            {
+              "key": "tensao_territorial",
+              "label": "Tensão territorial",
+              "strength_pct": 20.0
+            },
+            {
+              "key": "sinal_modelo",
+              "label": "Sinal Poisson do ranking operacional",
+              "strength_pct": 8.6
+            },
+            {
+              "key": "inclusao_recente",
+              "label": "Atividade recente e vizinhança",
+              "strength_pct": 0.0
+            }
+          ],
+          "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 8.6% | Atividade recente e vizinhança: 0.0%"
+        },
+        "manager_feedback": {
+          "leitura_rapida": "BARROSO aparece na posição 13 de 40, com risco 5.6 e nível baixo; é território de atenção tática.",
+          "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
+          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
+          "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
+          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
+        },
+        "prediction_details": {
+          "historical_fallback": false,
+          "trend": "stable"
+        }
+      },
+      {
+        "rank": 14,
         "name": "QUINTINO CUNHA",
         "name_normalized": "QUINTINO CUNHA",
         "region": "fortaleza",
@@ -5148,7 +5026,7 @@
         "risk_level": "baixo",
         "confidence_pct": 37.5,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 55.6,
+        "expressiveness_pct": 59.0,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5162,8 +5040,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": -0.27,
-          "peer_percentile": 61.5,
+          "score_z": -0.2,
+          "peer_percentile": 66.7,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5188,7 +5066,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 7.3% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "QUINTINO CUNHA aparece na posição 16 de 40, com risco 5.1 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "QUINTINO CUNHA aparece na posição 14 de 40, com risco 5.1 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5200,7 +5078,7 @@
         }
       },
       {
-        "rank": 17,
+        "rank": 15,
         "name": "CRISTO REDENTOR",
         "name_normalized": "CRISTO REDENTOR",
         "region": "fortaleza",
@@ -5209,7 +5087,7 @@
         "risk_level": "baixo",
         "confidence_pct": 37.5,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 53.9,
+        "expressiveness_pct": 57.2,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5223,8 +5101,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": -0.32,
-          "peer_percentile": 59.0,
+          "score_z": -0.27,
+          "peer_percentile": 64.1,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5249,7 +5127,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 5.7% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "CRISTO REDENTOR aparece na posição 17 de 40, com risco 4.4 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "CRISTO REDENTOR aparece na posição 15 de 40, com risco 4.4 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5261,7 +5139,7 @@
         }
       },
       {
-        "rank": 18,
+        "rank": 16,
         "name": "GRANJA PORTUGAL",
         "name_normalized": "GRANJA PORTUGAL",
         "region": "fortaleza",
@@ -5270,7 +5148,7 @@
         "risk_level": "baixo",
         "confidence_pct": 37.3,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 52.2,
+        "expressiveness_pct": 55.5,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5284,8 +5162,8 @@
           "territorial_support_pct": 19.5,
           "historical_support_pct": 97.5,
           "live_support_pct": 0.0,
-          "score_z": -0.34,
-          "peer_percentile": 56.4,
+          "score_z": -0.29,
+          "peer_percentile": 61.5,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5310,7 +5188,7 @@
           "summary": "Tensão territorial: 19.5% | Sinal Poisson do ranking operacional: 5.1% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "GRANJA PORTUGAL aparece na posição 18 de 40, com risco 4.1 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "GRANJA PORTUGAL aparece na posição 16 de 40, com risco 4.1 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 19.5% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5322,7 +5200,7 @@
         }
       },
       {
-        "rank": 19,
+        "rank": 17,
         "name": "VICENTE PINZON",
         "name_normalized": "VICENTE PINZON",
         "region": "fortaleza",
@@ -5331,7 +5209,7 @@
         "risk_level": "baixo",
         "confidence_pct": 37.4,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 50.6,
+        "expressiveness_pct": 54.0,
         "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5345,8 +5223,8 @@
           "territorial_support_pct": 20.0,
           "historical_support_pct": 100.0,
           "live_support_pct": 0.0,
-          "score_z": -0.34,
-          "peer_percentile": 53.8,
+          "score_z": -0.3,
+          "peer_percentile": 59.0,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5371,7 +5249,7 @@
           "summary": "Tensão territorial: 20.0% | Sinal Poisson do ranking operacional: 4.9% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "VICENTE PINZON aparece na posição 19 de 40, com risco 4.1 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "VICENTE PINZON aparece na posição 17 de 40, com risco 4.1 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 20.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5383,7 +5261,7 @@
         }
       },
       {
-        "rank": 20,
+        "rank": 18,
         "name": "PICI",
         "name_normalized": "PICI",
         "region": "fortaleza",
@@ -5392,8 +5270,8 @@
         "risk_level": "baixo",
         "confidence_pct": 37.1,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 49.1,
-        "expressiveness_label": "baixa",
+        "expressiveness_pct": 52.4,
+        "expressiveness_label": "moderada",
         "data_limit": "2026-11-04",
         "metrics": {
           "recent_cvli_14d": 0,
@@ -5406,8 +5284,8 @@
           "territorial_support_pct": 19.0,
           "historical_support_pct": 95.0,
           "live_support_pct": 0.0,
-          "score_z": -0.35,
-          "peer_percentile": 51.3,
+          "score_z": -0.31,
+          "peer_percentile": 56.4,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5432,7 +5310,7 @@
           "summary": "Tensão territorial: 19.0% | Sinal Poisson do ranking operacional: 4.8% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "PICI aparece na posição 20 de 40, com risco 4.0 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "PICI aparece na posição 18 de 40, com risco 4.0 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 19.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5444,7 +5322,68 @@
         }
       },
       {
-        "rank": 21,
+        "rank": 19,
+        "name": "CONJUNTO PALMEIRAS",
+        "name_normalized": "CONJUNTO PALMEIRAS",
+        "region": "fortaleza",
+        "territorial_level": "bairro",
+        "risk_score": 3.62,
+        "risk_level": "baixo",
+        "confidence_pct": 36.3,
+        "confidence_label": "muito baixa",
+        "expressiveness_pct": 50.6,
+        "expressiveness_label": "moderada",
+        "data_limit": "2026-11-04",
+        "metrics": {
+          "recent_cvli_14d": 0,
+          "recent_cvli_30d": 0,
+          "historical_cvli": 54.0,
+          "neural_score": 4.6,
+          "tension_score": 17.0,
+          "inclusion_score": 0.0,
+          "calm_penalty": 100.0,
+          "territorial_support_pct": 17.0,
+          "historical_support_pct": 85.0,
+          "live_support_pct": 0.0,
+          "score_z": -0.34,
+          "peer_percentile": 53.8,
+          "dynamic_window_days": 90,
+          "base_window_days": 90
+        },
+        "explainability": {
+          "top_drivers": [
+            {
+              "key": "tensao_territorial",
+              "label": "Tensão territorial",
+              "strength_pct": 17.0
+            },
+            {
+              "key": "sinal_modelo",
+              "label": "Sinal Poisson do ranking operacional",
+              "strength_pct": 4.6
+            },
+            {
+              "key": "inclusao_recente",
+              "label": "Atividade recente e vizinhança",
+              "strength_pct": 0.0
+            }
+          ],
+          "summary": "Tensão territorial: 17.0% | Sinal Poisson do ranking operacional: 4.6% | Atividade recente e vizinhança: 0.0%"
+        },
+        "manager_feedback": {
+          "leitura_rapida": "CONJUNTO PALMEIRAS aparece na posição 19 de 40, com risco 3.6 e nível baixo; é território de atenção tática.",
+          "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 17.0% e 0 registros recentes na janela de 30 dias.",
+          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
+          "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
+          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
+        },
+        "prediction_details": {
+          "historical_fallback": false,
+          "trend": "stable"
+        }
+      },
+      {
+        "rank": 20,
         "name": "BOM JARDIM",
         "name_normalized": "BOM JARDIM",
         "region": "fortaleza",
@@ -5453,7 +5392,7 @@
         "risk_level": "baixo",
         "confidence_pct": 36.5,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 47.4,
+        "expressiveness_pct": 49.1,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5467,8 +5406,8 @@
           "territorial_support_pct": 17.5,
           "historical_support_pct": 87.5,
           "live_support_pct": 0.0,
-          "score_z": -0.38,
-          "peer_percentile": 48.7,
+          "score_z": -0.35,
+          "peer_percentile": 51.3,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5493,7 +5432,7 @@
           "summary": "Tensão territorial: 17.5% | Sinal Poisson do ranking operacional: 4.3% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "BOM JARDIM aparece na posição 21 de 40, com risco 3.5 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "BOM JARDIM aparece na posição 20 de 40, com risco 3.5 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 17.5% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5505,7 +5444,7 @@
         }
       },
       {
-        "rank": 22,
+        "rank": 21,
         "name": "CARLITO PAMPLONA",
         "name_normalized": "CARLITO PAMPLONA",
         "region": "fortaleza",
@@ -5514,7 +5453,7 @@
         "risk_level": "baixo",
         "confidence_pct": 35.9,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 45.7,
+        "expressiveness_pct": 47.4,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5528,8 +5467,8 @@
           "territorial_support_pct": 16.0,
           "historical_support_pct": 80.0,
           "live_support_pct": 0.0,
-          "score_z": -0.41,
-          "peer_percentile": 46.2,
+          "score_z": -0.38,
+          "peer_percentile": 48.7,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5554,7 +5493,7 @@
           "summary": "Tensão territorial: 16.0% | Sinal Poisson do ranking operacional: 3.7% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "CARLITO PAMPLONA aparece na posição 22 de 40, com risco 3.1 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "CARLITO PAMPLONA aparece na posição 21 de 40, com risco 3.1 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 16.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5566,7 +5505,7 @@
         }
       },
       {
-        "rank": 23,
+        "rank": 22,
         "name": "BONSUCESSO",
         "name_normalized": "BONSUCESSO",
         "region": "fortaleza",
@@ -5575,7 +5514,7 @@
         "risk_level": "baixo",
         "confidence_pct": 35.6,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 44.1,
+        "expressiveness_pct": 45.8,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5589,8 +5528,8 @@
           "territorial_support_pct": 15.0,
           "historical_support_pct": 75.0,
           "live_support_pct": 0.0,
-          "score_z": -0.42,
-          "peer_percentile": 43.6,
+          "score_z": -0.4,
+          "peer_percentile": 46.2,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5615,7 +5554,7 @@
           "summary": "Tensão territorial: 15.0% | Sinal Poisson do ranking operacional: 3.5% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "BONSUCESSO aparece na posição 23 de 40, com risco 3.0 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "BONSUCESSO aparece na posição 22 de 40, com risco 3.0 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 15.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5627,7 +5566,7 @@
         }
       },
       {
-        "rank": 24,
+        "rank": 23,
         "name": "JARDIM DAS OLIVEIRAS",
         "name_normalized": "JARDIM DAS OLIVEIRAS",
         "region": "fortaleza",
@@ -5636,7 +5575,7 @@
         "risk_level": "baixo",
         "confidence_pct": 35.6,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 42.5,
+        "expressiveness_pct": 44.2,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5650,8 +5589,8 @@
           "territorial_support_pct": 15.0,
           "historical_support_pct": 75.0,
           "live_support_pct": 0.0,
-          "score_z": -0.43,
-          "peer_percentile": 41.0,
+          "score_z": -0.41,
+          "peer_percentile": 43.6,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5676,7 +5615,7 @@
           "summary": "Tensão territorial: 15.0% | Sinal Poisson do ranking operacional: 3.3% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "JARDIM DAS OLIVEIRAS aparece na posição 24 de 40, com risco 2.9 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "JARDIM DAS OLIVEIRAS aparece na posição 23 de 40, com risco 2.9 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 15.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5688,7 +5627,7 @@
         }
       },
       {
-        "rank": 25,
+        "rank": 24,
         "name": "ANTONIO BEZERRA",
         "name_normalized": "ANTONIO BEZERRA",
         "region": "fortaleza",
@@ -5697,7 +5636,7 @@
         "risk_level": "baixo",
         "confidence_pct": 34.7,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 41.0,
+        "expressiveness_pct": 42.6,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5711,8 +5650,8 @@
           "territorial_support_pct": 12.5,
           "historical_support_pct": 62.5,
           "live_support_pct": 0.0,
-          "score_z": -0.43,
-          "peer_percentile": 38.5,
+          "score_z": -0.41,
+          "peer_percentile": 41.0,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5737,7 +5676,7 @@
           "summary": "Tensão territorial: 12.5% | Sinal Poisson do ranking operacional: 3.8% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "ANTONIO BEZERRA aparece na posição 25 de 40, com risco 2.9 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "ANTONIO BEZERRA aparece na posição 24 de 40, com risco 2.9 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 12.5% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5749,7 +5688,7 @@
         }
       },
       {
-        "rank": 26,
+        "rank": 25,
         "name": "CANINDEZINHO",
         "name_normalized": "CANINDEZINHO",
         "region": "fortaleza",
@@ -5758,7 +5697,7 @@
         "risk_level": "baixo",
         "confidence_pct": 35.0,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 39.4,
+        "expressiveness_pct": 41.0,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5772,8 +5711,8 @@
           "territorial_support_pct": 13.5,
           "historical_support_pct": 67.5,
           "live_support_pct": 0.0,
-          "score_z": -0.46,
-          "peer_percentile": 35.9,
+          "score_z": -0.44,
+          "peer_percentile": 38.5,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5798,7 +5737,7 @@
           "summary": "Tensão territorial: 13.5% | Sinal Poisson do ranking operacional: 2.9% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "CANINDEZINHO aparece na posição 26 de 40, com risco 2.6 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "CANINDEZINHO aparece na posição 25 de 40, com risco 2.6 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 13.5% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5810,7 +5749,7 @@
         }
       },
       {
-        "rank": 27,
+        "rank": 26,
         "name": "MANOEL SATIRO",
         "name_normalized": "MANOEL SATIRO",
         "region": "fortaleza",
@@ -5819,7 +5758,7 @@
         "risk_level": "baixo",
         "confidence_pct": 35.0,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 37.8,
+        "expressiveness_pct": 39.4,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5833,8 +5772,8 @@
           "territorial_support_pct": 13.5,
           "historical_support_pct": 67.5,
           "live_support_pct": 0.0,
-          "score_z": -0.46,
-          "peer_percentile": 33.3,
+          "score_z": -0.44,
+          "peer_percentile": 35.9,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5859,7 +5798,7 @@
           "summary": "Tensão territorial: 13.5% | Sinal Poisson do ranking operacional: 2.8% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "MANOEL SATIRO aparece na posição 27 de 40, com risco 2.5 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "MANOEL SATIRO aparece na posição 26 de 40, com risco 2.5 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 13.5% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5871,7 +5810,7 @@
         }
       },
       {
-        "rank": 28,
+        "rank": 27,
         "name": "VILA VELHA",
         "name_normalized": "VILA VELHA",
         "region": "fortaleza",
@@ -5880,7 +5819,7 @@
         "risk_level": "baixo",
         "confidence_pct": 34.8,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 36.3,
+        "expressiveness_pct": 37.8,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5894,8 +5833,8 @@
           "territorial_support_pct": 13.0,
           "historical_support_pct": 65.0,
           "live_support_pct": 0.0,
-          "score_z": -0.46,
-          "peer_percentile": 30.8,
+          "score_z": -0.45,
+          "peer_percentile": 33.3,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5920,7 +5859,7 @@
           "summary": "Tensão territorial: 13.0% | Sinal Poisson do ranking operacional: 2.7% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "VILA VELHA aparece na posição 28 de 40, com risco 2.5 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "VILA VELHA aparece na posição 27 de 40, com risco 2.5 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 13.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5932,7 +5871,7 @@
         }
       },
       {
-        "rank": 29,
+        "rank": 28,
         "name": "EDSON QUEIROZ",
         "name_normalized": "EDSON QUEIROZ",
         "region": "fortaleza",
@@ -5941,7 +5880,7 @@
         "risk_level": "baixo",
         "confidence_pct": 34.5,
         "confidence_label": "muito baixa",
-        "expressiveness_pct": 34.6,
+        "expressiveness_pct": 36.3,
         "expressiveness_label": "baixa",
         "data_limit": "2026-11-04",
         "metrics": {
@@ -5955,8 +5894,8 @@
           "territorial_support_pct": 12.0,
           "historical_support_pct": 60.0,
           "live_support_pct": 0.0,
-          "score_z": -0.48,
-          "peer_percentile": 28.2,
+          "score_z": -0.46,
+          "peer_percentile": 30.8,
           "dynamic_window_days": 90,
           "base_window_days": 90
         },
@@ -5981,7 +5920,7 @@
           "summary": "Tensão territorial: 12.0% | Sinal Poisson do ranking operacional: 2.5% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "EDSON QUEIROZ aparece na posição 29 de 40, com risco 2.3 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "EDSON QUEIROZ aparece na posição 28 de 40, com risco 2.3 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 12.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -5993,12 +5932,73 @@
         }
       },
       {
-        "rank": 30,
+        "rank": 29,
         "name": "PAUPINA",
         "name_normalized": "PAUPINA",
         "region": "fortaleza",
         "territorial_level": "bairro",
         "risk_score": 2.09,
+        "risk_level": "baixo",
+        "confidence_pct": 34.1,
+        "confidence_label": "muito baixa",
+        "expressiveness_pct": 34.6,
+        "expressiveness_label": "baixa",
+        "data_limit": "2026-11-04",
+        "metrics": {
+          "recent_cvli_14d": 0,
+          "recent_cvli_30d": 0,
+          "historical_cvli": 42.0,
+          "neural_score": 2.3,
+          "tension_score": 11.0,
+          "inclusion_score": 0.0,
+          "calm_penalty": 100.0,
+          "territorial_support_pct": 11.0,
+          "historical_support_pct": 55.0,
+          "live_support_pct": 0.0,
+          "score_z": -0.48,
+          "peer_percentile": 28.2,
+          "dynamic_window_days": 90,
+          "base_window_days": 90
+        },
+        "explainability": {
+          "top_drivers": [
+            {
+              "key": "tensao_territorial",
+              "label": "Tensão territorial",
+              "strength_pct": 11.0
+            },
+            {
+              "key": "sinal_modelo",
+              "label": "Sinal Poisson do ranking operacional",
+              "strength_pct": 2.3
+            },
+            {
+              "key": "inclusao_recente",
+              "label": "Atividade recente e vizinhança",
+              "strength_pct": 0.0
+            }
+          ],
+          "summary": "Tensão territorial: 11.0% | Sinal Poisson do ranking operacional: 2.3% | Atividade recente e vizinhança: 0.0%"
+        },
+        "manager_feedback": {
+          "leitura_rapida": "PAUPINA aparece na posição 29 de 40, com risco 2.1 e nível baixo; é território de atenção tática.",
+          "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 11.0% e 0 registros recentes na janela de 30 dias.",
+          "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
+          "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
+          "proxima_acao": "Verificar eventos recentes, pressão territorial e coerência com inteligência local antes da próxima atualização do ranking."
+        },
+        "prediction_details": {
+          "historical_fallback": false,
+          "trend": "stable"
+        }
+      },
+      {
+        "rank": 30,
+        "name": "CENTRO",
+        "name_normalized": "CENTRO",
+        "region": "fortaleza",
+        "territorial_level": "bairro",
+        "risk_score": 2.08,
         "risk_level": "baixo",
         "confidence_pct": 34.1,
         "confidence_label": "muito baixa",
@@ -6016,7 +6016,7 @@
           "territorial_support_pct": 11.0,
           "historical_support_pct": 55.0,
           "live_support_pct": 0.0,
-          "score_z": -0.49,
+          "score_z": -0.48,
           "peer_percentile": 25.6,
           "dynamic_window_days": 90,
           "base_window_days": 90
@@ -6042,7 +6042,7 @@
           "summary": "Tensão territorial: 11.0% | Sinal Poisson do ranking operacional: 2.3% | Atividade recente e vizinhança: 0.0%"
         },
         "manager_feedback": {
-          "leitura_rapida": "PAUPINA aparece na posição 30 de 40, com risco 2.1 e nível baixo; é território de atenção tática.",
+          "leitura_rapida": "CENTRO aparece na posição 30 de 40, com risco 2.1 e nível baixo; é território de atenção tática.",
           "por_que_importa": "O peso principal vem de tensão territorial, com suporte territorial de 11.0% e 0 registros recentes na janela de 30 dias.",
           "confianca_limites": "Leitura sensível a ruído; requer conferência adicional antes de decisão forte.",
           "expressividade_previsao": "O território está próximo de pares vizinhos e pode oscilar no próximo ciclo.",
@@ -6060,21 +6060,21 @@
     "latest_md": "outputs/hermes/risk_snapshot_latest.md",
     "latest_brief": "outputs/hermes/risk_brief_latest.md",
     "latest_csv": "outputs/hermes/risk_snapshot_latest.csv",
-    "history_json": "outputs/hermes/history/risk_snapshot_20261104_154642.json",
-    "history_md": "outputs/hermes/history/risk_snapshot_20261104_154642.md",
-    "history_brief": "outputs/hermes/history/risk_brief_20261104_154642.md",
-    "history_csv": "outputs/hermes/history/risk_snapshot_20261104_154642.csv",
+    "history_json": "outputs/hermes/history/risk_snapshot_20261115_174910.json",
+    "history_md": "outputs/hermes/history/risk_snapshot_20261115_174910.md",
+    "history_brief": "outputs/hermes/history/risk_brief_20261115_174910.md",
+    "history_csv": "outputs/hermes/history/risk_snapshot_20261115_174910.csv",
     "latest_status_enriquecido_14d_csv": "outputs/hermes/dados_status_enriquecido_14d_latest.csv",
-    "history_status_enriquecido_14d_csv": "outputs/hermes/history/dados_status_enriquecido_14d_20261104_154642.csv",
+    "history_status_enriquecido_14d_csv": "outputs/hermes/history/dados_status_enriquecido_14d_20261115_174910.csv",
     "status_enriquecido_14d_source": "data/raw/dados_status_ocorrencias_gerais_ENRIQUECIDO.csv",
     "latest_csv_fortaleza": "outputs/hermes/risk_fortaleza_latest.csv",
     "latest_csv_rmf": "outputs/hermes/risk_rmf_latest.csv",
     "latest_csv_interior": "outputs/hermes/risk_interior_latest.csv",
-    "history_csv_fortaleza": "outputs/hermes/history/risk_fortaleza_20261104_154642.csv",
-    "history_csv_rmf": "outputs/hermes/history/risk_rmf_20261104_154642.csv",
-    "history_csv_interior": "outputs/hermes/history/risk_interior_20261104_154642.csv",
+    "history_csv_fortaleza": "outputs/hermes/history/risk_fortaleza_20261115_174910.csv",
+    "history_csv_rmf": "outputs/hermes/history/risk_rmf_20261115_174910.csv",
+    "history_csv_interior": "outputs/hermes/history/risk_interior_20261115_174910.csv",
     "latest_ruas_criticas_csv": "outputs/hermes/ruas_criticas_latest.csv",
-    "history_ruas_criticas_csv": "outputs/hermes/history/ruas_criticas_20261104_154642.csv"
+    "history_ruas_criticas_csv": "outputs/hermes/history/ruas_criticas_20261115_174910.csv"
   },
   "status_enriquecido_14d": {
     "source": "data/raw/dados_status_ocorrencias_gerais_ENRIQUECIDO.csv",
