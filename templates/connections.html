@@ -393,6 +393,9 @@
     </header>
 
     <main class="main-container">
+{% if stgat_replay_mode %}<p class="small" role="status"><strong>ST-GAT + RL | Replay hist&oacute;rico | Fortaleza | 85/7 dias.</strong> &Iacute;ndice relativo, n&atilde;o criticidade calibrada; outras regi&otilde;es n&atilde;o integram este replay.</p>{% endif %}
+
+
         <!-- Overlay de Carregamento de Filtro -->
         <div id="filter-loader" class="filter-overlay">
             <div class="filter-loader-content">
@@ -592,8 +595,8 @@
             const meta = riskData.meta || {};
             const counts = meta.counts || {};
             const thresholds = meta.risk_thresholds || {};
-            const criticalMin = Number(thresholds.critical_min ?? 71);
-            const highMin = Number(thresholds.high_min ?? 51);
+            const criticalMin = Number(thresholds.critical_min ?? {{ risk_thresholds.critical_min }});
+            const highMin = Number(thresholds.high_min ?? {{ risk_thresholds.high_min }});
             const criticalFromMeta = Number(
                 counts['crítico'] ?? counts['critico'] ?? 0
             );
@@ -642,9 +645,9 @@
                 temperaturePct = Number((sum / data.length).toFixed(1));
             }
 
-            const criticalMin = Number(thresholds.critical_min ?? 71);
-            const highMin = Number(thresholds.high_min ?? 51);
-            const moderateMin = Number(thresholds.moderate_min ?? 31);
+            const criticalMin = Number(thresholds.critical_min ?? {{ risk_thresholds.critical_min }});
+            const highMin = Number(thresholds.high_min ?? {{ risk_thresholds.high_min }});
+            const moderateMin = Number(thresholds.moderate_min ?? {{ risk_thresholds.moderate_min }});
             let temperatureLabel = 'Baixo';
             let temperatureColor = '#A8DADC';
 
@@ -778,7 +781,7 @@
                             <div style="font-size: 0.75rem; color: var(--text-muted)">${factionBadge(node.faction)}</div>
                         </td>
                         <td><span class="badge bg-dark border border-secondary">${regionLabel}</span></td>
-                        <td class="fw-bold">${score.toFixed(1)}%</td>
+                        <td class="fw-bold">${score.toFixed(1)} pts</td>
                         <td class="text-center">${trendIcon}</td>
                         <td><span class="risk-badge ${riskClass} btn-popover-trigger" ${popoverAttr} style="cursor:pointer;">${node.status_label}</span></td>
                     </tr>

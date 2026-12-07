@@ -1,0 +1,17 @@
+[
+  {
+    "id": "criticality-2026-12-06",
+    "title": "Por que o corte crítico mudou de 71 para 47 pontos?",
+    "date": "2026-12-06",
+    "status": "Aplicado no código local · evidência preliminar",
+    "tags": [
+      "criticidade",
+      "Poisson",
+      "CVLI",
+      "painel"
+    ],
+    "decision": "Adotar os cortes de 10, 28 e 47 pontos no índice territorial.",
+    "evidence": "O ajuste usou cinco janelas históricas e o teste reservou três janelas posteriores. Com 47 pontos, o painel detectaria 10 de 14 casos críticos em 17 alertas (F1 de 64,5%). Com 71, seriam 6 de 14 casos em 9 alertas (F1 de 52,2%).",
+    "limits": "O teste definiu caso crítico como três ou mais mortes por CVLI nos 14 dias após a emissão. Usou previsões arquivadas do ranking Poisson e ainda precisa de validação prospectiva no painel híbrido."
+  }
+]

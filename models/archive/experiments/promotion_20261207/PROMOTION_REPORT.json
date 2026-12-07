@@ -1,0 +1,18 @@
+{
+  "status": "active_research_package_promoted",
+  "old": "models/active/experiments/stgat_121_w85_h7_rl",
+  "new": "models/active/stgat_121_w85_h7_rl",
+  "hashes": {
+    "manifest.json": "817cb48c19cf8634fa142e68cc4b959f4309cf2616fa9f961eac57d493d0de6b",
+    "observed.npz": "c37a7e78c7961f91ff3690f5f5c5c75b7a199104a3b8680fb0944f5f0093b594",
+    "observed_a0ad7c07345d9be9.npz": "1024a6377f10eb0cfa0508178f8fd76ecf07c2da71f5caef5db23cd4963f0302",
+    "stg_at_2026.pth": "5ff969140aa420ea97bd5618dc1d04865c8b732e161989cfe275b0dcf884f426",
+    "stg_at_2027.pth": "569e631e463a93db7f81e9770ccc0fb850cc8c131e749c8e8fafb62a2bc4dc39",
+    "stg_at_2028.pth": "67b8e659af41fb6b54f690a7f9626ff2661708fe23444662ee3e7ec651b1aeab",
+    "validation.json": "44991da77f0b608add5a540021c142d4901510814842fca61bdb817892647d1c"
+  },
+  "legacy_backup": "models\\archive\\experiments\\promotion_20261207",
+  "legacy_retired": false,
+  "default_runtime_changed": false,
+  "reason": "Legacy operational APIs still depend on Poisson; research manifest remains unchanged."
+}

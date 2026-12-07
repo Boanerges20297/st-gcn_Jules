@@ -1,0 +1,23 @@
+{
+  "model": "adaptive_121_w14_h2",
+  "archived_on": "2026-12-06",
+  "status": "retired_archived",
+  "active_copy_retained_until_validated_cutover": false,
+  "source_dataset": "research\\all_official_training\\occurrences_full_coverage.csv",
+  "source_sha256": "272f76f1c5e61c5fee3241571841c14a15a4e82be1d1416472e3c1a9d1d18651",
+  "files": {
+    "adaptive_controller_report.json": "e7cd6025e5c5ad9e7d74a7d7adcbe97b179fb15ab5cddc5d0a5a727a6fcd0f94",
+    "adaptive_controller_weights.csv": "e464cca52361d5a8bc8c36e34265313bca7e96ec95e0f1d5e8a62d2d7e85d2b4",
+    "manifest.json": "77befcfe269084de806608293eea6c0cff2f2978a4903c2145acfddbd5d7ef26",
+    "phase1_tensor.json": "0c8dad5825469ef18e12f97d5be1ec983892187ce59bc577ea06161e96fdc0e4",
+    "phase2_train.json": "fbc88a77a2ba5cd9e0e17c461b4712fd3d1eb8504f0cd3530d400b2017daaa5f",
+    "poisson.pkl": "a5d2cc1b3ceac2c765daf52a63372f709a80e793bedbf7d5a4032fb30cad4a24",
+    "smoke_test.json": "befbceb16d163751ce51339294cedbbba8d0a8cc8b8ad65bf43057558937d847",
+    "stgat.pth": "6c5c5d52830fe75c144ec01ed05df03a1e3ebb14cb138674b81ed220e125a2d9",
+    "tensor.npz": "43c326a0822c044cb1530243dedbbc1ec7a0eb7f1f26c40fcf452a05235a4857",
+    "code/src/core/adaptive_hybrid_121.py": "0217c823080f0e41a993717a15d9709481f09234da4e8131d52f45fde6526077",
+    "code/src/core/adaptive_hybrid_runtime.py": "86086d1301d8836fa59eec0d7a6f496d0cae8977f8665bebe31822bdead66656",
+    "code/src/core/adaptive_hybrid_web.py": "75733717c5c7324e900556a59d2f2faf24117242f3f2afc15d7e167b5caef244",
+    "code/templates/adaptive_hybrid_research.html": "4aa106917fc0f903b3e56f77b154320effe88e1525be554c9dc38e41c15da9f6"
+  }
+}

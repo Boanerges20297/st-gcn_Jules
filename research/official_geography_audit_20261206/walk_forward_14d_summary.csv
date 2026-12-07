@@ -1,0 +1,9 @@
+﻿mesh,method,k,windows,mean_precision_bairros,mean_recall_bairros_full121,mean_capture_cvli_full121,total_cvli_captured,total_cvli_full121
+all_official,ewma,10,12,0.25,0.3559,0.371,38.0,100.0
+all_official,ewma,20,12,0.2083,0.6333,0.636,60.0,100.0
+all_official,hybrid_stgat_v5,10,12,0.2833,0.4213,0.4379,43.0,100.0
+all_official,hybrid_stgat_v5,20,12,0.175,0.5139,0.5379,54.0,100.0
+top40,ewma,10,12,0.2417,0.3743,0.3865,37.0,100.0
+top40,ewma,20,12,0.1458,0.4322,0.4358,43.0,100.0
+top40,hybrid_stgat_v5,10,12,0.1833,0.2754,0.2849,28.0,100.0
+top40,hybrid_stgat_v5,20,12,0.1292,0.3938,0.4013,38.0,100.0

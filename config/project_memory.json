@@ -1,0 +1,33 @@
+[
+  {
+    "id": "criticality-2026-12-06",
+    "title": "Por que o corte crítico mudou de 71 para 47 pontos?",
+    "date": "2026-12-06",
+    "status": "Aplicado no código local · evidência preliminar",
+    "tags": [
+      "criticidade",
+      "Poisson",
+      "CVLI",
+      "painel"
+    ],
+    "decision": "Adotar os cortes de 10, 28 e 47 pontos no índice territorial.",
+    "evidence": "O ajuste usou cinco janelas históricas e o teste reservou três janelas posteriores. Com 47 pontos, o painel detectaria 10 de 14 casos críticos em 17 alertas (F1 de 64,5%). Com 71, seriam 6 de 14 casos em 9 alertas (F1 de 52,2%).",
+    "limits": "O teste definiu caso crítico como três ou mais mortes por CVLI nos 14 dias após a emissão. Usou previsões arquivadas do ranking Poisson e ainda precisa de validação prospectiva no painel híbrido."
+  },
+  {
+    "id": "stgat-85d7-2026-12-06",
+    "title": "ST-GAT + RL: 85 dias, sete horizontes",
+    "date": "2026-12-06",
+    "status": "Ativo para pesquisa local; validacao tecnica",
+    "tags": [
+      "ST-GAT",
+      "RL",
+      "CVLI",
+      "85 dias",
+      "7 dias"
+    ],
+    "decision": "Substituir o hibrido anterior por tres redes ST-GAT de capacidade controlada, com feedback RL causal por horizonte exato e painel de pesquisa agregado.",
+    "evidence": "420 avaliacoes; replay reproduziu as tres sementes. Ensemble historico: 51,06% ST-GAT; 52,13% ST-GAT + RL, media K10/K20.",
+    "limits": "Selecao retrospectiva da janela de 85 dias; ajuste favoreceu 45 dias. Apenas 47 registros no periodo de avaliacao reutilizado. Sem validacao independente, sem alimentacao ao vivo, sem calibracao de criticidade."
+  }
+]

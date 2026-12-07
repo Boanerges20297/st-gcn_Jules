@@ -1,0 +1,143 @@
+{
+  "checks": {
+    "toggle-visible-micronodes": {
+      "on": {
+        "checked": true,
+        "shown": true,
+        "count": 96,
+        "macro": true
+      },
+      "off": {
+        "checked": false,
+        "shown": false,
+        "count": 0,
+        "macro": true
+      },
+      "passed": true
+    },
+    "toggle-micronodes-kml": {
+      "on": {
+        "checked": true,
+        "shown": true,
+        "count": 954,
+        "macro": true
+      },
+      "off": {
+        "checked": false,
+        "shown": false,
+        "count": 0,
+        "macro": true
+      },
+      "passed": true
+    },
+    "toggle-cvli-points-90d": {
+      "on": {
+        "checked": true,
+        "shown": true,
+        "count": 53,
+        "macro": true
+      },
+      "off": {
+        "checked": false,
+        "shown": false,
+        "count": 0,
+        "macro": true
+      },
+      "passed": true
+    },
+    "toggle-all-streets": {
+      "on": {
+        "checked": true,
+        "shown": true,
+        "count": 18,
+        "macro": false
+      },
+      "off": {
+        "checked": false,
+        "shown": false,
+        "count": 0,
+        "macro": true
+      },
+      "passed": true
+    }
+  },
+  "combination": {
+    "toggle-visible-micronodes": {
+      "checked": true,
+      "shown": true,
+      "count": 96,
+      "macro": false
+    },
+    "toggle-micronodes-kml": {
+      "checked": true,
+      "shown": true,
+      "count": 954,
+      "macro": false
+    },
+    "toggle-cvli-points-90d": {
+      "checked": true,
+      "shown": true,
+      "count": 53,
+      "macro": false
+    },
+    "toggle-all-streets": {
+      "checked": true,
+      "shown": true,
+      "count": 18,
+      "macro": false
+    }
+  },
+  "combination_passed": true,
+  "restored": {
+    "toggle-visible-micronodes": {
+      "checked": false,
+      "shown": false,
+      "count": 0,
+      "macro": true
+    },
+    "toggle-micronodes-kml": {
+      "checked": false,
+      "shown": false,
+      "count": 0,
+      "macro": true
+    },
+    "toggle-cvli-points-90d": {
+      "checked": false,
+      "shown": false,
+      "count": 0,
+      "macro": true
+    },
+    "toggle-all-streets": {
+      "checked": false,
+      "shown": false,
+      "count": 0,
+      "macro": true
+    }
+  },
+  "restored_passed": true,
+  "exceptions": [],
+  "fixture_requests": [
+    {
+      "path": "/api/visible_micronodes",
+      "status": 200,
+      "features": 96
+    },
+    {
+      "path": "/api/micronodes",
+      "status": 200,
+      "features": 2425
+    },
+    {
+      "path": "/api/cvli_points",
+      "status": 200,
+      "features": 53
+    },
+    {
+      "path": "/api/street_foci",
+      "status": 200,
+      "features": 18
+    }
+  ],
+  "fixture_only": false,
+  "real_local_endpoints": true
+}

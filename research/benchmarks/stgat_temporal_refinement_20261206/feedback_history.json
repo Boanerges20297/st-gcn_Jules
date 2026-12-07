@@ -1,0 +1,737 @@
+{
+  "version": "2026-12-06-v2",
+  "observed_through": "2026-12-02",
+  "created_at": "2026-12-07T01:22:01.996925+00:00",
+  "scope": "historical replay, not prospectively issued forecasts",
+  "manifest_sha256": "817cb48c19cf8634fa142e68cc4b959f4309cf2616fa9f961eac57d493d0de6b",
+  "rows": [
+    {
+      "lead": 1,
+      "mature_issuances": 336,
+      "unmatured_issuances": 1,
+      "last_mature_target": "2026-12-02",
+      "base": {
+        "events": 258,
+        "k10": 0.37209302325581395,
+        "k20": 0.47674418604651164,
+        "objective": 0.42441860465116277
+      },
+      "rl": {
+        "events": 258,
+        "k10": 0.37209302325581395,
+        "k20": 0.47674418604651164,
+        "objective": 0.42441860465116277
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "observed": 43,
+          "expected_total": 55.86235809326172,
+          "mean_absolute_error": 1.0960593223571777,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-02",
+          "observed": 18,
+          "expected_total": 46.734710693359375,
+          "mean_absolute_error": 1.24660325050354,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-03",
+          "observed": 28,
+          "expected_total": 45.22310256958008,
+          "mean_absolute_error": 1.0526010990142822,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-04",
+          "observed": 20,
+          "expected_total": 38.71552658081055,
+          "mean_absolute_error": 1.1047508716583252,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-05",
+          "observed": 22,
+          "expected_total": 37.60869216918945,
+          "mean_absolute_error": 0.9009814858436584,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-06",
+          "observed": 25,
+          "expected_total": 35.68931198120117,
+          "mean_absolute_error": 0.8138474822044373,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-07",
+          "observed": 20,
+          "expected_total": 37.654197692871094,
+          "mean_absolute_error": 0.827186107635498,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-08",
+          "observed": 25,
+          "expected_total": 38.277931213378906,
+          "mean_absolute_error": 0.840165913105011,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-09",
+          "observed": 20,
+          "expected_total": 36.82163619995117,
+          "mean_absolute_error": 0.9009920954704285,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-10",
+          "observed": 14,
+          "expected_total": 37.10043716430664,
+          "mean_absolute_error": 0.9162726402282715,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-11",
+          "observed": 20,
+          "expected_total": 34.20399856567383,
+          "mean_absolute_error": 1.0405343770980835,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-12",
+          "observed": 3,
+          "expected_total": 2.2586965560913086,
+          "mean_absolute_error": 1.4970166683197021,
+          "mature_issuances": 2
+        }
+      ]
+    },
+    {
+      "lead": 2,
+      "mature_issuances": 335,
+      "unmatured_issuances": 2,
+      "last_mature_target": "2026-12-02",
+      "base": {
+        "events": 256,
+        "k10": 0.3671875,
+        "k20": 0.47265625,
+        "objective": 0.419921875
+      },
+      "rl": {
+        "events": 256,
+        "k10": 0.36328125,
+        "k20": 0.46875,
+        "objective": 0.416015625
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "observed": 41,
+          "expected_total": 53.21377182006836,
+          "mean_absolute_error": 1.1218069791793823,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-02",
+          "observed": 18,
+          "expected_total": 46.391868591308594,
+          "mean_absolute_error": 1.2356643676757812,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-03",
+          "observed": 28,
+          "expected_total": 45.34306716918945,
+          "mean_absolute_error": 1.05673086643219,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-04",
+          "observed": 20,
+          "expected_total": 39.294952392578125,
+          "mean_absolute_error": 1.1154714822769165,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-05",
+          "observed": 22,
+          "expected_total": 38.50141143798828,
+          "mean_absolute_error": 0.9228447675704956,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-06",
+          "observed": 25,
+          "expected_total": 36.47795486450195,
+          "mean_absolute_error": 0.8281458616256714,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-07",
+          "observed": 20,
+          "expected_total": 38.348976135253906,
+          "mean_absolute_error": 0.8407614231109619,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-08",
+          "observed": 25,
+          "expected_total": 38.828697204589844,
+          "mean_absolute_error": 0.8488916754722595,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-09",
+          "observed": 20,
+          "expected_total": 37.38998794555664,
+          "mean_absolute_error": 0.9144204258918762,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-10",
+          "observed": 14,
+          "expected_total": 37.92931365966797,
+          "mean_absolute_error": 0.9402311444282532,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-11",
+          "observed": 20,
+          "expected_total": 35.08345413208008,
+          "mean_absolute_error": 1.0611894130706787,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-12",
+          "observed": 3,
+          "expected_total": 2.3359649181365967,
+          "mean_absolute_error": 1.4989938735961914,
+          "mature_issuances": 2
+        }
+      ]
+    },
+    {
+      "lead": 3,
+      "mature_issuances": 334,
+      "unmatured_issuances": 3,
+      "last_mature_target": "2026-12-02",
+      "base": {
+        "events": 256,
+        "k10": 0.35546875,
+        "k20": 0.47265625,
+        "objective": 0.4140625
+      },
+      "rl": {
+        "events": 256,
+        "k10": 0.33984375,
+        "k20": 0.4765625,
+        "objective": 0.408203125
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "observed": 41,
+          "expected_total": 48.40511703491211,
+          "mean_absolute_error": 1.0824755430221558,
+          "mature_issuances": 29
+        },
+        {
+          "month": "2026-02",
+          "observed": 18,
+          "expected_total": 43.76073455810547,
+          "mean_absolute_error": 1.161849021911621,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-03",
+          "observed": 28,
+          "expected_total": 42.8784294128418,
+          "mean_absolute_error": 1.0102195739746094,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-04",
+          "observed": 20,
+          "expected_total": 36.91575241088867,
+          "mean_absolute_error": 1.0677015781402588,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-05",
+          "observed": 22,
+          "expected_total": 35.89902114868164,
+          "mean_absolute_error": 0.8604390621185303,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-06",
+          "observed": 25,
+          "expected_total": 34.2069091796875,
+          "mean_absolute_error": 0.7844194173812866,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-07",
+          "observed": 20,
+          "expected_total": 36.14614486694336,
+          "mean_absolute_error": 0.7921039462089539,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-08",
+          "observed": 25,
+          "expected_total": 36.60309600830078,
+          "mean_absolute_error": 0.8062814474105835,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-09",
+          "observed": 20,
+          "expected_total": 35.10579299926758,
+          "mean_absolute_error": 0.859428346157074,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-10",
+          "observed": 14,
+          "expected_total": 35.644012451171875,
+          "mean_absolute_error": 0.8745342493057251,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-11",
+          "observed": 20,
+          "expected_total": 33.00957489013672,
+          "mean_absolute_error": 1.0105825662612915,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-12",
+          "observed": 3,
+          "expected_total": 2.192418098449707,
+          "mean_absolute_error": 1.4978245496749878,
+          "mature_issuances": 2
+        }
+      ]
+    },
+    {
+      "lead": 4,
+      "mature_issuances": 333,
+      "unmatured_issuances": 4,
+      "last_mature_target": "2026-12-02",
+      "base": {
+        "events": 254,
+        "k10": 0.3543307086614173,
+        "k20": 0.44881889763779526,
+        "objective": 0.4015748031496063
+      },
+      "rl": {
+        "events": 254,
+        "k10": 0.33858267716535434,
+        "k20": 0.48031496062992124,
+        "objective": 0.4094488188976378
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "observed": 39,
+          "expected_total": 49.774818420410156,
+          "mean_absolute_error": 1.1374744176864624,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-02",
+          "observed": 18,
+          "expected_total": 47.457462310791016,
+          "mean_absolute_error": 1.2626301050186157,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-03",
+          "observed": 28,
+          "expected_total": 46.49335861206055,
+          "mean_absolute_error": 1.075477123260498,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-04",
+          "observed": 20,
+          "expected_total": 40.18882369995117,
+          "mean_absolute_error": 1.1339434385299683,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-05",
+          "observed": 22,
+          "expected_total": 38.837730407714844,
+          "mean_absolute_error": 0.9308988451957703,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-06",
+          "observed": 25,
+          "expected_total": 37.16047286987305,
+          "mean_absolute_error": 0.8461447358131409,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-07",
+          "observed": 20,
+          "expected_total": 39.37468338012695,
+          "mean_absolute_error": 0.86078280210495,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-08",
+          "observed": 25,
+          "expected_total": 39.591835021972656,
+          "mean_absolute_error": 0.8557015657424927,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-09",
+          "observed": 20,
+          "expected_total": 38.05341339111328,
+          "mean_absolute_error": 0.932792067527771,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-10",
+          "observed": 14,
+          "expected_total": 38.54478073120117,
+          "mean_absolute_error": 0.9561339616775513,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-11",
+          "observed": 20,
+          "expected_total": 35.687137603759766,
+          "mean_absolute_error": 1.0765271186828613,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-12",
+          "observed": 3,
+          "expected_total": 2.3598179817199707,
+          "mean_absolute_error": 1.4951891899108887,
+          "mature_issuances": 2
+        }
+      ]
+    },
+    {
+      "lead": 5,
+      "mature_issuances": 332,
+      "unmatured_issuances": 5,
+      "last_mature_target": "2026-12-02",
+      "base": {
+        "events": 254,
+        "k10": 0.3543307086614173,
+        "k20": 0.452755905511811,
+        "objective": 0.4035433070866142
+      },
+      "rl": {
+        "events": 254,
+        "k10": 0.3425196850393701,
+        "k20": 0.47244094488188976,
+        "objective": 0.4074803149606299
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "observed": 39,
+          "expected_total": 49.117977142333984,
+          "mean_absolute_error": 1.117241382598877,
+          "mature_issuances": 27
+        },
+        {
+          "month": "2026-02",
+          "observed": 18,
+          "expected_total": 48.43080520629883,
+          "mean_absolute_error": 1.288743019104004,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-03",
+          "observed": 28,
+          "expected_total": 47.79608917236328,
+          "mean_absolute_error": 1.0991562604904175,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-04",
+          "observed": 20,
+          "expected_total": 41.24384689331055,
+          "mean_absolute_error": 1.1548787355422974,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-05",
+          "observed": 22,
+          "expected_total": 40.09568405151367,
+          "mean_absolute_error": 0.960077702999115,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-06",
+          "observed": 25,
+          "expected_total": 38.13908386230469,
+          "mean_absolute_error": 0.8637067079544067,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-07",
+          "observed": 20,
+          "expected_total": 40.299015045166016,
+          "mean_absolute_error": 0.8798389434814453,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-08",
+          "observed": 25,
+          "expected_total": 40.73979187011719,
+          "mean_absolute_error": 0.8775126338005066,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-09",
+          "observed": 20,
+          "expected_total": 39.052974700927734,
+          "mean_absolute_error": 0.9571118950843811,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-10",
+          "observed": 14,
+          "expected_total": 39.888954162597656,
+          "mean_absolute_error": 0.993969202041626,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-11",
+          "observed": 20,
+          "expected_total": 36.863365173339844,
+          "mean_absolute_error": 1.1061190366744995,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-12",
+          "observed": 3,
+          "expected_total": 2.4613685607910156,
+          "mean_absolute_error": 1.495410442352295,
+          "mature_issuances": 2
+        }
+      ]
+    },
+    {
+      "lead": 6,
+      "mature_issuances": 331,
+      "unmatured_issuances": 6,
+      "last_mature_target": "2026-12-02",
+      "base": {
+        "events": 253,
+        "k10": 0.34782608695652173,
+        "k20": 0.45849802371541504,
+        "objective": 0.4031620553359684
+      },
+      "rl": {
+        "events": 253,
+        "k10": 0.34782608695652173,
+        "k20": 0.4624505928853755,
+        "objective": 0.4051383399209486
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "observed": 38,
+          "expected_total": 41.182857513427734,
+          "mean_absolute_error": 1.0905017852783203,
+          "mature_issuances": 26
+        },
+        {
+          "month": "2026-02",
+          "observed": 18,
+          "expected_total": 42.290122985839844,
+          "mean_absolute_error": 1.1165270805358887,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-03",
+          "observed": 28,
+          "expected_total": 41.67593002319336,
+          "mean_absolute_error": 0.9933393001556396,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-04",
+          "observed": 20,
+          "expected_total": 35.63643264770508,
+          "mean_absolute_error": 1.0425068140029907,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-05",
+          "observed": 22,
+          "expected_total": 34.248348236083984,
+          "mean_absolute_error": 0.8203767538070679,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-06",
+          "observed": 25,
+          "expected_total": 32.665748596191406,
+          "mean_absolute_error": 0.754939079284668,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-07",
+          "observed": 20,
+          "expected_total": 34.51716613769531,
+          "mean_absolute_error": 0.7521026730537415,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-08",
+          "observed": 25,
+          "expected_total": 34.87064743041992,
+          "mean_absolute_error": 0.7768410444259644,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-09",
+          "observed": 20,
+          "expected_total": 33.42021179199219,
+          "mean_absolute_error": 0.817288339138031,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-10",
+          "observed": 14,
+          "expected_total": 33.98655319213867,
+          "mean_absolute_error": 0.8285720348358154,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-11",
+          "observed": 20,
+          "expected_total": 31.49951934814453,
+          "mean_absolute_error": 0.9747244715690613,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-12",
+          "observed": 3,
+          "expected_total": 2.094266414642334,
+          "mean_absolute_error": 1.4983189105987549,
+          "mature_issuances": 2
+        }
+      ]
+    },
+    {
+      "lead": 7,
+      "mature_issuances": 330,
+      "unmatured_issuances": 7,
+      "last_mature_target": "2026-12-02",
+      "base": {
+        "events": 252,
+        "k10": 0.35714285714285715,
+        "k20": 0.4444444444444444,
+        "objective": 0.4007936507936508
+      },
+      "rl": {
+        "events": 252,
+        "k10": 0.35714285714285715,
+        "k20": 0.45634920634920634,
+        "objective": 0.40674603174603174
+      },
+      "months": [
+        {
+          "month": "2026-01",
+          "observed": 37,
+          "expected_total": 43.74109649658203,
+          "mean_absolute_error": 1.1256258487701416,
+          "mature_issuances": 25
+        },
+        {
+          "month": "2026-02",
+          "observed": 18,
+          "expected_total": 47.01507568359375,
+          "mean_absolute_error": 1.2490719556808472,
+          "mature_issuances": 28
+        },
+        {
+          "month": "2026-03",
+          "observed": 28,
+          "expected_total": 46.20836639404297,
+          "mean_absolute_error": 1.0740994215011597,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-04",
+          "observed": 20,
+          "expected_total": 40.02960205078125,
+          "mean_absolute_error": 1.128965139389038,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-05",
+          "observed": 22,
+          "expected_total": 38.40443420410156,
+          "mean_absolute_error": 0.921537458896637,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-06",
+          "observed": 25,
+          "expected_total": 36.53052520751953,
+          "mean_absolute_error": 0.8295170068740845,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-07",
+          "observed": 20,
+          "expected_total": 38.19788360595703,
+          "mean_absolute_error": 0.8301622271537781,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-08",
+          "observed": 25,
+          "expected_total": 38.67046356201172,
+          "mean_absolute_error": 0.8438772559165955,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-09",
+          "observed": 20,
+          "expected_total": 37.38461685180664,
+          "mean_absolute_error": 0.9155482053756714,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-10",
+          "observed": 14,
+          "expected_total": 38.296241760253906,
+          "mean_absolute_error": 0.95114666223526,
+          "mature_issuances": 31
+        },
+        {
+          "month": "2026-11",
+          "observed": 20,
+          "expected_total": 35.386619567871094,
+          "mean_absolute_error": 1.071086049079895,
+          "mature_issuances": 30
+        },
+        {
+          "month": "2026-12",
+          "observed": 3,
+          "expected_total": 2.373960494995117,
+          "mean_absolute_error": 1.489069938659668,
+          "mature_issuances": 2
+        }
+      ]
+    }
+  ]
+}

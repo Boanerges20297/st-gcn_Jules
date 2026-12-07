@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "routes": 49,
+  "checks": {
+    "/": {
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 225118
+    },
+    "/connections": {
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34406
+    },
+    "/memoria": {
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 4989
+    },
+    "/api/model-update-status": {
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 108
+    },
+    "/api/agent/calibration-status": {
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 59
+    },
+    "/api/export_static_snapshot/status": {
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 74
+    }
+  },
+  "original_map_template_rendered": true,
+  "workers_started": false,
+  "model_startup_executed": false,
+  "external_sync_executed": false
+}

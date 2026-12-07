@@ -1,0 +1,101 @@
+2026-12-06 18:56:15,980 [INFO] Regiões selecionadas: ['fortaleza'] | Modo RL Fine-Tuning: False
+2026-12-06 18:56:15,980 [INFO] 
+ESPECIALISTA: FORTALEZA (SENTINELA V4 - HONESTY)
+2026-12-06 18:56:16,200 [INFO] Preparando janelas | region=fortaleza | total_steps=1716 | candidate_windows=1582 | train=2022-01-01..2026-06-30 | val=2026-07-01..2026-08-29
+2026-12-06 18:56:16,206 [INFO] Janela 1/1582 (0.1%) preparada | elapsed=0.0s
+2026-12-06 18:56:16,295 [INFO] Janela 30/1582 (1.9%) preparada | elapsed=0.1s
+2026-12-06 18:56:16,375 [INFO] Janela 60/1582 (3.8%) preparada | elapsed=0.2s
+2026-12-06 18:56:16,447 [INFO] Janela 90/1582 (5.7%) preparada | elapsed=0.2s
+2026-12-06 18:56:16,535 [INFO] Janela 120/1582 (7.6%) preparada | elapsed=0.3s
+2026-12-06 18:56:16,635 [INFO] Janela 150/1582 (9.5%) preparada | elapsed=0.4s
+2026-12-06 18:56:16,789 [INFO] Janela 180/1582 (11.4%) preparada | elapsed=0.6s
+2026-12-06 18:56:16,965 [INFO] Janela 210/1582 (13.3%) preparada | elapsed=0.8s
+2026-12-06 18:56:17,066 [INFO] Filtro bimestral | nós ativos médio: 62.2% do total (121)
+2026-12-06 18:56:17,066 [INFO] Split temporal aplicado | region=fortaleza | train_windows=216 | val_windows=7 | first_train_target=2022-05-01 | last_train_target=2026-06-27 | first_val_target=2026-07-05 | last_val_target=2026-08-29
+2026-12-06 18:56:17,087 [INFO] Loss: NegBinomRankingLoss | r_init=2.00 | r_bounds=[0.75, 50.00] | ranking_w=2.00 | indecision_w=0.20
+2026-12-06 18:56:17,614 [INFO] Optimizer param_groups: modelo lr=1.50e-05 | log_r lr=5.00e-05
+2026-12-06 18:56:17,614 [INFO] Dataset preparado | train=216 | val=7 | nodes=121 | base_channels=37 | total_channels=37 | grad_accum=4 | opt_steps/epoch=54
+2026-12-06 18:56:17,614 [INFO] E001 start | region=fortaleza | minibatches=216 | grad_accum=4
+2026-12-06 18:56:18,108 [INFO] E001 batch 1/216 (0.5%) | opt_steps=0/54 | lr_model=6e-07 | lr_loss=2e-06 | loss=10.1646 | P@10=10.0% (1 hit/9 miss/9 FP) | MAE=0.7854 RMSE=0.8575 | loss_epoch=10.1646 | elapsed=0.5s
+2026-12-06 18:56:34,368 [INFO] E001 batch 30/216 (13.9%) | opt_steps=7/54 | lr_model=2.23432e-06 | lr_loss=7.44775e-06 | loss=10.1129 | P@10=0.0% (0 hit/10 miss/10 FP) | MAE=0.6653 RMSE=0.7067 | loss_epoch=10.2267 | elapsed=16.8s
+2026-12-06 18:56:52,654 [INFO] E001 batch 60/216 (27.8%) | opt_steps=15/54 | lr_model=7.09428e-06 | lr_loss=2.36476e-05 | loss=9.9821 | P@10=20.0% (2 hit/8 miss/8 FP) | MAE=0.6574 RMSE=0.8253 | loss_epoch=10.1430 | elapsed=35.0s
+2026-12-06 18:57:09,869 [INFO] E001 batch 90/216 (41.7%) | opt_steps=22/54 | lr_model=1.18001e-05 | lr_loss=3.93337e-05 | loss=9.5559 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.4584 RMSE=0.7092 | loss_epoch=10.0385 | elapsed=52.3s
+2026-12-06 18:57:27,842 [INFO] E001 batch 120/216 (55.6%) | opt_steps=30/54 | lr_model=1.48617e-05 | lr_loss=4.95388e-05 | loss=9.6791 | P@10=20.0% (2 hit/8 miss/8 FP) | MAE=0.3712 RMSE=0.6995 | loss_epoch=9.9421 | elapsed=70.2s
+2026-12-06 18:57:47,075 [INFO] E001 batch 150/216 (69.4%) | opt_steps=37/54 | lr_model=1.49895e-05 | lr_loss=4.9965e-05 | loss=9.9774 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.4801 RMSE=0.7961 | loss_epoch=9.8821 | elapsed=89.5s
+2026-12-06 18:58:06,052 [INFO] E001 batch 180/216 (83.3%) | opt_steps=45/54 | lr_model=1.49292e-05 | lr_loss=4.9764e-05 | loss=8.9510 | P@10=28.6% (2 hit/5 miss/8 FP) | MAE=0.3922 RMSE=0.6413 | loss_epoch=9.8101 | elapsed=108.4s
+2026-12-06 18:58:25,485 [INFO] E001 batch 210/216 (97.2%) | opt_steps=52/54 | lr_model=1.48328e-05 | lr_loss=4.94426e-05 | loss=9.1165 | P@10=50.0% (5 hit/5 miss/5 FP) | MAE=0.3436 RMSE=0.4988 | loss_epoch=9.7536 | elapsed=127.9s
+2026-12-06 18:58:30,228 [INFO] E001 batch 216/216 (100.0%) | opt_steps=54/54 | lr_model=1.47978e-05 | lr_loss=4.93261e-05 | loss=8.1629 | P@10=66.7% (4 hit/2 miss/6 FP) | MAE=0.2052 RMSE=0.3963 | loss_epoch=9.7375 | elapsed=132.6s
+2026-12-06 18:58:30,230 [INFO] E001 val 1/7 (14.3%) | P@10=0.00% | P@20=0.00% | elapsed=0.0s
+2026-12-06 18:58:31,170 [INFO] E001 val 7/7 (100.0%) | P@10=23.33% | P@20=46.97% | elapsed=0.9s
+2026-12-06 18:58:31,174 [INFO] E001 done | Val P@10: 23.33% | Val P@20: 46.97% | Score: 32.79% | Loss: 9.7375 | opt_steps=54 | elapsed=133.6s | r=1.997
+2026-12-06 18:58:31,185 [INFO] NOVO RECORDE COMPOSTO: 32.79% | P@10=23.33% | P@20=46.97%
+2026-12-06 18:58:31,185 [INFO] E002 start | region=fortaleza | minibatches=216 | grad_accum=4
+2026-12-06 18:58:31,951 [INFO] E002 batch 1/216 (0.5%) | opt_steps=0/54 | lr_model=1.47978e-05 | lr_loss=4.93261e-05 | loss=8.2565 | P@10=80.0% (4 hit/1 miss/6 FP) | MAE=0.2246 RMSE=0.3523 | loss_epoch=8.2565 | elapsed=0.8s
+2026-12-06 18:58:51,345 [INFO] E002 batch 30/216 (13.9%) | opt_steps=7/54 | lr_model=1.46499e-05 | lr_loss=4.8833e-05 | loss=7.9772 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.4638 RMSE=0.8237 | loss_epoch=9.3195 | elapsed=20.2s
+2026-12-06 18:59:11,425 [INFO] E002 batch 60/216 (27.8%) | opt_steps=15/54 | lr_model=1.44329e-05 | lr_loss=4.81096e-05 | loss=8.4662 | P@10=50.0% (3 hit/3 miss/7 FP) | MAE=0.2331 RMSE=0.3967 | loss_epoch=9.3447 | elapsed=40.2s
+2026-12-06 18:59:31,051 [INFO] E002 batch 90/216 (41.7%) | opt_steps=22/54 | lr_model=1.42022e-05 | lr_loss=4.73408e-05 | loss=9.6944 | P@10=20.0% (2 hit/8 miss/8 FP) | MAE=0.3039 RMSE=0.4631 | loss_epoch=9.3603 | elapsed=59.9s
+2026-12-06 18:59:55,214 [INFO] E002 batch 120/216 (55.6%) | opt_steps=30/54 | lr_model=1.38938e-05 | lr_loss=4.63126e-05 | loss=9.7735 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.3753 RMSE=0.5586 | loss_epoch=9.3477 | elapsed=84.0s
+2026-12-06 19:00:17,299 [INFO] E002 batch 150/216 (69.4%) | opt_steps=37/54 | lr_model=1.35862e-05 | lr_loss=4.52874e-05 | loss=8.6704 | P@10=50.0% (3 hit/3 miss/7 FP) | MAE=0.2977 RMSE=0.5700 | loss_epoch=9.3727 | elapsed=106.1s
+2026-12-06 19:00:39,985 [INFO] E002 batch 180/216 (83.3%) | opt_steps=45/54 | lr_model=1.3194e-05 | lr_loss=4.39801e-05 | loss=8.8723 | P@10=60.0% (6 hit/4 miss/4 FP) | MAE=0.3720 RMSE=0.6660 | loss_epoch=9.3820 | elapsed=128.8s
+2026-12-06 19:01:03,149 [INFO] E002 batch 210/216 (97.2%) | opt_steps=52/54 | lr_model=1.28173e-05 | lr_loss=4.27244e-05 | loss=7.9508 | P@10=40.0% (2 hit/3 miss/8 FP) | MAE=0.2033 RMSE=0.3649 | loss_epoch=9.3583 | elapsed=152.0s
+2026-12-06 19:01:07,621 [INFO] E002 batch 216/216 (100.0%) | opt_steps=54/54 | lr_model=1.27042e-05 | lr_loss=4.23475e-05 | loss=9.4395 | P@10=50.0% (5 hit/5 miss/5 FP) | MAE=0.2828 RMSE=0.4477 | loss_epoch=9.3548 | elapsed=156.4s
+2026-12-06 19:01:07,627 [INFO] E002 val 1/7 (14.3%) | P@10=0.00% | P@20=0.00% | elapsed=0.0s
+2026-12-06 19:01:08,589 [INFO] E002 val 7/7 (100.0%) | P@10=26.67% | P@20=53.33% | elapsed=1.0s
+2026-12-06 19:01:08,592 [INFO] E002 done | Val P@10: 26.67% | Val P@20: 53.33% | Score: 37.33% | Loss: 9.3548 | opt_steps=54 | elapsed=157.4s | r=1.994
+2026-12-06 19:01:08,603 [INFO] NOVO RECORDE COMPOSTO: 37.33% | P@10=26.67% | P@20=53.33%
+2026-12-06 19:01:08,604 [INFO] E003 start | region=fortaleza | minibatches=216 | grad_accum=4
+2026-12-06 19:01:09,341 [INFO] E003 batch 1/216 (0.5%) | opt_steps=0/54 | lr_model=1.27042e-05 | lr_loss=4.23475e-05 | loss=9.2555 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.5273 RMSE=0.8869 | loss_epoch=9.2555 | elapsed=0.7s
+2026-12-06 19:01:31,742 [INFO] E003 batch 30/216 (13.9%) | opt_steps=7/54 | lr_model=1.22905e-05 | lr_loss=4.09682e-05 | loss=9.7377 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.4949 RMSE=0.8052 | loss_epoch=9.3693 | elapsed=23.1s
+2026-12-06 19:01:55,236 [INFO] E003 batch 60/216 (27.8%) | opt_steps=15/54 | lr_model=1.17856e-05 | lr_loss=3.92852e-05 | loss=9.7267 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.3223 RMSE=0.5229 | loss_epoch=9.3989 | elapsed=46.6s
+2026-12-06 19:02:18,655 [INFO] E003 batch 90/216 (41.7%) | opt_steps=22/54 | lr_model=1.13185e-05 | lr_loss=3.77284e-05 | loss=9.4872 | P@10=20.0% (2 hit/8 miss/8 FP) | MAE=0.3496 RMSE=0.7210 | loss_epoch=9.3837 | elapsed=70.1s
+2026-12-06 19:02:41,977 [INFO] E003 batch 120/216 (55.6%) | opt_steps=30/54 | lr_model=1.07592e-05 | lr_loss=3.58642e-05 | loss=9.6113 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.4325 RMSE=0.7411 | loss_epoch=9.3294 | elapsed=93.4s
+2026-12-06 19:03:05,344 [INFO] E003 batch 150/216 (69.4%) | opt_steps=37/54 | lr_model=1.02506e-05 | lr_loss=3.41687e-05 | loss=10.0690 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.5862 RMSE=0.8828 | loss_epoch=9.3547 | elapsed=116.7s
+2026-12-06 19:03:28,735 [INFO] E003 batch 180/216 (83.3%) | opt_steps=45/54 | lr_model=9.65105e-06 | lr_loss=3.21702e-05 | loss=8.1469 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.4862 RMSE=0.8545 | loss_epoch=9.3347 | elapsed=140.1s
+2026-12-06 19:03:51,838 [INFO] E003 batch 210/216 (97.2%) | opt_steps=52/54 | lr_model=9.11364e-06 | lr_loss=3.03788e-05 | loss=9.6894 | P@10=10.0% (1 hit/9 miss/9 FP) | MAE=0.3842 RMSE=0.5886 | loss_epoch=9.3371 | elapsed=163.2s
+2026-12-06 19:03:56,349 [INFO] E003 batch 216/216 (100.0%) | opt_steps=54/54 | lr_model=8.95834e-06 | lr_loss=2.98611e-05 | loss=8.6571 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.3111 RMSE=0.5308 | loss_epoch=9.3320 | elapsed=167.7s
+2026-12-06 19:03:56,352 [INFO] E003 val 1/7 (14.3%) | P@10=0.00% | P@20=0.00% | elapsed=0.0s
+2026-12-06 19:03:57,210 [INFO] E003 val 7/7 (100.0%) | P@10=26.67% | P@20=53.33% | elapsed=0.9s
+2026-12-06 19:03:57,212 [INFO] E003 done | Val P@10: 26.67% | Val P@20: 53.33% | Score: 37.33% | Loss: 9.3320 | opt_steps=54 | elapsed=168.6s | r=1.993
+2026-12-06 19:03:57,213 [INFO] Sem melhora composta: 1/3 | score=37.33% | best=37.33% | min_delta=0.25pp
+2026-12-06 19:03:57,214 [INFO] E004 start | region=fortaleza | minibatches=216 | grad_accum=4
+2026-12-06 19:03:58,024 [INFO] E004 batch 1/216 (0.5%) | opt_steps=0/54 | lr_model=8.95834e-06 | lr_loss=2.98611e-05 | loss=9.6808 | P@10=20.0% (2 hit/8 miss/8 FP) | MAE=0.3434 RMSE=0.5051 | loss_epoch=9.6808 | elapsed=0.8s
+2026-12-06 19:04:20,755 [INFO] E004 batch 30/216 (13.9%) | opt_steps=7/54 | lr_model=8.41011e-06 | lr_loss=2.80337e-05 | loss=9.0381 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.3835 RMSE=0.6421 | loss_epoch=9.3427 | elapsed=23.5s
+2026-12-06 19:04:44,020 [INFO] E004 batch 60/216 (27.8%) | opt_steps=15/54 | lr_model=7.77763e-06 | lr_loss=2.59254e-05 | loss=9.8916 | P@10=10.0% (1 hit/9 miss/9 FP) | MAE=0.3647 RMSE=0.5876 | loss_epoch=9.2889 | elapsed=46.8s
+2026-12-06 19:05:06,946 [INFO] E004 batch 90/216 (41.7%) | opt_steps=22/54 | lr_model=7.22243e-06 | lr_loss=2.40748e-05 | loss=9.6337 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.4030 RMSE=0.6162 | loss_epoch=9.3124 | elapsed=69.7s
+2026-12-06 19:05:29,827 [INFO] E004 batch 120/216 (55.6%) | opt_steps=30/54 | lr_model=6.58995e-06 | lr_loss=2.19665e-05 | loss=8.1973 | P@10=40.0% (2 hit/3 miss/8 FP) | MAE=0.2355 RMSE=0.4280 | loss_epoch=9.3175 | elapsed=92.6s
+2026-12-06 19:05:52,985 [INFO] E004 batch 150/216 (69.4%) | opt_steps=37/54 | lr_model=6.04172e-06 | lr_loss=2.01391e-05 | loss=9.7066 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.4571 RMSE=0.6968 | loss_epoch=9.3410 | elapsed=115.8s
+2026-12-06 19:06:16,714 [INFO] E004 batch 180/216 (83.3%) | opt_steps=45/54 | lr_model=5.42513e-06 | lr_loss=1.80838e-05 | loss=8.4670 | P@10=50.0% (5 hit/5 miss/5 FP) | MAE=0.4193 RMSE=0.8424 | loss_epoch=9.2983 | elapsed=139.5s
+2026-12-06 19:06:39,890 [INFO] E004 batch 210/216 (97.2%) | opt_steps=52/54 | lr_model=4.89765e-06 | lr_loss=1.63255e-05 | loss=9.5372 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.2620 RMSE=0.4278 | loss_epoch=9.3079 | elapsed=162.7s
+2026-12-06 19:06:44,669 [INFO] E004 batch 216/216 (100.0%) | opt_steps=54/54 | lr_model=4.74944e-06 | lr_loss=1.58315e-05 | loss=9.2536 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.4174 RMSE=0.6599 | loss_epoch=9.3151 | elapsed=167.5s
+2026-12-06 19:06:44,675 [INFO] E004 val 1/7 (14.3%) | P@10=0.00% | P@20=0.00% | elapsed=0.0s
+2026-12-06 19:06:45,603 [INFO] E004 val 7/7 (100.0%) | P@10=26.67% | P@20=53.33% | elapsed=0.9s
+2026-12-06 19:06:45,608 [INFO] E004 done | Val P@10: 26.67% | Val P@20: 53.33% | Score: 37.33% | Loss: 9.3151 | opt_steps=54 | elapsed=168.4s | r=1.991
+2026-12-06 19:06:45,610 [INFO] Sem melhora composta: 2/3 | score=37.33% | best=37.33% | min_delta=0.25pp
+2026-12-06 19:06:45,611 [INFO] E005 start | region=fortaleza | minibatches=216 | grad_accum=4
+2026-12-06 19:06:46,380 [INFO] E005 batch 1/216 (0.5%) | opt_steps=0/54 | lr_model=4.74944e-06 | lr_loss=1.58315e-05 | loss=8.9005 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.3980 RMSE=0.7007 | loss_epoch=8.9005 | elapsed=0.8s
+2026-12-06 19:07:08,898 [INFO] E005 batch 30/216 (13.9%) | opt_steps=7/54 | lr_model=4.24081e-06 | lr_loss=1.4136e-05 | loss=9.7620 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.5394 RMSE=0.8518 | loss_epoch=9.3269 | elapsed=23.3s
+2026-12-06 19:07:32,436 [INFO] E005 batch 60/216 (27.8%) | opt_steps=15/54 | lr_model=3.68155e-06 | lr_loss=1.22718e-05 | loss=9.7776 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.4751 RMSE=0.7071 | loss_epoch=9.3720 | elapsed=46.8s
+2026-12-06 19:07:55,733 [INFO] E005 batch 90/216 (41.7%) | opt_steps=22/54 | lr_model=3.21449e-06 | lr_loss=1.0715e-05 | loss=8.2511 | P@10=50.0% (4 hit/4 miss/6 FP) | MAE=0.1945 RMSE=0.3500 | loss_epoch=9.2872 | elapsed=70.1s
+2026-12-06 19:08:18,550 [INFO] E005 batch 120/216 (55.6%) | opt_steps=30/54 | lr_model=2.7096e-06 | lr_loss=9.03199e-06 | loss=9.7098 | P@10=60.0% (6 hit/4 miss/4 FP) | MAE=0.4173 RMSE=0.6134 | loss_epoch=9.3284 | elapsed=92.9s
+2026-12-06 19:08:41,451 [INFO] E005 batch 150/216 (69.4%) | opt_steps=37/54 | lr_model=2.29582e-06 | lr_loss=7.65274e-06 | loss=8.9749 | P@10=50.0% (5 hit/5 miss/5 FP) | MAE=0.3919 RMSE=0.6499 | loss_epoch=9.3195 | elapsed=115.8s
+2026-12-06 19:09:03,938 [INFO] E005 batch 180/216 (83.3%) | opt_steps=45/54 | lr_model=1.85799e-06 | lr_loss=6.19329e-06 | loss=9.5759 | P@10=30.0% (3 hit/7 miss/7 FP) | MAE=0.3513 RMSE=0.5182 | loss_epoch=9.2992 | elapsed=138.3s
+2026-12-06 19:09:27,348 [INFO] E005 batch 210/216 (97.2%) | opt_steps=52/54 | lr_model=1.5079e-06 | lr_loss=5.02634e-06 | loss=9.8389 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.4214 RMSE=0.6655 | loss_epoch=9.2988 | elapsed=161.7s
+2026-12-06 19:09:32,315 [INFO] E005 batch 216/216 (100.0%) | opt_steps=54/54 | lr_model=1.41383e-06 | lr_loss=4.71276e-06 | loss=9.5661 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.2465 RMSE=0.4025 | loss_epoch=9.3039 | elapsed=166.7s
+2026-12-06 19:09:32,320 [INFO] E005 val 1/7 (14.3%) | P@10=0.00% | P@20=0.00% | elapsed=0.0s
+2026-12-06 19:09:33,231 [INFO] E005 val 7/7 (100.0%) | P@10=30.00% | P@20=53.33% | elapsed=0.9s
+2026-12-06 19:09:33,235 [INFO] E005 done | Val P@10: 30.00% | Val P@20: 53.33% | Score: 39.33% | Loss: 9.3039 | opt_steps=54 | elapsed=167.6s | r=1.991
+2026-12-06 19:09:33,250 [INFO] NOVO RECORDE COMPOSTO: 39.33% | P@10=30.00% | P@20=53.33%
+2026-12-06 19:09:33,252 [INFO] E006 start | region=fortaleza | minibatches=216 | grad_accum=4
+2026-12-06 19:09:34,038 [INFO] E006 batch 1/216 (0.5%) | opt_steps=0/54 | lr_model=1.41383e-06 | lr_loss=4.71276e-06 | loss=9.5667 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.3803 RMSE=0.6414 | loss_epoch=9.5667 | elapsed=0.8s
+2026-12-06 19:09:57,138 [INFO] E006 batch 30/216 (13.9%) | opt_steps=7/54 | lr_model=1.10629e-06 | lr_loss=3.68764e-06 | loss=9.5780 | P@10=10.0% (1 hit/9 miss/9 FP) | MAE=0.4183 RMSE=0.6568 | loss_epoch=9.2254 | elapsed=23.9s
+2026-12-06 19:10:20,771 [INFO] E006 batch 60/216 (27.8%) | opt_steps=15/54 | lr_model=7.97812e-07 | lr_loss=2.65937e-06 | loss=9.6711 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.4500 RMSE=0.6850 | loss_epoch=9.3420 | elapsed=47.5s
+2026-12-06 19:10:44,498 [INFO] E006 batch 90/216 (41.7%) | opt_steps=22/54 | lr_model=5.67172e-07 | lr_loss=1.89057e-06 | loss=9.5166 | P@10=20.0% (2 hit/8 miss/8 FP) | MAE=0.5020 RMSE=0.8184 | loss_epoch=9.3072 | elapsed=71.2s
+2026-12-06 19:11:08,002 [INFO] E006 batch 120/216 (55.6%) | opt_steps=30/54 | lr_model=3.5017e-07 | lr_loss=1.16723e-06 | loss=9.6500 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.4112 RMSE=0.6221 | loss_epoch=9.3266 | elapsed=94.8s
+2026-12-06 19:11:31,401 [INFO] E006 batch 150/216 (69.4%) | opt_steps=37/54 | lr_model=2.02223e-07 | lr_loss=6.74076e-07 | loss=9.4199 | P@10=50.0% (5 hit/5 miss/5 FP) | MAE=0.3973 RMSE=0.5642 | loss_epoch=9.3272 | elapsed=118.1s
+2026-12-06 19:11:54,826 [INFO] E006 batch 180/216 (83.3%) | opt_steps=45/54 | lr_model=8.21478e-08 | lr_loss=2.73826e-07 | loss=9.3453 | P@10=60.0% (6 hit/4 miss/4 FP) | MAE=0.4124 RMSE=0.6075 | loss_epoch=9.3161 | elapsed=141.6s
+2026-12-06 19:12:17,611 [INFO] E006 batch 210/216 (97.2%) | opt_steps=52/54 | lr_model=2.06101e-08 | lr_loss=6.87003e-08 | loss=9.5328 | P@10=40.0% (4 hit/6 miss/6 FP) | MAE=0.4786 RMSE=0.7255 | loss_epoch=9.3043 | elapsed=164.4s
+2026-12-06 19:12:22,239 [INFO] E006 batch 216/216 (100.0%) | opt_steps=54/54 | lr_model=1.05471e-08 | lr_loss=3.5157e-08 | loss=9.5949 | P@10=50.0% (5 hit/5 miss/5 FP) | MAE=0.4564 RMSE=0.7858 | loss_epoch=9.3103 | elapsed=169.0s
+2026-12-06 19:12:22,245 [INFO] E006 val 1/7 (14.3%) | P@10=0.00% | P@20=0.00% | elapsed=0.0s
+2026-12-06 19:12:23,099 [INFO] E006 val 7/7 (100.0%) | P@10=30.00% | P@20=53.33% | elapsed=0.9s
+2026-12-06 19:12:23,103 [INFO] E006 done | Val P@10: 30.00% | Val P@20: 53.33% | Score: 39.33% | Loss: 9.3103 | opt_steps=54 | elapsed=169.9s | r=1.991
+2026-12-06 19:12:23,105 [INFO] Sem melhora composta: 1/3 | score=39.33% | best=39.33% | min_delta=0.25pp

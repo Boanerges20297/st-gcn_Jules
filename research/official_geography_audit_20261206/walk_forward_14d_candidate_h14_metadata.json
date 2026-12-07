@@ -1,0 +1,21 @@
+{
+  "checkpoint_train_end": "2026-06-30",
+  "checkpoint_val_end": "2026-08-29",
+  "evaluation_start": "2026-09-01",
+  "evaluation_last_target_date": "2026-12-02",
+  "stride_days": 7,
+  "horizon_days": 14,
+  "windows": 12,
+  "top40_checkpoint": "active Top40 trained through 2026-06-30",
+  "all_official_checkpoint": "experimental 121-node candidate trained for 14 days",
+  "candidate_validation": {
+    "p10": 0.3,
+    "p20": 0.5333333333333333,
+    "composite_score": 0.3933333333333333,
+    "p10_weight": 0.6,
+    "min_delta": 0.0025
+  },
+  "candidate_train_end": "2026-06-30",
+  "candidate_val_end": "2026-08-29",
+  "user_production_data_modified": false
+}

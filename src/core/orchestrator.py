@@ -10,6 +10,11 @@ import re
 import threading
 from datetime import datetime
 
+try:
+    from .risk_bands import normalize_risk_score, risk_level
+except ImportError:
+    from risk_bands import normalize_risk_score, risk_level
+
 # --- Champion/Challenger LGBM Lean (Sentinela V3) ---
 try:
     from .champion_challenger import ChampionChallenger
@@ -380,14 +385,7 @@ class StateOrchestrator:
                 return None
 
     def _risk_level(self, score):
-        score = max(0.0, min(100.0, float(score)))
-        if score >= 71.0:
-            return 'crítico'
-        if score >= 51.0:
-            return 'alto'
-        if score >= 31.0:
-            return 'moderado'
-        return 'baixo'
+        return risk_level(normalize_risk_score(score))
 
     def _label_band(self, value, bands):
         for threshold, label in bands:
@@ -1491,6 +1489,17 @@ class StateOrchestrator:
             self._risk_cache[cache_key] = (combined_scores, trends)
             
         return (combined_scores, trends) if return_trends else combined_scores
+
+    def get_current_forecast(self):
+        """Current native research forecast, independent of the historical replay.
+
+        Keep the operational risk-score contract distinct from uncalibrated
+        expected counts. Do not fall back to the previous model on failure.
+        """
+        from .stgat_data_processing import ensure_current_observations
+        from .stgat_85d7_runtime import forecast_current
+        ensure_current_observations()
+        return forecast_current()
 
     def get_last_component_details(self):
         return dict(getattr(self, '_last_component_details', {}) or {})

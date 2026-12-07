@@ -1,0 +1,30 @@
+{
+  "restored": [
+    {
+      "path": "app.py",
+      "restored_from": "research\\official_geography_audit_20261206\\app_before_adaptive_local.py",
+      "sha256": "1d2e25aa446990446903a15ac9d9941ee8d38d7176f6a83c428d2eeca3424d47"
+    },
+    {
+      "path": "src/core/data_processing.py",
+      "restored_from": "research\\benchmarks\\stgat_temporal_refinement_20261206\\pre_tensor_migration\\data_processing.py",
+      "sha256": "548219f0885a856ff980cb3f1fa3241f17fa134e99689b9e85eff575766ae239"
+    },
+    {
+      "path": "scripts/merge_new_data.py",
+      "restored_from": "research\\benchmarks\\stgat_temporal_refinement_20261206\\pre_tensor_migration\\merge_new_data.py",
+      "sha256": "726802a6881350c9c1639c989f884f3aaed61585ac3fa4814d5932681868a5d2"
+    },
+    {
+      "path": "templates/project_memory.html",
+      "restored_from": "research\\benchmarks\\stgat_temporal_refinement_20261206\\pre_cutover\\project_memory.html",
+      "sha256": "d98e96cdf6159373917726d2be5cb93abbbffcda346712616a503a746f225aa0"
+    }
+  ],
+  "original_route_definitions": 31,
+  "research_entrypoint": "app_research_local.py",
+  "new_tensor_runner": "research\\benchmarks\\stgat_temporal_refinement_20261206\\rebuild_stgat_research.py",
+  "model_artifacts_preserved": true,
+  "legacy_server_started": false,
+  "templates_index_and_connections_untouched": true
+}

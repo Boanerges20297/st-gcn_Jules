@@ -687,7 +687,12 @@ def merge(new_data_path):
     dp_path = os.path.join('src', 'core', 'data_processing.py')
     if os.path.exists(dp_path):
         print("Executando data_processing.py...")
-        subprocess.run([sys.executable, dp_path], check=False)
+        subprocess.run([sys.executable, dp_path], check=True)
+
+    # Refresh the 85/7 observation grid before downstream validation/publication.
+    from src.core.stgat_data_processing import ensure_current_observations
+    refresh = ensure_current_observations()
+    print(f"[85/7] Tensor: {refresh['status']}; dados ate {refresh['observed_through']}", flush=True)
 
     # 8. Validação Automática com Gabarito (Novo)
     if not df_new.empty:

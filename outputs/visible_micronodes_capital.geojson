@@ -6,85 +6,17 @@
       "properties": {
         "node_id": 1,
         "rank": 1,
-        "name": "Residencial ll",
-        "bairro": "MARACANAÚ",
-        "municipality": "Fortaleza",
-        "faction": "CV",
-        "risk_score": 64.335,
-        "score": 64.335,
-        "region": "capital",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.096,
-        "nearby_streets_count": 15,
-        "nearby_streets": [
-          "RESIDENCIAL LL",
-          "RESIDENCIAL/JABUTI - MARACANAÚ",
-          "RUA VINTE E UM"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.63555228571428,
-          -3.8542941428571424
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 2,
-        "rank": 2,
-        "name": "Jenipapeiro",
-        "bairro": "MARACANAÚ",
-        "municipality": "Fortaleza",
-        "faction": "CV",
-        "risk_score": 63.932,
-        "score": 63.932,
-        "region": "capital",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 4.037,
-        "nearby_streets_count": 19,
-        "nearby_streets": [
-          "JENIPAPEIRO",
-          "NOVO MARACANAÚ",
-          "SANTO SATIRO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.61721165789474,
-          -3.85803897368421
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 3,
-        "rank": 3,
         "name": "Conjunto São Cristovão",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 62.344,
-        "score": 62.344,
+        "risk_score": 72.298,
+        "score": 72.298,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
         "local_street_pressure": 12.972,
         "nearby_streets_count": 67,
         "nearby_streets": [
@@ -93,7 +25,7 @@
           "RUA 404"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -106,20 +38,20 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 4,
-        "rank": 4,
+        "node_id": 2,
+        "rank": 2,
         "name": "Tamandaré",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 60.176,
-        "score": 60.176,
+        "risk_score": 69.964,
+        "score": 69.964,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 13.31,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 13.313,
         "nearby_streets_count": 65,
         "nearby_streets": [
           "TAMANDARÉ",
@@ -127,7 +59,7 @@
           "VILA BINCEL"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -140,20 +72,20 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 5,
-        "rank": 5,
+        "node_id": 3,
+        "rank": 3,
         "name": "Sitio São João",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 59.663,
-        "score": 59.663,
+        "risk_score": 69.535,
+        "score": 69.535,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 13.154,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 13.169,
         "nearby_streets_count": 61,
         "nearby_streets": [
           "SITIO SÃO JOÃO",
@@ -161,7 +93,7 @@
           "RUA 4"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -174,53 +106,19 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 6,
-        "rank": 6,
-        "name": "Conjunto José Euclides",
-        "bairro": "JANGURUSSU",
-        "municipality": "Fortaleza",
-        "faction": "CV",
-        "risk_score": 59.377,
-        "score": 59.377,
-        "region": "capital",
-        "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 13.489,
-        "nearby_streets_count": 52,
-        "nearby_streets": [
-          "CONJUNTO JOSÉ EUCLIDES",
-          "RUA D",
-          "CONJUNTO PATATIVA DO ASSARÉ"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.51681466666667,
-          -3.8531005000000005
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 7,
-        "rank": 7,
+        "node_id": 4,
+        "rank": 4,
         "name": "Palmeiras 1",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 59.339,
-        "score": 59.339,
+        "risk_score": 69.422,
+        "score": 69.422,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
         "local_street_pressure": 12.711,
         "nearby_streets_count": 60,
         "nearby_streets": [
@@ -229,7 +127,7 @@
           "PALMEIRAS1"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -242,20 +140,54 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 8,
-        "rank": 8,
+        "node_id": 5,
+        "rank": 5,
+        "name": "Conjunto José Euclides",
+        "bairro": "JANGURUSSU",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 69.092,
+        "score": 69.092,
+        "region": "capital",
+        "parent_area": "JANGURUSSU",
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 13.517,
+        "nearby_streets_count": 52,
+        "nearby_streets": [
+          "CONJUNTO JOSÉ EUCLIDES",
+          "RUA D",
+          "CONJUNTO PATATIVA DO ASSARÉ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.51681466666667,
+          -3.8531005000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 6,
+        "rank": 6,
         "name": "Favela do Circo",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 59.089,
-        "score": 59.089,
+        "risk_score": 69.008,
+        "score": 69.008,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 13.05,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 13.056,
         "nearby_streets_count": 61,
         "nearby_streets": [
           "FAVELA DO CIRCO",
@@ -263,7 +195,7 @@
           "RUA SANTA PRUDENCÍANA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -276,20 +208,20 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 9,
-        "rank": 9,
+        "node_id": 7,
+        "rank": 7,
         "name": "JOSÉ EUCLIDES",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 58.388,
-        "score": 58.388,
+        "risk_score": 68.52,
+        "score": 68.52,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 12.637,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 12.655,
         "nearby_streets_count": 53,
         "nearby_streets": [
           "JOSÉ EUCLIDES",
@@ -297,7 +229,7 @@
           "CONJUNTO PATATIVA DO ASSARÉ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -310,20 +242,20 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 10,
-        "rank": 10,
+        "node_id": 8,
+        "rank": 8,
         "name": "Conjunto Patativa do Assaré",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 58.225,
-        "score": 58.225,
+        "risk_score": 68.323,
+        "score": 68.323,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 12.729,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 12.765,
         "nearby_streets_count": 52,
         "nearby_streets": [
           "CONJUNTO PATATIVA DO ASSARÉ",
@@ -331,7 +263,7 @@
           "CONJUNTO JOSÉ EUCLIDES"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -344,96 +276,28 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 11,
-        "rank": 11,
-        "name": "Beco do Tatu",
-        "bairro": "JANGURUSSU",
-        "municipality": "Fortaleza",
-        "faction": "CV",
-        "risk_score": 58.161,
-        "score": 58.161,
-        "region": "capital",
-        "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 12.761,
-        "nearby_streets_count": 59,
-        "nearby_streets": [
-          "BECO DO TATU",
-          "VILA BINCEL",
-          "TAMANDARÉ"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.51446652,
-          -3.8352301200000003
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 12,
-        "rank": 12,
-        "name": "Favela do Seu Geraldo",
-        "bairro": "JANGURUSSU",
-        "municipality": "Fortaleza",
-        "faction": "CV",
-        "risk_score": 57.892,
-        "score": 57.892,
-        "region": "capital",
-        "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 12.409,
-        "nearby_streets_count": 59,
-        "nearby_streets": [
-          "FAVELA DO SEU GERALDO",
-          "FAVELA DO PREÁ",
-          "FAVELA DO CAJUEIRO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.508675749999995,
-          -3.843959777777778
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 13,
-        "rank": 13,
+        "node_id": 9,
+        "rank": 9,
         "name": "ADEMIR MARTINS",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 57.754,
-        "score": 57.754,
+        "risk_score": 68.285,
+        "score": 68.285,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 11.892,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 11.95,
         "nearby_streets_count": 54,
         "nearby_streets": [
           "ADEMIR MARTINS",
           "CONJUNTO PATATIVA DO ASSARÉ",
-          "CASINHAS DO MARIA TOMASIA"
+          "RUA VERDE 43"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -446,20 +310,88 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 14,
-        "rank": 14,
+        "node_id": 10,
+        "rank": 10,
+        "name": "Beco do Tatu",
+        "bairro": "JANGURUSSU",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 68.22,
+        "score": 68.22,
+        "region": "capital",
+        "parent_area": "JANGURUSSU",
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 12.761,
+        "nearby_streets_count": 59,
+        "nearby_streets": [
+          "BECO DO TATU",
+          "VILA BINCEL",
+          "TAMANDARÉ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.51446652,
+          -3.8352301200000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 11,
+        "rank": 11,
+        "name": "Favela do Seu Geraldo",
+        "bairro": "JANGURUSSU",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 68.125,
+        "score": 68.125,
+        "region": "capital",
+        "parent_area": "JANGURUSSU",
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 12.406,
+        "nearby_streets_count": 59,
+        "nearby_streets": [
+          "FAVELA DO SEU GERALDO",
+          "FAVELA DO PREÁ",
+          "FAVELA DO CAJUEIRO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.508675749999995,
+          -3.843959777777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 12,
+        "rank": 12,
         "name": "Casinhas do Maria Tomasia",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 57.574,
-        "score": 57.574,
+        "risk_score": 67.917,
+        "score": 67.917,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 12.228,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 12.257,
         "nearby_streets_count": 50,
         "nearby_streets": [
           "CASINHAS DO MARIA TOMASIA",
@@ -467,7 +399,7 @@
           "MARIA TOMÁSIA - JANGURUSSU"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -480,54 +412,20 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 15,
-        "rank": 15,
-        "name": "Vila Bincel",
-        "bairro": "JANGURUSSU",
-        "municipality": "Fortaleza",
-        "faction": "CV",
-        "risk_score": 57.453,
-        "score": 57.453,
-        "region": "capital",
-        "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 12.168,
-        "nearby_streets_count": 58,
-        "nearby_streets": [
-          "VILA BINCEL",
-          "COMUNIDADE NO BAIRRO TAMANDARÉ",
-          "BECO DO TATU"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.511793,
-          -3.837547111111111
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 16,
-        "rank": 16,
+        "node_id": 13,
+        "rank": 13,
         "name": "Favela do Preá",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 57.314,
-        "score": 57.314,
+        "risk_score": 67.9,
+        "score": 67.9,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 11.698,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 11.695,
         "nearby_streets_count": 57,
         "nearby_streets": [
           "FAVELA DO PREÁ",
@@ -535,7 +433,7 @@
           "FAVELA DO CAJUEIRO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -548,54 +446,54 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 17,
-        "rank": 17,
-        "name": "Comunidade no bairro Tamandaré",
+        "node_id": 14,
+        "rank": 14,
+        "name": "Vila Bincel",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 57.305,
-        "score": 57.305,
+        "risk_score": 67.808,
+        "score": 67.808,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 12.002,
-        "nearby_streets_count": 55,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 12.168,
+        "nearby_streets_count": 58,
         "nearby_streets": [
-          "COMUNIDADE NO BAIRRO TAMANDARÉ",
           "VILA BINCEL",
-          "TAMANDARÉ"
+          "COMUNIDADE NO BAIRRO TAMANDARÉ",
+          "BECO DO TATU"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.511114782608686,
-          -3.8400063913043483
+          -38.511793,
+          -3.837547111111111
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 18,
-        "rank": 18,
+        "node_id": 15,
+        "rank": 15,
         "name": "Favela do Cajueiro",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 57.196,
-        "score": 57.196,
+        "risk_score": 67.784,
+        "score": 67.784,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 11.688,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 11.68,
         "nearby_streets_count": 51,
         "nearby_streets": [
           "FAVELA DO CAJUEIRO",
@@ -603,7 +501,7 @@
           "FAVELA DO PREÁ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -616,20 +514,54 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 19,
-        "rank": 19,
+        "node_id": 16,
+        "rank": 16,
+        "name": "Comunidade no bairro Tamandaré",
+        "bairro": "JANGURUSSU",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 67.742,
+        "score": 67.742,
+        "region": "capital",
+        "parent_area": "JANGURUSSU",
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 12.003,
+        "nearby_streets_count": 55,
+        "nearby_streets": [
+          "COMUNIDADE NO BAIRRO TAMANDARÉ",
+          "VILA BINCEL",
+          "TAMANDARÉ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.511114782608686,
+          -3.8400063913043483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 17,
+        "rank": 17,
         "name": "Maria Tomásia - Jangurussu",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 56.465,
-        "score": 56.465,
+        "risk_score": 67.482,
+        "score": 67.482,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 10.86,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 10.878,
         "nearby_streets_count": 45,
         "nearby_streets": [
           "MARIA TOMÁSIA - JANGURUSSU",
@@ -637,7 +569,7 @@
           "CONJUNTO PATATIVA DO ASSARÉ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -650,20 +582,20 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 20,
-        "rank": 20,
+        "node_id": 18,
+        "rank": 18,
         "name": "Parque Betânia",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 55.23,
-        "score": 55.23,
+        "risk_score": 66.665,
+        "score": 66.665,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
-        "local_street_pressure": 9.996,
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 9.994,
         "nearby_streets_count": 51,
         "nearby_streets": [
           "PARQUE BETÂNIA",
@@ -671,7 +603,7 @@
           "FAVELA DO PREÁ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -684,19 +616,19 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 21,
-        "rank": 21,
+        "node_id": 19,
+        "rank": 19,
         "name": "Comunidade da Cidade Nobre",
         "bairro": "JANGURUSSU",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 54.691,
-        "score": 54.691,
+        "risk_score": 66.247,
+        "score": 66.247,
         "region": "capital",
         "parent_area": "JANGURUSSU",
-        "parent_risk_score": 55.6,
-        "parent_risk_level": "alto",
-        "parent_status": "ALTO",
+        "parent_risk_score": 78.4,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
         "local_street_pressure": 9.757,
         "nearby_streets_count": 51,
         "nearby_streets": [
@@ -705,7 +637,7 @@
           "VILA BINCEL"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
@@ -718,34 +650,102 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 22,
-        "rank": 22,
-        "name": "Novo Mondubim",
-        "bairro": "NOVO MONDUBIM",
+        "node_id": 20,
+        "rank": 20,
+        "name": "Favela do Bical",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 48.135,
-        "score": 48.135,
+        "risk_score": 61.375,
+        "score": 61.375,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 15.233,
-        "nearby_streets_count": 68,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 27.31,
+        "nearby_streets_count": 97,
         "nearby_streets": [
-          "NOVO MONDUBIM",
-          "BECO DO CHOCOLATE",
-          "APARTAMENTOS DO NOVO MONDUBIM"
+          "FAVELA DO BICAL",
+          "CONDOMÍNIO DA 6 (COMPLEXO DA BARRA DO CEARÁ)",
+          "FAVELA DA CIRANDAR"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.59031914285714,
-          -3.806061047619047
+          -38.57510290909091,
+          -3.7048302727272726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 21,
+        "rank": 21,
+        "name": "Comunidade Olical",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 60.894,
+        "score": 60.894,
+        "region": "capital",
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 26.668,
+        "nearby_streets_count": 103,
+        "nearby_streets": [
+          "COMUNIDADE OLICAL",
+          "RUA GRAÇA ARANHA",
+          "CONJUNTO CIDADE DE DEUS OU CDD"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.575221600000006,
+          -3.7098970000000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 22,
+        "rank": 22,
+        "name": "Favela da Cirandar",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 60.813,
+        "score": 60.813,
+        "region": "capital",
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 26.432,
+        "nearby_streets_count": 93,
+        "nearby_streets": [
+          "FAVELA DA CIRANDAR",
+          "FAVELA DA 3P",
+          "COMUNIDADE DO CIMPELCO (COMPLEXO DA BARRA DO CEARÁ)"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.5738459375,
+          -3.7034288125000003
         ]
       }
     },
@@ -754,32 +754,32 @@
       "properties": {
         "node_id": 23,
         "rank": 23,
-        "name": "Modumbi",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Condomínio da 6 (Complexo da Barra do Ceará)",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 47.455,
-        "score": 47.455,
+        "risk_score": 60.564,
+        "score": 60.564,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 14.795,
-        "nearby_streets_count": 60,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 26.146,
+        "nearby_streets_count": 90,
         "nearby_streets": [
-          "MODUMBI",
-          "CONJ. NOVO MODUMBI",
-          "CAMBERRINHA"
+          "CONDOMÍNIO DA 6 (COMPLEXO DA BARRA DO CEARÁ)",
+          "COMUNIDADE DO CIMPELCO (COMPLEXO DA BARRA DO CEARÁ)",
+          "FAVELA DO BICAL"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.58553033333333,
-          -3.808003277777777
+          -38.575895125,
+          -3.703581625
         ]
       }
     },
@@ -788,32 +788,32 @@
       "properties": {
         "node_id": 24,
         "rank": 24,
-        "name": "Conj. Novo Modumbi",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Conjunto Cidade de Deus ou CDD",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 47.288,
-        "score": 47.288,
+        "risk_score": 60.372,
+        "score": 60.372,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 15.55,
-        "nearby_streets_count": 60,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 25.749,
+        "nearby_streets_count": 101,
         "nearby_streets": [
-          "CONJ. NOVO MODUMBI",
-          "RUA 104",
-          "APARTAMENTOS DO NOVO MONDUBIM"
+          "CONJUNTO CIDADE DE DEUS OU CDD",
+          "COMUNIDADE GRAFITEIROS",
+          "COMUNIDADE OLICAL"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.58727714285715,
-          -3.8084707142857144
+          -38.57768966666667,
+          -3.711623733333333
         ]
       }
     },
@@ -822,32 +822,32 @@
       "properties": {
         "node_id": 25,
         "rank": 25,
-        "name": "Apartamentos do Novo Mondubim",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Comunidade do Cimpelco (Complexo da Barra do Ceará)",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 47.238,
-        "score": 47.238,
+        "risk_score": 60.252,
+        "score": 60.252,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 15.482,
-        "nearby_streets_count": 65,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 25.553,
+        "nearby_streets_count": 90,
         "nearby_streets": [
-          "APARTAMENTOS DO NOVO MONDUBIM",
-          "CONJ. NOVO MODUMBI",
-          "NOVO MONDUBIM"
+          "COMUNIDADE DO CIMPELCO (COMPLEXO DA BARRA DO CEARÁ)",
+          "4 VARAS",
+          "FAVELA DA CIRANDAR"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.588060625,
-          -3.8071836875000002
+          -38.57488875000001,
+          -3.702525750000001
         ]
       }
     },
@@ -856,32 +856,32 @@
       "properties": {
         "node_id": 26,
         "rank": 26,
-        "name": "Camberrinha",
-        "bairro": "NOVO MONDUBIM",
+        "name": "6 Companheiros",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 47.228,
-        "score": 47.228,
+        "risk_score": 60.158,
+        "score": 60.158,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 15.554,
-        "nearby_streets_count": 60,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 25.574,
+        "nearby_streets_count": 96,
         "nearby_streets": [
-          "CAMBERRINHA",
-          "CAJAMAR",
-          "CONJ. NOVO MODUMBI"
+          "6 COMPANHEIROS",
+          "AVENIDA 20 DE JANEIRO",
+          "COMUNIDADE GRAFITEIROS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.5866642,
-          -3.8099464
+          -38.57858088888889,
+          -3.7086027777777772
         ]
       }
     },
@@ -890,32 +890,32 @@
       "properties": {
         "node_id": 27,
         "rank": 27,
-        "name": "Beco do Chocolate",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Comunidade Grafiteiros",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 47.073,
-        "score": 47.073,
+        "risk_score": 59.885,
+        "score": 59.885,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 15.431,
-        "nearby_streets_count": 67,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 24.901,
+        "nearby_streets_count": 97,
         "nearby_streets": [
-          "BECO DO CHOCOLATE",
-          "NOVO MONDUBIM",
-          "COMUNIDADE VERTICAL"
+          "COMUNIDADE GRAFITEIROS",
+          "COMUNIDADE DO GUETO NOVO",
+          "CONJ. JACIARA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.590418,
-          -3.804459444444444
+          -38.58043800000001,
+          -3.7104342631578953
         ]
       }
     },
@@ -924,32 +924,32 @@
       "properties": {
         "node_id": 28,
         "rank": 28,
-        "name": "Cajamar",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Canal (Complexo da Barra do Ceará)",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 46.788,
-        "score": 46.788,
+        "risk_score": 59.692,
+        "score": 59.692,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 15.199,
-        "nearby_streets_count": 60,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 24.193,
+        "nearby_streets_count": 82,
         "nearby_streets": [
-          "CAJAMAR",
-          "CAMBERRINHA",
-          "CONJ. NOVO MODUMBI"
+          "CANAL (COMPLEXO DA BARRA DO CEARÁ)",
+          "COMUNIDADE DO CIMPELCO (COMPLEXO DA BARRA DO CEARÁ)",
+          "4 VARAS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.5857852,
-          -3.8104818000000003
+          -38.57688727272727,
+          -3.701610272727273
         ]
       }
     },
@@ -958,32 +958,32 @@
       "properties": {
         "node_id": 29,
         "rank": 29,
-        "name": "Favela da GN",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Comunidade do HX",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 46.524,
-        "score": 46.524,
+        "risk_score": 59.635,
+        "score": 59.635,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 14.966,
-        "nearby_streets_count": 62,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 24.067,
+        "nearby_streets_count": 76,
         "nearby_streets": [
-          "FAVELA DA GN",
-          "BECO DO HR",
-          "CAJAMAR"
+          "COMUNIDADE DO HX",
+          "BECO DA POMPEIA",
+          "RUA DO LEME"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.5849386,
-          -3.813167
+          -38.58005808695653,
+          -3.7017242173913045
         ]
       }
     },
@@ -992,32 +992,32 @@
       "properties": {
         "node_id": 30,
         "rank": 30,
-        "name": "Parque Santana",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Beco Da Zeza",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 46.243,
-        "score": 46.243,
+        "risk_score": 59.518,
+        "score": 59.518,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 13.463,
-        "nearby_streets_count": 53,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 24.631,
+        "nearby_streets_count": 81,
         "nearby_streets": [
-          "RUA 1",
-          "PARQUE SANTANA",
-          "CONJUNTO NOVA UNIÃO - MONDUBIM"
+          "BECO DA ZEZA",
+          "AREA SEM NOME",
+          "AVENIDA 20 DE JANEIRO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.579075650000014,
-          -3.8134661750000007
+          -38.58026257142857,
+          -3.7043595714285718
         ]
       }
     },
@@ -1026,32 +1026,32 @@
       "properties": {
         "node_id": 31,
         "rank": 31,
-        "name": "Beco do HR",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Beco da Pompeia",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 45.953,
-        "score": 45.953,
+        "risk_score": 59.5,
+        "score": 59.5,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 14.482,
-        "nearby_streets_count": 59,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 24.623,
+        "nearby_streets_count": 78,
         "nearby_streets": [
-          "BECO DO HR",
-          "CONJUNTO NOVA UNIÃO - MONDUBIM",
-          "FAVELA DA GN"
+          "BECO DA POMPEIA",
+          "COMUNIDADE DO HX",
+          "AREA SEM NOME"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.58266183333333,
-          -3.8118761666666665
+          -38.579242,
+          -3.702418833333334
         ]
       }
     },
@@ -1060,32 +1060,32 @@
       "properties": {
         "node_id": 32,
         "rank": 32,
-        "name": "Loteamento São Mateus",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Conj. Jaciara",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 45.942,
-        "score": 45.942,
+        "risk_score": 58.943,
+        "score": 58.943,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 14.107,
-        "nearby_streets_count": 56,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 23.599,
+        "nearby_streets_count": 95,
         "nearby_streets": [
-          "LOTEAMENTO SÃO MATEUS",
-          "RUA SÃO LUCAS",
-          "PARQUE SANTANA"
+          "CONJ. JACIARA",
+          "COMUNIDADE GRAFITEIROS",
+          "CONJUNTO CIDADE DE DEUS OU CDD"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.58250181818182,
-          -3.815982727272727
+          -38.58048766666666,
+          -3.712563333333333
         ]
       }
     },
@@ -1094,32 +1094,32 @@
       "properties": {
         "node_id": 33,
         "rank": 33,
-        "name": "Planalto Mondubim",
-        "bairro": "CONJUNTO ESPERANÇA",
+        "name": "Beco da 20",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 45.444,
-        "score": 45.444,
+        "risk_score": 58.87,
+        "score": 58.87,
         "region": "capital",
-        "parent_area": "CONJUNTO ESPERANÇA",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 13.82,
-        "nearby_streets_count": 55,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 23.46,
+        "nearby_streets_count": 83,
         "nearby_streets": [
-          "RUA SÃO LUCAS",
-          "PLANALTO MONDUBIM",
-          "LOTEAMENTO SÃO MATEUS"
+          "BECO DA 20",
+          "CONJUNTO 7 PRÉDIOS",
+          "LAMA SECA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.583222971428576,
-          -3.818305685714286
+          -38.58260357142857,
+          -3.7061291428571432
         ]
       }
     },
@@ -1128,32 +1128,32 @@
       "properties": {
         "node_id": 34,
         "rank": 34,
-        "name": "Comunidade da GDD",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Comunidade do Gueto Novo",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 45.306,
-        "score": 45.306,
+        "risk_score": 58.854,
+        "score": 58.854,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 13.929,
-        "nearby_streets_count": 60,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 22.999,
+        "nearby_streets_count": 91,
         "nearby_streets": [
-          "COMUNIDADE DA GDD",
-          "MODUMBI",
-          "RUA PROFESSOR GLAUCO LOBO"
+          "COMUNIDADE DO GUETO NOVO",
+          "COMUNIDADE DO GUETO",
+          "COMUNIDADE GRAFITEIROS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.58522623076924,
-          -3.8047956153846156
+          -38.58282529090909,
+          -3.710131472727272
         ]
       }
     },
@@ -1162,32 +1162,32 @@
       "properties": {
         "node_id": 35,
         "rank": 35,
-        "name": "Favela do Cuca",
-        "bairro": "NOVO MONDUBIM",
+        "name": "Comunidade do Gueto",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 45.267,
-        "score": 45.267,
+        "risk_score": 58.85,
+        "score": 58.85,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 13.449,
-        "nearby_streets_count": 60,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 23.409,
+        "nearby_streets_count": 88,
         "nearby_streets": [
-          "FAVELA DO CUCA",
-          "MODUMBI",
-          "COMUNIDADE DA GDD"
+          "COMUNIDADE DO GUETO",
+          "BECO DA 20",
+          "CONJUNTO 7 PRÉDIOS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.58234000000001,
-          -3.8064395555555555
+          -38.5822696,
+          -3.7077644
         ]
       }
     },
@@ -1196,32 +1196,32 @@
       "properties": {
         "node_id": 36,
         "rank": 36,
-        "name": "Favela dos Pirineus",
-        "bairro": "MONDUBIM",
+        "name": "4 Varas",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 43.826,
-        "score": 43.826,
+        "risk_score": 58.628,
+        "score": 58.628,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 12.625,
-        "nearby_streets_count": 50,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 23.076,
+        "nearby_streets_count": 83,
         "nearby_streets": [
-          "FAVELA DOS PIRINEUS",
-          "TITANIC",
-          "BECO AMERICA - MONDUBIM"
+          "4 VARAS",
+          "COMUNIDADE DO CIMPELCO (COMPLEXO DA BARRA DO CEARÁ)",
+          "FAVELA DA 3P"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.57597183333333,
-          -3.820841833333333
+          -38.57421770588236,
+          -3.7012234411764706
         ]
       }
     },
@@ -1230,32 +1230,32 @@
       "properties": {
         "node_id": 37,
         "rank": 37,
-        "name": "Beco America - Mondubim",
-        "bairro": "MONDUBIM",
+        "name": "Conjunto 7 Prédios",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 43.167,
-        "score": 43.167,
+        "risk_score": 58.517,
+        "score": 58.517,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 12.075,
-        "nearby_streets_count": 52,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 23.065,
+        "nearby_streets_count": 83,
         "nearby_streets": [
-          "BECO AMERICA - MONDUBIM",
-          "AREA SEM NOME",
-          "FAVELA DOS PIRINEUS"
+          "CONJUNTO 7 PRÉDIOS",
+          "BECO DA 20",
+          "LAMA SECA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.57516016666667,
-          -3.823754333333334
+          -38.583178,
+          -3.7055008000000003
         ]
       }
     },
@@ -1264,32 +1264,32 @@
       "properties": {
         "node_id": 38,
         "rank": 38,
-        "name": "Titanic",
-        "bairro": "MONDUBIM",
+        "name": "Favela da 3P",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 42.734,
-        "score": 42.734,
+        "risk_score": 58.509,
+        "score": 58.509,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 11.692,
-        "nearby_streets_count": 45,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 22.943,
+        "nearby_streets_count": 85,
         "nearby_streets": [
-          "TITANIC",
-          "FAVELA DOS PIRINEUS",
-          "BECO AMERICA - MONDUBIM"
+          "FAVELA DA 3P",
+          "4 VARAS",
+          "FAVELA DA CIRANDAR"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.57441861904762,
-          -3.819649666666666
+          -38.57287735714285,
+          -3.7018696071428576
         ]
       }
     },
@@ -1298,32 +1298,32 @@
       "properties": {
         "node_id": 39,
         "rank": 39,
-        "name": "Beco Do Coroa",
-        "bairro": "MONDUBIM",
+        "name": "Quadrinhas",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 42.628,
-        "score": 42.628,
+        "risk_score": 57.773,
+        "score": 57.773,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 11.636,
-        "nearby_streets_count": 53,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 21.888,
+        "nearby_streets_count": 66,
         "nearby_streets": [
-          "BECO DO COROA",
-          "RUA 1",
-          "COMUNIDADE DA LAGOA - MONDUBIM"
+          "QUADRINHAS",
+          "FAVELINHA",
+          "RUA DO LEME"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.574852,
-          -3.809477428571429
+          -38.58083138461538,
+          -3.6990133846153856
         ]
       }
     },
@@ -1332,32 +1332,32 @@
       "properties": {
         "node_id": 40,
         "rank": 40,
-        "name": "Sítio Corrego",
-        "bairro": "MONDUBIM",
+        "name": "Travessa",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 42.502,
-        "score": 42.502,
+        "risk_score": 57.646,
+        "score": 57.646,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 10.8,
-        "nearby_streets_count": 45,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 21.332,
+        "nearby_streets_count": 63,
         "nearby_streets": [
-          "SÍTIO CORREGO",
-          "TITANIC",
-          "LAGOA DA LIBANIA - PARQUE SANTANA"
+          "RUA JANGADA",
+          "TRAVESSA",
+          "COMUNIDADE DO CAMPINHO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.571851047619056,
-          -3.816554761904762
+          -38.58306729268293,
+          -3.6994072926829276
         ]
       }
     },
@@ -1366,32 +1366,32 @@
       "properties": {
         "node_id": 41,
         "rank": 41,
-        "name": "Conjunto Vitória",
-        "bairro": "MONDUBIM",
+        "name": "Lama Seca",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 41.286,
-        "score": 41.286,
+        "risk_score": 57.637,
+        "score": 57.637,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 10.318,
-        "nearby_streets_count": 45,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 21.73,
+        "nearby_streets_count": 80,
         "nearby_streets": [
-          "CONJUNTO VITÓRIA",
-          "PARQUE VERAS",
-          "SÍTIO CORREGO"
+          "LAMA SECA",
+          "CONJUNTO 7 PRÉDIOS",
+          "BECO DA 20"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.56962875,
-          -3.812347625
+          -38.584172875,
+          -3.7063896875
         ]
       }
     },
@@ -1400,32 +1400,32 @@
       "properties": {
         "node_id": 42,
         "rank": 42,
-        "name": "Conjunto Abelardo Rocha - Mondubim",
-        "bairro": "MONDUBIM",
+        "name": "Morro do Grêmio",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 40.779,
-        "score": 40.779,
+        "risk_score": 57.541,
+        "score": 57.541,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 9.741,
-        "nearby_streets_count": 42,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 21.365,
+        "nearby_streets_count": 66,
         "nearby_streets": [
-          "CONJUNTO ABELARDO ROCHA - MONDUBIM",
-          "RUA A",
-          "RUA 6"
+          "MORRO DO GRÊMIO",
+          "RUA DO LEME",
+          "GOIABEIRAS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.56707931578948,
-          -3.8197105789473684
+          -38.57919623809524,
+          -3.6986530000000006
         ]
       }
     },
@@ -1434,32 +1434,32 @@
       "properties": {
         "node_id": 43,
         "rank": 43,
-        "name": "Comunidade do Renascer",
-        "bairro": "MONDUBIM",
+        "name": "Goiabeiras",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 40.559,
-        "score": 40.559,
+        "risk_score": 57.437,
+        "score": 57.437,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 8.98,
-        "nearby_streets_count": 40,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 20.953,
+        "nearby_streets_count": 67,
         "nearby_streets": [
-          "COMUNIDADE DO RENASCER",
-          "CONJUNTO MARCOS FREIRE",
-          "RUA 6"
+          "RUA DOUTOR JOSÉ ROBERTO SALES",
+          "GOIABEIRAS",
+          "MORRO DO GRÊMIO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.56461282608695,
-          -3.825026695652173
+          -38.57778283333334,
+          -3.6986365000000005
         ]
       }
     },
@@ -1468,32 +1468,32 @@
       "properties": {
         "node_id": 44,
         "rank": 44,
-        "name": "Parque Veras",
-        "bairro": "MONDUBIM",
+        "name": "Comunidade Do Campinho",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 40.556,
-        "score": 40.556,
+        "risk_score": 56.99,
+        "score": 56.99,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 9.633,
-        "nearby_streets_count": 43,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 20.617,
+        "nearby_streets_count": 64,
         "nearby_streets": [
-          "PARQUE VERAS",
-          "CONJUNTO VITÓRIA",
-          "BECO DO COROA"
+          "COMUNIDADE DO CAMPINHO",
+          "RUA JANGADA",
+          "TRAVESSA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.5693295,
-          -3.8094121363636364
+          -38.584416857142855,
+          -3.6998560000000005
         ]
       }
     },
@@ -1502,32 +1502,32 @@
       "properties": {
         "node_id": 45,
         "rank": 45,
-        "name": "Campo Rio Negro - Parque Santana",
-        "bairro": "MONDUBIM",
-        "municipality": "Parque Santana",
+        "name": "B13 - (Complexo da Barra do Ceará)",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "(Complexo da Barra do Ceará)",
         "faction": "CV",
-        "risk_score": 40.154,
-        "score": 40.154,
+        "risk_score": 56.858,
+        "score": 56.858,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 9.382,
-        "nearby_streets_count": 26,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 20.479,
+        "nearby_streets_count": 60,
         "nearby_streets": [
-          "CAMPO RIO NEGRO - PARQUE SANTANA",
-          "LAGOA DA LIBANIA - PARQUE SANTANA",
-          "FAVELA DOS PIRINEUS"
+          "B13 - (COMPLEXO DA BARRA DO CEARÁ)",
+          "RUA TAMBAÚ",
+          "FAVELA DO BICAL"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.5778984,
-          -3.8184200666666666
+          -38.574080181818175,
+          -3.7071364545454553
         ]
       }
     },
@@ -1536,32 +1536,32 @@
       "properties": {
         "node_id": 46,
         "rank": 46,
-        "name": "Conjunto Nova União - Mondubim",
-        "bairro": "NOVO MONDUBIM",
-        "municipality": "Mondubim",
+        "name": "Campo do Cruzeiro",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 39.74,
-        "score": 39.74,
+        "risk_score": 56.706,
+        "score": 56.706,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 9.105,
-        "nearby_streets_count": 27,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 20.191,
+        "nearby_streets_count": 71,
         "nearby_streets": [
-          "CONJUNTO NOVA UNIÃO - MONDUBIM",
-          "RUA 1",
-          "PARQUE SANTANA"
+          "CAMPO DO CRUZEIRO",
+          "COMUNIDADE DO CAMPINHO",
+          "CONJUNTO 7 PRÉDIOS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.580344357142856,
-          -3.811789357142857
+          -38.5850488,
+          -3.7030892
         ]
       }
     },
@@ -1570,32 +1570,32 @@
       "properties": {
         "node_id": 47,
         "rank": 47,
-        "name": "Conjunto Marcos Freire",
-        "bairro": "MONDUBIM",
+        "name": "Favelinha",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 39.605,
-        "score": 39.605,
+        "risk_score": 56.465,
+        "score": 56.465,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 8.37,
-        "nearby_streets_count": 37,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 19.624,
+        "nearby_streets_count": 56,
         "nearby_streets": [
-          "CONJUNTO MARCOS FREIRE",
-          "COMUNIDADE DO RENASCER",
-          "RUA 6"
+          "FAVELINHA",
+          "COMUNIDADE SÃO ANTONIO",
+          "RUA JANGADA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.563514,
-          -3.822548
+          -38.58257447222222,
+          -3.697893694444444
         ]
       }
     },
@@ -1604,32 +1604,32 @@
       "properties": {
         "node_id": 48,
         "rank": 48,
-        "name": "Lagoa Da Libania - Parque Santana",
-        "bairro": "MONDUBIM",
-        "municipality": "Parque Santana",
+        "name": "Comunidade Riacho Doce- Barra do Ceará",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 39.418,
-        "score": 39.418,
+        "risk_score": 55.867,
+        "score": 55.867,
         "region": "capital",
-        "parent_area": "MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 8.754,
-        "nearby_streets_count": 24,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 18.574,
+        "nearby_streets_count": 80,
         "nearby_streets": [
-          "LAGOA DA LIBANIA - PARQUE SANTANA",
-          "CAMPO RIO NEGRO - PARQUE SANTANA",
-          "RUA 1"
+          "COMUNIDADE RIACHO DOCE- BARRA DO CEARÁ",
+          "COMUNIDADE DO GUETO NOVO",
+          "RUA MANUEL MOURA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.57654458333334,
-          -3.8167412499999998
+          -38.58641225,
+          -3.7109867500000004
         ]
       }
     },
@@ -1638,32 +1638,32 @@
       "properties": {
         "node_id": 49,
         "rank": 49,
-        "name": "Boa Vista - Mondubim",
-        "bairro": "ARACAPÉ",
-        "municipality": "Mondubim",
+        "name": "Morro Do Santiago",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 37.82,
-        "score": 37.82,
+        "risk_score": 55.505,
+        "score": 55.505,
         "region": "capital",
-        "parent_area": "ARACAPÉ",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 7.104,
-        "nearby_streets_count": 23,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 18.273,
+        "nearby_streets_count": 52,
         "nearby_streets": [
-          "BOA VISTA - MONDUBIM",
-          "FAVELA DO MORCEGO",
-          "RUA SÃO LUCAS"
+          "MORRO DO SANTIAGO",
+          "RUA SANTIAGO DA BARRA DO CEARÁ",
+          "TRAVESSA CAROL"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.581695999999994,
-          -3.823508133333334
+          -38.58489366176471,
+          -3.6978509852941186
         ]
       }
     },
@@ -1672,32 +1672,32 @@
       "properties": {
         "node_id": 50,
         "rank": 50,
-        "name": "Comunidade da Lagoa - Mondubim",
-        "bairro": "NOVO MONDUBIM",
-        "municipality": "Mondubim",
+        "name": "Comunidade São Antonio",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 37.121,
-        "score": 37.121,
+        "risk_score": 55.471,
+        "score": 55.471,
         "region": "capital",
-        "parent_area": "NOVO MONDUBIM",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 6.787,
-        "nearby_streets_count": 22,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 18.261,
+        "nearby_streets_count": 53,
         "nearby_streets": [
-          "COMUNIDADE DA LAGOA - MONDUBIM",
-          "BECO DO COROA",
-          "FAVELA DO CUCA"
+          "COMUNIDADE SÃO ANTONIO",
+          "COMUNIDADE SÃO PEDRO",
+          "FAVELINHA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.57869376470588,
-          -3.8071939411764704
+          -38.58251295,
+          -3.6966321
         ]
       }
     },
@@ -1706,41 +1706,1673 @@
       "properties": {
         "node_id": 51,
         "rank": 51,
-        "name": "Esplanada do Mondubim",
-        "bairro": "INDUSTRIAL",
+        "name": "Comunidade Língua da Cobra",
+        "bairro": "BARRA DO CEARÁ",
         "municipality": "Fortaleza",
         "faction": "CV",
-        "risk_score": 36.774,
-        "score": 36.774,
+        "risk_score": 55.151,
+        "score": 55.151,
         "region": "capital",
-        "parent_area": "INDUSTRIAL",
-        "parent_risk_score": 35.9,
-        "parent_risk_level": "moderado",
-        "parent_status": "MODERADO",
-        "local_street_pressure": 5.437,
-        "nearby_streets_count": 28,
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 17.951,
+        "nearby_streets_count": 56,
         "nearby_streets": [
-          "ESPLANADA DO MONDUBIM",
-          "TRAVESSA PAULO MENDONÇA",
-          "RUA DA MONTENEGRO - ARACAPE"
+          "COMUNIDADE LÍNGUA DA COBRA",
+          "MORRO DO GRÊMIO",
+          "COMUNIDADE SÃO PEDRO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.285689"
+        "generated_at": "2026-12-07T10:55:26.766963"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.58924825,
-          -3.8357613333333322
+          -38.579619375,
+          -3.6965133125000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 52,
+        "rank": 52,
+        "name": "Comunidade do Gato Morto",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 55.1,
+        "score": 55.1,
+        "region": "capital",
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 17.054,
+        "nearby_streets_count": 71,
+        "nearby_streets": [
+          "COMUNIDADE DO GATO MORTO",
+          "LAMA SECA",
+          "COMUNIDADE RIACHO DOCE- BARRA DO CEARÁ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.58791728125,
+          -3.70713190625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 53,
+        "rank": 53,
+        "name": "Comunidade Do Pombal",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 54.512,
+        "score": 54.512,
+        "region": "capital",
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 16.832,
+        "nearby_streets_count": 53,
+        "nearby_streets": [
+          "COMUNIDADE DO POMBAL",
+          "MORRO DO SANTIAGO",
+          "RUA SANTIAGO DA BARRA DO CEARÁ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.586835818181825,
+          -3.6996922272727275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 54,
+        "rank": 54,
+        "name": "Residencial ll",
+        "bairro": "MARACANAÚ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 54.441,
+        "score": 54.441,
+        "region": "capital",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 3.096,
+        "nearby_streets_count": 15,
+        "nearby_streets": [
+          "RESIDENCIAL LL",
+          "RESIDENCIAL/JABUTI - MARACANAÚ",
+          "RUA VINTE E UM"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.63555228571428,
+          -3.8542941428571424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 55,
+        "rank": 55,
+        "name": "Comunidade São Pedro",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 54.371,
+        "score": 54.371,
+        "region": "capital",
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 16.603,
+        "nearby_streets_count": 49,
+        "nearby_streets": [
+          "COMUNIDADE SÃO PEDRO",
+          "COMUNIDADE SÃO ANTONIO",
+          "COMUNIDADE DO POLO DA BARRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.58231993333334,
+          -3.695787466666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 56,
+        "rank": 56,
+        "name": "Comunidade do Polo da Barra",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 54.148,
+        "score": 54.148,
+        "region": "capital",
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 16.274,
+        "nearby_streets_count": 47,
+        "nearby_streets": [
+          "TRAVESSA CAROL",
+          "COMUNIDADE DO POLO DA BARRA",
+          "RUA SANTIAGO DA BARRA DO CEARÁ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.584984270833324,
+          -3.696397156249999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 57,
+        "rank": 57,
+        "name": "Jenipapeiro",
+        "bairro": "MARACANAÚ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 53.569,
+        "score": 53.569,
+        "region": "capital",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 4.037,
+        "nearby_streets_count": 19,
+        "nearby_streets": [
+          "JENIPAPEIRO",
+          "NOVO MARACANAÚ",
+          "SANTO SATIRO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61721165789474,
+          -3.85803897368421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 58,
+        "rank": 58,
+        "name": "Vilinha",
+        "bairro": "BARRA DO CEARÁ",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 52.486,
+        "score": 52.486,
+        "region": "capital",
+        "parent_area": "BARRA DO CEARÁ",
+        "parent_risk_score": 55.5,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 13.948,
+        "nearby_streets_count": 52,
+        "nearby_streets": [
+          "VILINHA",
+          "COMUNIDADE DO GATO MORTO",
+          "CAMPO DO CRUZEIRO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.5895099,
+          -3.7024725666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 59,
+        "rank": 59,
+        "name": "Levada",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 39.149,
+        "score": 39.149,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 19.757,
+        "nearby_streets_count": 76,
+        "nearby_streets": [
+          "LEVADA",
+          "RUA MUNIZ FREIRE",
+          "RUA TOMÉ DE SOUZA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.48783283333333,
+          -3.8251020000000007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 60,
+        "rank": 60,
+        "name": "Conjunto São Bernardo",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "MASSA",
+        "risk_score": 38.839,
+        "score": 38.839,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 19.323,
+        "nearby_streets_count": 74,
+        "nearby_streets": [
+          "TRAVESSA MARGARIDA",
+          "CONJUNTO SÃO BERNARDO",
+          "RUA CECÍLIA MEIRELES"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.49008374999999,
+          -3.8185046250000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 61,
+        "rank": 61,
+        "name": "Comunidade da Portelinha- Messejana",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "MASSA",
+        "risk_score": 37.633,
+        "score": 37.633,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 18.762,
+        "nearby_streets_count": 67,
+        "nearby_streets": [
+          "COMUNIDADE DA PORTELINHA- MESSEJANA",
+          "RUA NICOLAU COELHO",
+          "RUA VILAMAR DAMASCENO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.4925862,
+          -3.818338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 62,
+        "rank": 62,
+        "name": "Comunidade da Conquista",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "MASSA",
+        "risk_score": 37.164,
+        "score": 37.164,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 17.722,
+        "nearby_streets_count": 64,
+        "nearby_streets": [
+          "RUA LETÍCIA",
+          "COMUNIDADE DA CONQUISTA",
+          "RUA VILAMAR DAMASCENO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.493964181818185,
+          -3.8212205454545454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 63,
+        "rank": 63,
+        "name": "Parque Iracema I",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "MASSA",
+        "risk_score": 36.943,
+        "score": 36.943,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 17.067,
+        "nearby_streets_count": 64,
+        "nearby_streets": [
+          "PARQUE IRACEMA I",
+          "COMUNIDADE DA PORTELINHA- MESSEJANA",
+          "RUA NICOLAU COELHO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.49328105882353,
+          -3.8167911176470586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 64,
+        "rank": 64,
+        "name": "Beco da Maravilha",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 36.256,
+        "score": 36.256,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 16.641,
+        "nearby_streets_count": 67,
+        "nearby_streets": [
+          "BECO DA MARAVILHA",
+          "RUA DOUTOR JOAQUIM BENTO",
+          "RUA SANTO EXPEDITO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.488959,
+          -3.8290662500000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 65,
+        "rank": 65,
+        "name": "LAGOA SECA",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 35.443,
+        "score": 35.443,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 14.032,
+        "nearby_streets_count": 62,
+        "nearby_streets": [
+          "LAGOA SECA",
+          "RUA JURITI",
+          "TRAVESSA CHICÓ MENDES DA CONQUISTA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.49977998888889,
+          -3.8235137666666668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 66,
+        "rank": 66,
+        "name": "Cemitério",
+        "bairro": "MESSEJANA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 32.736,
+        "score": 32.736,
+        "region": "capital",
+        "parent_area": "MESSEJANA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 10.679,
+        "nearby_streets_count": 45,
+        "nearby_streets": [
+          "RUA COPÉRNICO",
+          "CEMITÉRIO",
+          "TRAVESSA MARIO BARCELOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.4924548,
+          -3.836622866666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 67,
+        "rank": 67,
+        "name": "Santa Rosa- Messejana",
+        "bairro": "COAÇU",
+        "municipality": "Messejana",
+        "faction": "CV",
+        "risk_score": 28.846,
+        "score": 28.846,
+        "region": "capital",
+        "parent_area": "COAÇU",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.175,
+        "nearby_streets_count": 9,
+        "nearby_streets": [
+          "SANTA ROSA- MESSEJANA",
+          "RUA ZUMBI",
+          "COMUNIDADE PÔR DO SOL"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.474496326530605,
+          -3.8467255510204077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 68,
+        "rank": 68,
+        "name": "Comunidade do Serrote - Messejana",
+        "bairro": "PARQUE SANTA MARIA",
+        "municipality": "Messejana",
+        "faction": "CV",
+        "risk_score": 28.02,
+        "score": 28.02,
+        "region": "capital",
+        "parent_area": "PARQUE SANTA MARIA",
+        "parent_risk_score": 30.5,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 4.035,
+        "nearby_streets_count": 15,
+        "nearby_streets": [
+          "COMUNIDADE DO SERROTE - MESSEJANA",
+          "RUA COPÉRNICO",
+          "CEMITÉRIO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.49207783333333,
+          -3.842039083333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 69,
+        "rank": 69,
+        "name": "Barreiros - Planalto Ayrton Senna",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 22.055,
+        "score": 22.055,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 14.411,
+        "nearby_streets_count": 45,
+        "nearby_streets": [
+          "AREA SEM NOME",
+          "BARREIROS - PLANALTO AYRTON SENNA",
+          "BECO PLANALTINA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.572536416666665,
+          -3.8354774166666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 70,
+        "rank": 70,
+        "name": "Pantanal - Planalto Ayrton Senna",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 21.836,
+        "score": 21.836,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 13.525,
+        "nearby_streets_count": 47,
+        "nearby_streets": [
+          "PANTANAL - PLANALTO AYRTON SENNA",
+          "FAVELA DO QUADRADO",
+          "AREA SEM NOME"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.570645,
+          -3.8331592777777783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 71,
+        "rank": 71,
+        "name": "Caic",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 21.526,
+        "score": 21.526,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 11.025,
+        "nearby_streets_count": 49,
+        "nearby_streets": [
+          "CAIC",
+          "RESIDENCIAL MARIA ALVES CARIOCA",
+          "MUTIRÃO DA SÃO FRANCISCO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61722188235294,
+          -3.781109235294117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 72,
+        "rank": 72,
+        "name": "Beco Planaltina",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 21.104,
+        "score": 21.104,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 14.083,
+        "nearby_streets_count": 41,
+        "nearby_streets": [
+          "BECO PLANALTINA",
+          "RUA PLANALTINA",
+          "AURORA - CIDADE NOVA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.57216833333333,
+          -3.8373671666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 73,
+        "rank": 73,
+        "name": "Laje - Planalto Ayrton Senna",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.904,
+        "score": 20.904,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 13.385,
+        "nearby_streets_count": 51,
+        "nearby_streets": [
+          "LAJE - PLANALTO AYRTON SENNA",
+          "COMUNIDADE DA CAGECE",
+          "RUA FREI TEODORO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.57442960869565,
+          -3.8303467826086957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 74,
+        "rank": 74,
+        "name": "Rua Fortaleza - Planalto Ayrton Senna",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.844,
+        "score": 20.844,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.752,
+        "nearby_streets_count": 47,
+        "nearby_streets": [
+          "RUA FORTALEZA - PLANALTO AYRTON SENNA",
+          "CANAL BAIXO",
+          "COMUNIDADE DA CAGECE"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.57675683333333,
+          -3.833483466666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 75,
+        "rank": 75,
+        "name": "Comunidade da Portelinha- Planalto Ayrton Senna",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.816,
+        "score": 20.816,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 11.747,
+        "nearby_streets_count": 50,
+        "nearby_streets": [
+          "COMUNIDADE DA PORTELINHA- PLANALTO AYRTON SENNA",
+          "RUA FREI TEODORO",
+          "LAJE - PLANALTO AYRTON SENNA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.57347934146341,
+          -3.8277631219512194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 76,
+        "rank": 76,
+        "name": "Comunidade Da Cagece",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.794,
+        "score": 20.794,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 13.177,
+        "nearby_streets_count": 51,
+        "nearby_streets": [
+          "COMUNIDADE DA CAGECE",
+          "LAJE - PLANALTO AYRTON SENNA",
+          "RUA FORTALEZA - PLANALTO AYRTON SENNA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.57555961111112,
+          -3.830997944444445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 77,
+        "rank": 77,
+        "name": "Comunidade do Sol Nascente",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.484,
+        "score": 20.484,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.972,
+        "nearby_streets_count": 40,
+        "nearby_streets": [
+          "COMUNIDADE DO SOL NASCENTE",
+          "AURORA - CIDADE NOVA",
+          "BECO PLANALTINA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.574693833333335,
+          -3.8364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 78,
+        "rank": 78,
+        "name": "Rua Gaspar Dutra",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.424,
+        "score": 20.424,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 13.028,
+        "nearby_streets_count": 39,
+        "nearby_streets": [
+          "RUA GASPAR DUTRA",
+          "FAVELA DO QUADRADO",
+          "RUA CANUDOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.56910222222223,
+          -3.836132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 79,
+        "rank": 79,
+        "name": "Alto da Paz",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.38,
+        "score": 20.38,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 10.483,
+        "nearby_streets_count": 51,
+        "nearby_streets": [
+          "ALTO DA PAZ",
+          "AREA SEM NOME",
+          "FAVELINHA- GRANJA LISBOA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.618707256410254,
+          -3.7897760000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 80,
+        "rank": 80,
+        "name": "Favela do Quadrado",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 20.196,
+        "score": 20.196,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.626,
+        "nearby_streets_count": 39,
+        "nearby_streets": [
+          "FAVELA DO QUADRADO",
+          "RUA GASPAR DUTRA",
+          "RUA CANUDOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.56875041666667,
+          -3.8350509166666655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 81,
+        "rank": 81,
+        "name": "Viametro",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.883,
+        "score": 19.883,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 11.934,
+        "nearby_streets_count": 49,
+        "nearby_streets": [
+          "VIAMETRO",
+          "CANAL BAIXO",
+          "RUA FORTALEZA - PLANALTO AYRTON SENNA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.57927990909092,
+          -3.831438727272726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 82,
+        "rank": 82,
+        "name": "Rua Canudos",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.872,
+        "score": 19.872,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 11.894,
+        "nearby_streets_count": 39,
+        "nearby_streets": [
+          "RUA GASPAR DUTRA",
+          "RUA CANUDOS",
+          "FAVELA DO QUADRADO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.56799221428572,
+          -3.8367025000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 83,
+        "rank": 83,
+        "name": "BARRACAL",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.852,
+        "score": 19.852,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 9.907,
+        "nearby_streets_count": 39,
+        "nearby_streets": [
+          "BARRACAL",
+          "MONTE LIBANO",
+          "RUA MONTE LÍBANO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.5640046,
+          -3.8317916000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 84,
+        "rank": 84,
+        "name": "Mutirão da São Francisco",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.781,
+        "score": 19.781,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.74,
+        "nearby_streets_count": 50,
+        "nearby_streets": [
+          "MUTIRÃO DA SÃO FRANCISCO",
+          "RUA EDSON MARTINS",
+          "RESIDENCIAL MARIA ALVES CARIOCA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61454657142857,
+          -3.7844195714285713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 85,
+        "rank": 85,
+        "name": "Canal Baixo",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.759,
+        "score": 19.759,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 11.911,
+        "nearby_streets_count": 45,
+        "nearby_streets": [
+          "CANAL BAIXO",
+          "RUA FORTALEZA - PLANALTO AYRTON SENNA",
+          "PLANALTO CIDADE NOVA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.5784596,
+          -3.834517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 86,
+        "rank": 86,
+        "name": "Comunidade Forró do Meu",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.645,
+        "score": 19.645,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 10.62,
+        "nearby_streets_count": 49,
+        "nearby_streets": [
+          "RUA NS 03",
+          "COMUNIDADE FORRÓ DO MEU",
+          "COMUNIDADE MUTIRÃO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.618208615384624,
+          -3.7965139615384613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 87,
+        "rank": 87,
+        "name": "Favela da Mangueira",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.491,
+        "score": 19.491,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.112,
+        "nearby_streets_count": 48,
+        "nearby_streets": [
+          "FAVELA DA MANGUEIRA",
+          "MUTIRÃO DA SÃO FRANCISCO",
+          "RUA MATEUS LEMOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61257855555555,
+          -3.7843851111111113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 88,
+        "rank": 88,
+        "name": "Travessa",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.341,
+        "score": 19.341,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.568,
+        "nearby_streets_count": 52,
+        "nearby_streets": [
+          "TRAVESSA",
+          "BECO DO EDSON",
+          "RUA CORONEL JOÃO CORREIA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.6095238,
+          -3.7890133999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 89,
+        "rank": 89,
+        "name": "Comunidade Mutirão",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.262,
+        "score": 19.262,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 11.001,
+        "nearby_streets_count": 50,
+        "nearby_streets": [
+          "COMUNIDADE MUTIRÃO",
+          "RUA NS 03",
+          "COMUNIDADE FORRÓ DO MEU"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61543381818181,
+          -3.796630181818182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 90,
+        "rank": 90,
+        "name": "Planalto Cidade Nova",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.246,
+        "score": 19.246,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 10.5,
+        "nearby_streets_count": 39,
+        "nearby_streets": [
+          "PLANALTO CIDADE NOVA",
+          "CANAL BAIXO",
+          "RUA FORTALEZA - PLANALTO AYRTON SENNA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.57929528571429,
+          -3.836477714285714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 91,
+        "rank": 91,
+        "name": "Rua da Lama",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.156,
+        "score": 19.156,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 10.932,
+        "nearby_streets_count": 37,
+        "nearby_streets": [
+          "RUA DA LAMA",
+          "RUA CANUDOS",
+          "RUA GASPAR DUTRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.567636549999996,
+          -3.838940199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 92,
+        "rank": 92,
+        "name": "Monte Libano",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.069,
+        "score": 19.069,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 10.926,
+        "nearby_streets_count": 43,
+        "nearby_streets": [
+          "MONTE LIBANO",
+          "RUA MONTE LÍBANO",
+          "BARRACAL"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.56626854545455,
+          -3.8288946363636356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 93,
+        "rank": 93,
+        "name": "Residencial Maria Alves Carioca",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.058,
+        "score": 19.058,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.157,
+        "nearby_streets_count": 48,
+        "nearby_streets": [
+          "RESIDENCIAL MARIA ALVES CARIOCA",
+          "MUTIRÃO DA SÃO FRANCISCO",
+          "RUA EDSON MARTINS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.6159715,
+          -3.783128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 94,
+        "rank": 94,
+        "name": "Beco do Edson",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 19.045,
+        "score": 19.045,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 12.091,
+        "nearby_streets_count": 50,
+        "nearby_streets": [
+          "BECO DO EDSON",
+          "TRAVESSA",
+          "FAVELA DA MANGUEIRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.60900399999999,
+          -3.7865444000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 95,
+        "rank": 95,
+        "name": "Aurora - Cidade Nova",
+        "bairro": "PLANALTO AYRTON SENNA",
+        "municipality": "Cidade Nova",
+        "faction": "CV",
+        "risk_score": 18.759,
+        "score": 18.759,
+        "region": "capital",
+        "parent_area": "PLANALTO AYRTON SENNA",
+        "parent_risk_score": 11.8,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 10.476,
+        "nearby_streets_count": 22,
+        "nearby_streets": [
+          "AURORA - CIDADE NOVA",
+          "BECO PLANALTINA",
+          "COMUNIDADE DO SOL NASCENTE"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.573438111111116,
+          -3.8378913333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 96,
+        "rank": 96,
+        "name": "Favelinha- Granja Lisboa",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 17.936,
+        "score": 17.936,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 9.92,
+        "nearby_streets_count": 44,
+        "nearby_streets": [
+          "FAVELINHA- GRANJA LISBOA",
+          "COMUNIDADE FORRÓ DO MEU",
+          "ALTO DA PAZ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.620311333333326,
+          -3.7923985333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 97,
+        "rank": 97,
+        "name": "Conjunto Leonel Brizola",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 17.535,
+        "score": 17.535,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 9.334,
+        "nearby_streets_count": 42,
+        "nearby_streets": [
+          "CONJUNTO LEONEL BRIZOLA",
+          "CAIC",
+          "CR"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.62446463636364,
+          -3.781710181818182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 98,
+        "rank": 98,
+        "name": "CR",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 17.372,
+        "score": 17.372,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 6.746,
+        "nearby_streets_count": 32,
+        "nearby_streets": [
+          "CR",
+          "RUA JOÃO GENTIL",
+          "CONJUNTO LEONEL BRIZOLA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.629605555555564,
+          -3.7868475000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 99,
+        "rank": 99,
+        "name": "Comunidade Raquel",
+        "bairro": "GRANJA LISBOA",
+        "municipality": "Fortaleza",
+        "faction": "CV",
+        "risk_score": 15.926,
+        "score": 15.926,
+        "region": "capital",
+        "parent_area": "GRANJA LISBOA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 7.409,
+        "nearby_streets_count": 30,
+        "nearby_streets": [
+          "COMUNIDADE RAQUEL",
+          "RUA JOÃO GENTIL",
+          "FAVELINHA- GRANJA LISBOA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.766963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.625964599999996,
+          -3.7930326
         ]
       }
     }
   ],
   "metadata": {
-    "total": 51,
+    "total": 99,
     "source": "Sentinela Micronodes Dynamic Overlay",
-    "threshold_min_score": 31.0,
-    "generated_at": "2026-11-15T17:49:16.285689",
+    "threshold_min_score": 10.0,
+    "generated_at": "2026-12-07T10:55:26.766963",
     "region": "capital"
   }
 }

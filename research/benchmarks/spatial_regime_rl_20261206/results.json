@@ -1,0 +1,1477 @@
+{
+  "method": "previous 14 vs preceding 14 days; local projected km; smoothed policy weights; causal scaling; mature full-information feedback; fixed tuning and exploratory reused verification",
+  "horizons": {
+    "1": {
+      "configs": {
+        "rl_temporal": {
+          "decay": 0.9,
+          "reg": 10.0,
+          "temp": 0.03,
+          "lambda_geo": 0.0,
+          "mean_poisson_weight": 0.5304482825230199
+        },
+        "rl_spatial": {
+          "decay": 0.97,
+          "reg": 1.0,
+          "temp": 0.03,
+          "lambda_geo": 0.0,
+          "mean_poisson_weight": 0.5553053171480303
+        },
+        "rl_spatial_geo_reward": {
+          "decay": 0.9,
+          "reg": 1.0,
+          "temp": 0.03,
+          "lambda_geo": 0.5,
+          "mean_poisson_weight": 0.5249700445003495
+        }
+      },
+      "threshold_km": 2.5271722701391792,
+      "tune": {
+        "poisson": {
+          "windows": 243,
+          "events": 201,
+          "capture10": 0.31840796019900497,
+          "capture20": 0.4527363184079602,
+          "captured10": 64,
+          "captured20": 91,
+          "objective": 0.3855721393034826,
+          "fp10": 2375,
+          "fp20": 4779,
+          "nll": 0.04272562965047792,
+          "mae": 0.021993752130153834,
+          "geo": {
+            "windows": 127,
+            "centroid_error_km": 6.472856575716437,
+            "direction_cosine": 0.059854793320717414,
+            "direction_n": 127,
+            "direction_agreement": 0.5118110236220472
+          }
+        },
+        "stgat": {
+          "windows": 243,
+          "events": 201,
+          "capture10": 0.3482587064676617,
+          "capture20": 0.46766169154228854,
+          "captured10": 70,
+          "captured20": 94,
+          "objective": 0.4079601990049751,
+          "fp10": 2370,
+          "fp20": 4776,
+          "nll": 0.03913078084588051,
+          "mae": 0.017326252534985542,
+          "geo": {
+            "windows": 127,
+            "centroid_error_km": 6.116022948788678,
+            "direction_cosine": 0.2283430397959267,
+            "direction_n": 127,
+            "direction_agreement": 0.6377952755905512
+          }
+        },
+        "fixed50": {
+          "windows": 243,
+          "events": 201,
+          "capture10": 0.3283582089552239,
+          "capture20": 0.4527363184079602,
+          "captured10": 66,
+          "captured20": 91,
+          "objective": 0.39054726368159204,
+          "fp10": 2373,
+          "fp20": 4779,
+          "nll": 0.040615560401730956,
+          "mae": 0.019660001649732833,
+          "geo": {
+            "windows": 127,
+            "centroid_error_km": 6.299281336753648,
+            "direction_cosine": 0.1480589097988995,
+            "direction_n": 126,
+            "direction_agreement": 0.5793650793650794
+          }
+        },
+        "adaptive": {
+          "windows": 243,
+          "events": 201,
+          "capture10": 0.3383084577114428,
+          "capture20": 0.46766169154228854,
+          "captured10": 68,
+          "captured20": 94,
+          "objective": 0.40298507462686567,
+          "fp10": 2371,
+          "fp20": 4776,
+          "nll": 0.04088180017000764,
+          "mae": 0.019861107320358316,
+          "geo": {
+            "windows": 127,
+            "centroid_error_km": 6.312716582575908,
+            "direction_cosine": 0.12214697127217237,
+            "direction_n": 127,
+            "direction_agreement": 0.5590551181102362
+          }
+        },
+        "rl_temporal": {
+          "windows": 243,
+          "events": 201,
+          "capture10": 0.3333333333333333,
+          "capture20": 0.4577114427860697,
+          "captured10": 67,
+          "captured20": 92,
+          "objective": 0.39552238805970147,
+          "fp10": 2372,
+          "fp20": 4778,
+          "nll": 0.04057923758504076,
+          "mae": 0.019608595353259494,
+          "geo": {
+            "windows": 127,
+            "centroid_error_km": 6.289907092998956,
+            "direction_cosine": 0.1483459807690237,
+            "direction_n": 126,
+            "direction_agreement": 0.5714285714285714
+          }
+        },
+        "rl_spatial": {
+          "windows": 243,
+          "events": 201,
+          "capture10": 0.3383084577114428,
+          "capture20": 0.4577114427860697,
+          "captured10": 68,
+          "captured20": 92,
+          "objective": 0.39800995024875624,
+          "fp10": 2371,
+          "fp20": 4778,
+          "nll": 0.0406169502863038,
+          "mae": 0.01971182734203026,
+          "geo": {
+            "windows": 127,
+            "centroid_error_km": 6.284675101523752,
+            "direction_cosine": 0.13691445744076258,
+            "direction_n": 127,
+            "direction_agreement": 0.5590551181102362
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 243,
+          "events": 201,
+          "capture10": 0.34328358208955223,
+          "capture20": 0.4577114427860697,
+          "captured10": 69,
+          "captured20": 92,
+          "objective": 0.40049751243781095,
+          "fp10": 2370,
+          "fp20": 4778,
+          "nll": 0.04050857790051238,
+          "mae": 0.019478598241167648,
+          "geo": {
+            "windows": 127,
+            "centroid_error_km": 6.280998563317741,
+            "direction_cosine": 0.14458365569239462,
+            "direction_n": 127,
+            "direction_agreement": 0.5590551181102362
+          }
+        }
+      },
+      "holdout": {
+        "poisson": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.37037037037037035,
+          "capture20": 0.6481481481481481,
+          "captured10": 20,
+          "captured20": 35,
+          "objective": 0.5092592592592593,
+          "fp10": 881,
+          "fp20": 1767,
+          "nll": 0.03491158453459019,
+          "mae": 0.01966287967601555,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.263086264932552,
+            "direction_cosine": -0.04628555305670232,
+            "direction_n": 36,
+            "direction_agreement": 0.4722222222222222
+          }
+        },
+        "stgat": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.46296296296296297,
+          "capture20": 0.5370370370370371,
+          "captured10": 25,
+          "captured20": 29,
+          "objective": 0.5,
+          "fp10": 877,
+          "fp20": 1774,
+          "nll": 0.029729394242167473,
+          "mae": 0.013806404545903206,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 6.54666068807935,
+            "direction_cosine": 0.06330015144889177,
+            "direction_n": 36,
+            "direction_agreement": 0.5555555555555556
+          }
+        },
+        "fixed50": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.03209082612024528,
+          "mae": 0.01673464246170196,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 6.966763305220655,
+            "direction_cosine": -0.02984341936117654,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "adaptive": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.5740740740740741,
+          "captured10": 24,
+          "captured20": 31,
+          "objective": 0.5092592592592593,
+          "fp10": 878,
+          "fp20": 1772,
+          "nll": 0.031891982407616086,
+          "mae": 0.016499091890603643,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 6.934561511459417,
+            "direction_cosine": -0.01864580212434374,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_temporal": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.032371950480085156,
+          "mae": 0.016907553715337496,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.017198081670809,
+            "direction_cosine": -0.030283865757205194,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_spatial": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.03253439122369611,
+          "mae": 0.01707789554562959,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.042170050087278,
+            "direction_cosine": -0.03900311444049151,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.0323819903614144,
+          "mae": 0.01689482641693843,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.018551197654517,
+            "direction_cosine": -0.02420338548225294,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        }
+      },
+      "low_shift": {
+        "poisson": {
+          "windows": 38,
+          "events": 19,
+          "capture10": 0.42105263157894735,
+          "capture20": 0.631578947368421,
+          "captured10": 8,
+          "captured20": 12,
+          "objective": 0.5263157894736842,
+          "fp10": 372,
+          "fp20": 748,
+          "nll": 0.031389104612609846,
+          "mae": 0.01882050657133571,
+          "geo": {
+            "windows": 15,
+            "centroid_error_km": 8.061068553718583,
+            "direction_cosine": -0.03808820318541555,
+            "direction_n": 15,
+            "direction_agreement": 0.5333333333333333
+          }
+        },
+        "stgat": {
+          "windows": 38,
+          "events": 19,
+          "capture10": 0.47368421052631576,
+          "capture20": 0.47368421052631576,
+          "captured10": 9,
+          "captured20": 9,
+          "objective": 0.47368421052631576,
+          "fp10": 371,
+          "fp20": 751,
+          "nll": 0.026558872312307358,
+          "mae": 0.01297690998762846,
+          "geo": {
+            "windows": 15,
+            "centroid_error_km": 7.693252148629266,
+            "direction_cosine": -0.008135519720056687,
+            "direction_n": 15,
+            "direction_agreement": 0.5333333333333333
+          }
+        },
+        "fixed50": {
+          "windows": 38,
+          "events": 19,
+          "capture10": 0.47368421052631576,
+          "capture20": 0.5263157894736842,
+          "captured10": 9,
+          "captured20": 10,
+          "objective": 0.5,
+          "fp10": 371,
+          "fp20": 750,
+          "nll": 0.028721410180025466,
+          "mae": 0.015898708387643512,
+          "geo": {
+            "windows": 15,
+            "centroid_error_km": 7.9029116690675245,
+            "direction_cosine": -0.02230838290637679,
+            "direction_n": 15,
+            "direction_agreement": 0.5333333333333333
+          }
+        },
+        "adaptive": {
+          "windows": 38,
+          "events": 19,
+          "capture10": 0.47368421052631576,
+          "capture20": 0.5263157894736842,
+          "captured10": 9,
+          "captured20": 10,
+          "objective": 0.5,
+          "fp10": 371,
+          "fp20": 750,
+          "nll": 0.02842413428911573,
+          "mae": 0.015550681065259682,
+          "geo": {
+            "windows": 15,
+            "centroid_error_km": 7.867455023791851,
+            "direction_cosine": -0.015243171040220656,
+            "direction_n": 15,
+            "direction_agreement": 0.5333333333333333
+          }
+        },
+        "rl_temporal": {
+          "windows": 38,
+          "events": 19,
+          "capture10": 0.47368421052631576,
+          "capture20": 0.5263157894736842,
+          "captured10": 9,
+          "captured20": 10,
+          "objective": 0.5,
+          "fp10": 371,
+          "fp20": 750,
+          "nll": 0.029028227224857157,
+          "mae": 0.016095194068116322,
+          "geo": {
+            "windows": 15,
+            "centroid_error_km": 7.970627091281136,
+            "direction_cosine": -0.022328427890000255,
+            "direction_n": 15,
+            "direction_agreement": 0.5333333333333333
+          }
+        },
+        "rl_spatial": {
+          "windows": 38,
+          "events": 19,
+          "capture10": 0.47368421052631576,
+          "capture20": 0.5263157894736842,
+          "captured10": 9,
+          "captured20": 10,
+          "objective": 0.5,
+          "fp10": 371,
+          "fp20": 750,
+          "nll": 0.028698118781243717,
+          "mae": 0.015802622729395737,
+          "geo": {
+            "windows": 15,
+            "centroid_error_km": 7.914356283137981,
+            "direction_cosine": -0.025436419148783324,
+            "direction_n": 15,
+            "direction_agreement": 0.5333333333333333
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 38,
+          "events": 19,
+          "capture10": 0.47368421052631576,
+          "capture20": 0.5263157894736842,
+          "captured10": 9,
+          "captured20": 10,
+          "objective": 0.5,
+          "fp10": 371,
+          "fp20": 750,
+          "nll": 0.028961910778694634,
+          "mae": 0.015923081641804372,
+          "geo": {
+            "windows": 15,
+            "centroid_error_km": 7.9390971718482275,
+            "direction_cosine": -0.02616535335041684,
+            "direction_n": 15,
+            "direction_agreement": 0.5333333333333333
+          }
+        }
+      },
+      "high_shift": {
+        "poisson": {
+          "windows": 52,
+          "events": 35,
+          "capture10": 0.34285714285714286,
+          "capture20": 0.6571428571428571,
+          "captured10": 12,
+          "captured20": 23,
+          "objective": 0.5,
+          "fp10": 509,
+          "fp20": 1019,
+          "nll": 0.03748570447757582,
+          "mae": 0.020278460021743126,
+          "geo": {
+            "windows": 21,
+            "centroid_error_km": 6.693098915799676,
+            "direction_cosine": -0.05214080296476429,
+            "direction_n": 21,
+            "direction_agreement": 0.42857142857142855
+          }
+        },
+        "stgat": {
+          "windows": 52,
+          "events": 35,
+          "capture10": 0.45714285714285713,
+          "capture20": 0.5714285714285714,
+          "captured10": 16,
+          "captured20": 20,
+          "objective": 0.5142857142857142,
+          "fp10": 506,
+          "fp20": 1023,
+          "nll": 0.03204631805419922,
+          "mae": 0.014412575401365757,
+          "geo": {
+            "windows": 21,
+            "centroid_error_km": 5.727666787686552,
+            "direction_cosine": 0.11432563085528354,
+            "direction_n": 21,
+            "direction_agreement": 0.5714285714285714
+          }
+        },
+        "fixed50": {
+          "windows": 52,
+          "events": 35,
+          "capture10": 0.42857142857142855,
+          "capture20": 0.6571428571428571,
+          "captured10": 15,
+          "captured20": 23,
+          "objective": 0.5428571428571428,
+          "fp10": 507,
+          "fp20": 1020,
+          "nll": 0.0345530916150213,
+          "mae": 0.01734551736197544,
+          "geo": {
+            "windows": 21,
+            "centroid_error_km": 6.298085902472891,
+            "direction_cosine": -0.03522558825746206,
+            "direction_n": 21,
+            "direction_agreement": 0.47619047619047616
+          }
+        },
+        "adaptive": {
+          "windows": 52,
+          "events": 35,
+          "capture10": 0.42857142857142855,
+          "capture20": 0.6,
+          "captured10": 15,
+          "captured20": 21,
+          "objective": 0.5142857142857142,
+          "fp10": 507,
+          "fp20": 1022,
+          "nll": 0.0344261791095971,
+          "mae": 0.01719216133989346,
+          "geo": {
+            "windows": 21,
+            "centroid_error_km": 6.268209002650535,
+            "direction_cosine": -0.021076252898717396,
+            "direction_n": 21,
+            "direction_agreement": 0.47619047619047616
+          }
+        },
+        "rl_temporal": {
+          "windows": 52,
+          "events": 35,
+          "capture10": 0.42857142857142855,
+          "capture20": 0.6571428571428571,
+          "captured10": 15,
+          "captured20": 23,
+          "objective": 0.5428571428571428,
+          "fp10": 507,
+          "fp20": 1020,
+          "nll": 0.0348154405512133,
+          "mae": 0.017501201149845276,
+          "geo": {
+            "windows": 21,
+            "centroid_error_km": 6.336177360520578,
+            "direction_cosine": -0.03596632137663729,
+            "direction_n": 21,
+            "direction_agreement": 0.47619047619047616
+          }
+        },
+        "rl_spatial": {
+          "windows": 52,
+          "events": 35,
+          "capture10": 0.42857142857142855,
+          "capture20": 0.6571428571428571,
+          "captured10": 15,
+          "captured20": 23,
+          "objective": 0.5428571428571428,
+          "fp10": 507,
+          "fp20": 1020,
+          "nll": 0.03533782108548824,
+          "mae": 0.01800982568056972,
+          "geo": {
+            "windows": 21,
+            "centroid_error_km": 6.419179883622489,
+            "direction_cosine": -0.04869361107742597,
+            "direction_n": 21,
+            "direction_agreement": 0.47619047619047616
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 52,
+          "events": 35,
+          "capture10": 0.42857142857142855,
+          "capture20": 0.6571428571428571,
+          "captured10": 15,
+          "captured20": 23,
+          "objective": 0.5428571428571428,
+          "fp10": 507,
+          "fp20": 1020,
+          "nll": 0.034881279287248074,
+          "mae": 0.01760494759876716,
+          "geo": {
+            "windows": 21,
+            "centroid_error_km": 6.361018358944725,
+            "direction_cosine": -0.022801979862135866,
+            "direction_n": 21,
+            "direction_agreement": 0.47619047619047616
+          }
+        }
+      },
+      "nonoverlap": {
+        "poisson": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.37037037037037035,
+          "capture20": 0.6481481481481481,
+          "captured10": 20,
+          "captured20": 35,
+          "objective": 0.5092592592592593,
+          "fp10": 881,
+          "fp20": 1767,
+          "nll": 0.03491158453459019,
+          "mae": 0.01966287967601555,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.263086264932552,
+            "direction_cosine": -0.04628555305670232,
+            "direction_n": 36,
+            "direction_agreement": 0.4722222222222222
+          }
+        },
+        "stgat": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.46296296296296297,
+          "capture20": 0.5370370370370371,
+          "captured10": 25,
+          "captured20": 29,
+          "objective": 0.5,
+          "fp10": 877,
+          "fp20": 1774,
+          "nll": 0.029729394242167473,
+          "mae": 0.013806404545903206,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 6.54666068807935,
+            "direction_cosine": 0.06330015144889177,
+            "direction_n": 36,
+            "direction_agreement": 0.5555555555555556
+          }
+        },
+        "fixed50": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.03209082612024528,
+          "mae": 0.01673464246170196,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 6.966763305220655,
+            "direction_cosine": -0.02984341936117654,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "adaptive": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.5740740740740741,
+          "captured10": 24,
+          "captured20": 31,
+          "objective": 0.5092592592592593,
+          "fp10": 878,
+          "fp20": 1772,
+          "nll": 0.031891982407616086,
+          "mae": 0.016499091890603643,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 6.934561511459417,
+            "direction_cosine": -0.01864580212434374,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_temporal": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.032371950480085156,
+          "mae": 0.016907553715337496,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.017198081670809,
+            "direction_cosine": -0.030283865757205194,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_spatial": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.03253439122369611,
+          "mae": 0.01707789554562959,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.042170050087278,
+            "direction_cosine": -0.03900311444049151,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 90,
+          "events": 54,
+          "capture10": 0.4444444444444444,
+          "capture20": 0.6111111111111112,
+          "captured10": 24,
+          "captured20": 33,
+          "objective": 0.5277777777777778,
+          "fp10": 878,
+          "fp20": 1770,
+          "nll": 0.0323819903614144,
+          "mae": 0.01689482641693843,
+          "geo": {
+            "windows": 36,
+            "centroid_error_km": 7.018551197654517,
+            "direction_cosine": -0.02420338548225294,
+            "direction_n": 36,
+            "direction_agreement": 0.5
+          }
+        }
+      }
+    },
+    "2": {
+      "configs": {
+        "rl_temporal": {
+          "decay": 0.9,
+          "reg": 1.0,
+          "temp": 0.03,
+          "lambda_geo": 0.0,
+          "mean_poisson_weight": 0.5592634553716946
+        },
+        "rl_spatial": {
+          "decay": 0.9,
+          "reg": 1.0,
+          "temp": 0.03,
+          "lambda_geo": 0.0,
+          "mean_poisson_weight": 0.6001447713129924
+        },
+        "rl_spatial_geo_reward": {
+          "decay": 0.97,
+          "reg": 1.0,
+          "temp": 0.03,
+          "lambda_geo": 0.5,
+          "mean_poisson_weight": 0.555007494436174
+        }
+      },
+      "threshold_km": 2.5174341403574614,
+      "tune": {
+        "poisson": {
+          "windows": 242,
+          "events": 400,
+          "capture10": 0.3275,
+          "capture20": 0.45,
+          "captured10": 131,
+          "captured20": 180,
+          "objective": 0.38875,
+          "fp10": 2312,
+          "fp20": 4684,
+          "nll": 0.07606121922063896,
+          "mae": 0.043585617809585635,
+          "geo": {
+            "windows": 190,
+            "centroid_error_km": 5.904462585473104,
+            "direction_cosine": 0.07237481275185959,
+            "direction_n": 190,
+            "direction_agreement": 0.5105263157894737
+          }
+        },
+        "stgat": {
+          "windows": 242,
+          "events": 400,
+          "capture10": 0.3475,
+          "capture20": 0.4475,
+          "captured10": 139,
+          "captured20": 179,
+          "objective": 0.3975,
+          "fp10": 2304,
+          "fp20": 4684,
+          "nll": 0.06844449788331985,
+          "mae": 0.03323062136769295,
+          "geo": {
+            "windows": 190,
+            "centroid_error_km": 5.489981035203935,
+            "direction_cosine": 0.26049250058218654,
+            "direction_n": 190,
+            "direction_agreement": 0.6473684210526316
+          }
+        },
+        "fixed50": {
+          "windows": 242,
+          "events": 400,
+          "capture10": 0.3425,
+          "capture20": 0.4425,
+          "captured10": 137,
+          "captured20": 177,
+          "objective": 0.3925,
+          "fp10": 2305,
+          "fp20": 4686,
+          "nll": 0.07156352296360223,
+          "mae": 0.0384081205607283,
+          "geo": {
+            "windows": 190,
+            "centroid_error_km": 5.701764983019929,
+            "direction_cosine": 0.16248319146998116,
+            "direction_n": 189,
+            "direction_agreement": 0.5925925925925926
+          }
+        },
+        "adaptive": {
+          "windows": 242,
+          "events": 400,
+          "capture10": 0.3475,
+          "capture20": 0.455,
+          "captured10": 139,
+          "captured20": 182,
+          "objective": 0.40125,
+          "fp10": 2303,
+          "fp20": 4681,
+          "nll": 0.07205625062601534,
+          "mae": 0.03887887582034924,
+          "geo": {
+            "windows": 190,
+            "centroid_error_km": 5.713601700236165,
+            "direction_cosine": 0.1337385536670834,
+            "direction_n": 190,
+            "direction_agreement": 0.5578947368421052
+          }
+        },
+        "rl_temporal": {
+          "windows": 242,
+          "events": 400,
+          "capture10": 0.35,
+          "capture20": 0.46,
+          "captured10": 140,
+          "captured20": 184,
+          "objective": 0.405,
+          "fp10": 2302,
+          "fp20": 4679,
+          "nll": 0.07172971987598711,
+          "mae": 0.03843356449472774,
+          "geo": {
+            "windows": 190,
+            "centroid_error_km": 5.679840322660539,
+            "direction_cosine": 0.1580382560405912,
+            "direction_n": 190,
+            "direction_agreement": 0.5947368421052631
+          }
+        },
+        "rl_spatial": {
+          "windows": 242,
+          "events": 400,
+          "capture10": 0.35,
+          "capture20": 0.4675,
+          "captured10": 140,
+          "captured20": 187,
+          "objective": 0.40875,
+          "fp10": 2302,
+          "fp20": 4677,
+          "nll": 0.07144047839015352,
+          "mae": 0.038448298942610544,
+          "geo": {
+            "windows": 190,
+            "centroid_error_km": 5.659327353502687,
+            "direction_cosine": 0.161585728398241,
+            "direction_n": 190,
+            "direction_agreement": 0.5789473684210527
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 242,
+          "events": 400,
+          "capture10": 0.3375,
+          "capture20": 0.4625,
+          "captured10": 135,
+          "captured20": 185,
+          "objective": 0.4,
+          "fp10": 2307,
+          "fp20": 4679,
+          "nll": 0.0714455773452741,
+          "mae": 0.038415924840302214,
+          "geo": {
+            "windows": 190,
+            "centroid_error_km": 5.651177811536172,
+            "direction_cosine": 0.16250333018878985,
+            "direction_n": 190,
+            "direction_agreement": 0.5789473684210527
+          }
+        }
+      },
+      "holdout": {
+        "poisson": {
+          "windows": 90,
+          "events": 106,
+          "capture10": 0.3584905660377358,
+          "capture20": 0.6320754716981132,
+          "captured10": 38,
+          "captured20": 67,
+          "objective": 0.49528301886792453,
+          "fp10": 864,
+          "fp20": 1737,
+          "nll": 0.0624050770566713,
+          "mae": 0.038891899080818956,
+          "geo": {
+            "windows": 58,
+            "centroid_error_km": 6.813841408800905,
+            "direction_cosine": 0.0015652369689654927,
+            "direction_n": 58,
+            "direction_agreement": 0.5
+          }
+        },
+        "stgat": {
+          "windows": 90,
+          "events": 106,
+          "capture10": 0.46226415094339623,
+          "capture20": 0.5377358490566038,
+          "captured10": 49,
+          "captured20": 57,
+          "objective": 0.5,
+          "fp10": 855,
+          "fp20": 1749,
+          "nll": 0.0515410341322422,
+          "mae": 0.02616865187883377,
+          "geo": {
+            "windows": 58,
+            "centroid_error_km": 6.028689270892213,
+            "direction_cosine": 0.13290051561439287,
+            "direction_n": 58,
+            "direction_agreement": 0.5862068965517241
+          }
+        },
+        "fixed50": {
+          "windows": 90,
+          "events": 106,
+          "capture10": 0.44339622641509435,
+          "capture20": 0.5943396226415094,
+          "captured10": 47,
+          "captured20": 63,
+          "objective": 0.5188679245283019,
+          "fp10": 857,
+          "fp20": 1743,
+          "nll": 0.05647395911555403,
+          "mae": 0.03253027721061967,
+          "geo": {
+            "windows": 58,
+            "centroid_error_km": 6.495794827686574,
+            "direction_cosine": 0.02425130083387221,
+            "direction_n": 58,
+            "direction_agreement": 0.5172413793103449
+          }
+        },
+        "adaptive": {
+          "windows": 90,
+          "events": 106,
+          "capture10": 0.4339622641509434,
+          "capture20": 0.5660377358490566,
+          "captured10": 46,
+          "captured20": 60,
+          "objective": 0.5,
+          "fp10": 858,
+          "fp20": 1746,
+          "nll": 0.05731078123171757,
+          "mae": 0.03312002869489811,
+          "geo": {
+            "windows": 58,
+            "centroid_error_km": 6.559415720995646,
+            "direction_cosine": 0.03310001021015098,
+            "direction_n": 58,
+            "direction_agreement": 0.5172413793103449
+          }
+        },
+        "rl_temporal": {
+          "windows": 90,
+          "events": 106,
+          "capture10": 0.44339622641509435,
+          "capture20": 0.5660377358490566,
+          "captured10": 47,
+          "captured20": 60,
+          "objective": 0.5047169811320755,
+          "fp10": 857,
+          "fp20": 1746,
+          "nll": 0.05767144412416255,
+          "mae": 0.03333350708512401,
+          "geo": {
+            "windows": 58,
+            "centroid_error_km": 6.565402278263396,
+            "direction_cosine": 0.022813962089876252,
+            "direction_n": 58,
+            "direction_agreement": 0.5172413793103449
+          }
+        },
+        "rl_spatial": {
+          "windows": 90,
+          "events": 106,
+          "capture10": 0.44339622641509435,
+          "capture20": 0.5754716981132075,
+          "captured10": 47,
+          "captured20": 61,
+          "objective": 0.5094339622641509,
+          "fp10": 857,
+          "fp20": 1745,
+          "nll": 0.05804426099471162,
+          "mae": 0.0338841098152521,
+          "geo": {
+            "windows": 58,
+            "centroid_error_km": 6.583120201744798,
+            "direction_cosine": 0.01985560468529446,
+            "direction_n": 58,
+            "direction_agreement": 0.5172413793103449
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 90,
+          "events": 106,
+          "capture10": 0.44339622641509435,
+          "capture20": 0.5660377358490566,
+          "captured10": 47,
+          "captured20": 60,
+          "objective": 0.5047169811320755,
+          "fp10": 857,
+          "fp20": 1746,
+          "nll": 0.05753132033436037,
+          "mae": 0.03327616045371496,
+          "geo": {
+            "windows": 58,
+            "centroid_error_km": 6.534625270284891,
+            "direction_cosine": 0.016994022202656788,
+            "direction_n": 58,
+            "direction_agreement": 0.5172413793103449
+          }
+        }
+      },
+      "low_shift": {
+        "poisson": {
+          "windows": 38,
+          "events": 41,
+          "capture10": 0.3902439024390244,
+          "capture20": 0.6341463414634146,
+          "captured10": 16,
+          "captured20": 26,
+          "objective": 0.5121951219512195,
+          "fp10": 364,
+          "fp20": 734,
+          "nll": 0.05918246633062148,
+          "mae": 0.03800426310364778,
+          "geo": {
+            "windows": 26,
+            "centroid_error_km": 7.560664220588674,
+            "direction_cosine": -0.05645825737787132,
+            "direction_n": 26,
+            "direction_agreement": 0.5
+          }
+        },
+        "stgat": {
+          "windows": 38,
+          "events": 41,
+          "capture10": 0.4878048780487805,
+          "capture20": 0.4878048780487805,
+          "captured10": 20,
+          "captured20": 20,
+          "objective": 0.4878048780487805,
+          "fp10": 360,
+          "fp20": 740,
+          "nll": 0.048721909523010254,
+          "mae": 0.02525363676249981,
+          "geo": {
+            "windows": 26,
+            "centroid_error_km": 7.137802191862203,
+            "direction_cosine": 0.009867656272989172,
+            "direction_n": 26,
+            "direction_agreement": 0.5384615384615384
+          }
+        },
+        "fixed50": {
+          "windows": 38,
+          "events": 41,
+          "capture10": 0.4878048780487805,
+          "capture20": 0.5365853658536586,
+          "captured10": 20,
+          "captured20": 22,
+          "objective": 0.5121951219512195,
+          "fp10": 360,
+          "fp20": 738,
+          "nll": 0.053374606848889596,
+          "mae": 0.03162894929635946,
+          "geo": {
+            "windows": 26,
+            "centroid_error_km": 7.385049993056435,
+            "direction_cosine": -0.035752840520988,
+            "direction_n": 26,
+            "direction_agreement": 0.5
+          }
+        },
+        "adaptive": {
+          "windows": 38,
+          "events": 41,
+          "capture10": 0.4634146341463415,
+          "capture20": 0.5365853658536586,
+          "captured10": 19,
+          "captured20": 22,
+          "objective": 0.5,
+          "fp10": 361,
+          "fp20": 738,
+          "nll": 0.054792114411432585,
+          "mae": 0.032835016837846225,
+          "geo": {
+            "windows": 26,
+            "centroid_error_km": 7.558171383605595,
+            "direction_cosine": -0.02349714595195176,
+            "direction_n": 26,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_temporal": {
+          "windows": 38,
+          "events": 41,
+          "capture10": 0.4878048780487805,
+          "capture20": 0.5121951219512195,
+          "captured10": 20,
+          "captured20": 21,
+          "objective": 0.5,
+          "fp10": 360,
+          "fp20": 739,
+          "nll": 0.0549097336998781,
+          "mae": 0.03282514320038537,
+          "geo": {
+            "windows": 26,
+            "centroid_error_km": 7.47192025578971,
+            "direction_cosine": -0.038057237919457684,
+            "direction_n": 26,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_spatial": {
+          "windows": 38,
+          "events": 41,
+          "capture10": 0.4878048780487805,
+          "capture20": 0.5121951219512195,
+          "captured10": 20,
+          "captured20": 21,
+          "objective": 0.5,
+          "fp10": 360,
+          "fp20": 739,
+          "nll": 0.0545157582822876,
+          "mae": 0.03267779881779885,
+          "geo": {
+            "windows": 26,
+            "centroid_error_km": 7.421275477997072,
+            "direction_cosine": -0.041307021470176626,
+            "direction_n": 26,
+            "direction_agreement": 0.5
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 38,
+          "events": 41,
+          "capture10": 0.4878048780487805,
+          "capture20": 0.5121951219512195,
+          "captured10": 20,
+          "captured20": 21,
+          "objective": 0.5,
+          "fp10": 360,
+          "fp20": 739,
+          "nll": 0.05336312774703731,
+          "mae": 0.03159835594311595,
+          "geo": {
+            "windows": 26,
+            "centroid_error_km": 7.327374760131344,
+            "direction_cosine": -0.03962420159377803,
+            "direction_n": 26,
+            "direction_agreement": 0.5
+          }
+        }
+      },
+      "high_shift": {
+        "poisson": {
+          "windows": 52,
+          "events": 65,
+          "capture10": 0.3384615384615385,
+          "capture20": 0.6307692307692307,
+          "captured10": 22,
+          "captured20": 41,
+          "objective": 0.4846153846153846,
+          "fp10": 500,
+          "fp20": 1003,
+          "nll": 0.06476006181801541,
+          "mae": 0.03954055614105943,
+          "geo": {
+            "windows": 32,
+            "centroid_error_km": 6.207047874223342,
+            "direction_cosine": 0.04870932612577038,
+            "direction_n": 32,
+            "direction_agreement": 0.5
+          }
+        },
+        "stgat": {
+          "windows": 52,
+          "events": 65,
+          "capture10": 0.4461538461538462,
+          "capture20": 0.5692307692307692,
+          "captured10": 29,
+          "captured20": 37,
+          "objective": 0.5076923076923077,
+          "fp10": 495,
+          "fp20": 1009,
+          "nll": 0.053601156920194626,
+          "mae": 0.02683732472360134,
+          "geo": {
+            "windows": 32,
+            "centroid_error_km": 5.127535022604096,
+            "direction_cosine": 0.23286471382928337,
+            "direction_n": 32,
+            "direction_agreement": 0.625
+          }
+        },
+        "fixed50": {
+          "windows": 52,
+          "events": 65,
+          "capture10": 0.4153846153846154,
+          "capture20": 0.6307692307692307,
+          "captured10": 27,
+          "captured20": 41,
+          "objective": 0.5230769230769231,
+          "fp10": 497,
+          "fp20": 1005,
+          "nll": 0.05873887038734725,
+          "mae": 0.03318893991719444,
+          "geo": {
+            "windows": 32,
+            "centroid_error_km": 5.773275005823562,
+            "direction_cosine": 0.07300466568469613,
+            "direction_n": 32,
+            "direction_agreement": 0.53125
+          }
+        },
+        "adaptive": {
+          "windows": 52,
+          "events": 65,
+          "capture10": 0.4153846153846154,
+          "capture20": 0.5846153846153846,
+          "captured10": 27,
+          "captured20": 38,
+          "objective": 0.5,
+          "fp10": 497,
+          "fp20": 1008,
+          "nll": 0.05915134544654123,
+          "mae": 0.03332830659043602,
+          "geo": {
+            "windows": 32,
+            "centroid_error_km": 5.7479267451250635,
+            "direction_cosine": 0.07908519959185946,
+            "direction_n": 32,
+            "direction_agreement": 0.53125
+          }
+        },
+        "rl_temporal": {
+          "windows": 52,
+          "events": 65,
+          "capture10": 0.4153846153846154,
+          "capture20": 0.6,
+          "captured10": 27,
+          "captured20": 39,
+          "objective": 0.5076923076923077,
+          "fp10": 497,
+          "fp20": 1007,
+          "nll": 0.05968961712652428,
+          "mae": 0.03370500377012534,
+          "geo": {
+            "windows": 32,
+            "centroid_error_km": 5.828856421523265,
+            "direction_cosine": 0.07227181209746009,
+            "direction_n": 32,
+            "direction_agreement": 0.53125
+          }
+        },
+        "rl_spatial": {
+          "windows": 52,
+          "events": 65,
+          "capture10": 0.4153846153846154,
+          "capture20": 0.6153846153846154,
+          "captured10": 27,
+          "captured20": 40,
+          "objective": 0.5153846153846153,
+          "fp10": 497,
+          "fp20": 1006,
+          "nll": 0.060622782207636866,
+          "mae": 0.03476564477492948,
+          "geo": {
+            "windows": 32,
+            "centroid_error_km": 5.9021190397898255,
+            "direction_cosine": 0.0695502384366147,
+            "direction_n": 32,
+            "direction_agreement": 0.53125
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 52,
+          "events": 65,
+          "capture10": 0.4153846153846154,
+          "capture20": 0.6,
+          "captured10": 27,
+          "captured20": 39,
+          "objective": 0.5076923076923077,
+          "fp10": 497,
+          "fp20": 1007,
+          "nll": 0.06057730722509646,
+          "mae": 0.034502248365306534,
+          "geo": {
+            "windows": 32,
+            "centroid_error_km": 5.890516309784644,
+            "direction_cosine": 0.06299632903726012,
+            "direction_n": 32,
+            "direction_agreement": 0.53125
+          }
+        }
+      },
+      "nonoverlap": {
+        "poisson": {
+          "windows": 45,
+          "events": 52,
+          "capture10": 0.34615384615384615,
+          "capture20": 0.6346153846153846,
+          "captured10": 18,
+          "captured20": 33,
+          "objective": 0.49038461538461536,
+          "fp10": 433,
+          "fp20": 869,
+          "nll": 0.06188044659755974,
+          "mae": 0.03872802453884703,
+          "geo": {
+            "windows": 28,
+            "centroid_error_km": 6.483651275968114,
+            "direction_cosine": 0.005323158066223045,
+            "direction_n": 28,
+            "direction_agreement": 0.5
+          }
+        },
+        "stgat": {
+          "windows": 45,
+          "events": 52,
+          "capture10": 0.4423076923076923,
+          "capture20": 0.5192307692307693,
+          "captured10": 23,
+          "captured20": 27,
+          "objective": 0.4807692307692308,
+          "fp10": 429,
+          "fp20": 876,
+          "nll": 0.05124610289931297,
+          "mae": 0.02600737102329731,
+          "geo": {
+            "windows": 28,
+            "centroid_error_km": 5.7319278371540525,
+            "direction_cosine": 0.1694254814854733,
+            "direction_n": 28,
+            "direction_agreement": 0.6428571428571429
+          }
+        },
+        "fixed50": {
+          "windows": 45,
+          "events": 52,
+          "capture10": 0.4230769230769231,
+          "capture20": 0.5769230769230769,
+          "captured10": 22,
+          "captured20": 30,
+          "objective": 0.5,
+          "fp10": 430,
+          "fp20": 873,
+          "nll": 0.056025397349952634,
+          "mae": 0.03236769778415092,
+          "geo": {
+            "windows": 28,
+            "centroid_error_km": 6.174881983676264,
+            "direction_cosine": 0.0462114497679318,
+            "direction_n": 28,
+            "direction_agreement": 0.5357142857142857
+          }
+        },
+        "adaptive": {
+          "windows": 45,
+          "events": 52,
+          "capture10": 0.4230769230769231,
+          "capture20": 0.5576923076923077,
+          "captured10": 22,
+          "captured20": 29,
+          "objective": 0.49038461538461536,
+          "fp10": 430,
+          "fp20": 874,
+          "nll": 0.05696069765793282,
+          "mae": 0.033029252422767164,
+          "geo": {
+            "windows": 28,
+            "centroid_error_km": 6.227536741336904,
+            "direction_cosine": 0.05281110154288574,
+            "direction_n": 28,
+            "direction_agreement": 0.5357142857142857
+          }
+        },
+        "rl_temporal": {
+          "windows": 45,
+          "events": 52,
+          "capture10": 0.4230769230769231,
+          "capture20": 0.5576923076923077,
+          "captured10": 22,
+          "captured20": 29,
+          "objective": 0.49038461538461536,
+          "fp10": 430,
+          "fp20": 874,
+          "nll": 0.05739957024055333,
+          "mae": 0.03326629077882241,
+          "geo": {
+            "windows": 28,
+            "centroid_error_km": 6.235636920468435,
+            "direction_cosine": 0.04382336860707613,
+            "direction_n": 28,
+            "direction_agreement": 0.5357142857142857
+          }
+        },
+        "rl_spatial": {
+          "windows": 45,
+          "events": 52,
+          "capture10": 0.4230769230769231,
+          "capture20": 0.5769230769230769,
+          "captured10": 22,
+          "captured20": 30,
+          "objective": 0.5,
+          "fp10": 430,
+          "fp20": 873,
+          "nll": 0.05776933918199515,
+          "mae": 0.03381402441192371,
+          "geo": {
+            "windows": 28,
+            "centroid_error_km": 6.25359835176196,
+            "direction_cosine": 0.03461069349465265,
+            "direction_n": 28,
+            "direction_agreement": 0.5357142857142857
+          }
+        },
+        "rl_spatial_geo_reward": {
+          "windows": 45,
+          "events": 52,
+          "capture10": 0.4230769230769231,
+          "capture20": 0.5576923076923077,
+          "captured10": 22,
+          "captured20": 29,
+          "objective": 0.49038461538461536,
+          "fp10": 430,
+          "fp20": 874,
+          "nll": 0.05735235704718376,
+          "mae": 0.03320500395557125,
+          "geo": {
+            "windows": 28,
+            "centroid_error_km": 6.203715374003125,
+            "direction_cosine": 0.03232401516226536,
+            "direction_n": 28,
+            "direction_agreement": 0.5357142857142857
+          }
+        }
+      }
+    }
+  }
+}

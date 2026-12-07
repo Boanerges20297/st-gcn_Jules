@@ -1,4 +1,10 @@
 from flask import Flask, jsonify, render_template, request
+from src.core.risk_bands import (
+    RISK_SCORE_THRESHOLDS,
+    get_risk_thresholds_meta,
+    normalize_risk_score,
+    risk_level,
+)
 from flask_cors import CORS
 import numpy as np
 
@@ -36,6 +42,11 @@ import json
 import shutil
 import subprocess
 import warnings
+from pathlib import Path
+from sqlite3 import Error as SQLiteError
+from zoneinfo import ZoneInfo
+from src.core.project_memory import CRITICAL_SCORE, ProjectMemory
+from src.core.honeycomb_ga import select_honeycomb_cells
 import logging
 import unicodedata
 import math
@@ -117,12 +128,6 @@ REGION_LABELS: dict = {          # rótulos de exibição por região
 # Champion/Challenger — inicializado no startup
 champion_challenger = None
 
-RISK_SCORE_THRESHOLDS = {
-    'critical_min': 71.0,
-    'high_min': 51.0,
-    'moderate_min': 31.0,
-}
-
 EXOGENOUS_WINDOW_DAYS = 7
 SUPPRESSION_HALF_LIFE_HOURS = 36.0
 
@@ -154,40 +159,27 @@ RISK_STYLE_BY_LEVEL = {
 }
 
 
-def normalize_risk_score(score) -> float:
-    """Normaliza score percentual para evitar artefatos de precisão próximos aos cortes."""
-    try:
-        value = float(score)
-    except Exception:
-        value = 0.0
-    if np.isnan(value) or np.isinf(value):
-        value = 0.0
-    return round(max(0.0, min(100.0, value)), 1)
-
-
 def classify_risk_score(score):
-    """Classificação oficial de risco: baixo <=30, moderado 31-50, alto 51-70, crítico >=71."""
     normalized = normalize_risk_score(score)
-    if normalized >= RISK_SCORE_THRESHOLDS['critical_min']:
-        level = 'crítico'
-    elif normalized >= RISK_SCORE_THRESHOLDS['high_min']:
-        level = 'alto'
-    elif normalized >= RISK_SCORE_THRESHOLDS['moderate_min']:
-        level = 'moderado'
-    else:
-        level = 'baixo'
-
+    level = risk_level(normalized)
     status, css, color = RISK_STYLE_BY_LEVEL[level]
     return level, status, css, color, normalized
 
 
-def get_risk_thresholds_meta():
-    return {
-        'critical_min': RISK_SCORE_THRESHOLDS['critical_min'],
-        'high_min': RISK_SCORE_THRESHOLDS['high_min'],
-        'moderate_min': RISK_SCORE_THRESHOLDS['moderate_min'],
-        'low_max': RISK_SCORE_THRESHOLDS['moderate_min'] - 1,
-    }
+def _stgat_replay_cutoff():
+    from flask import has_request_context
+    if not has_request_context() or request.remote_addr not in ('127.0.0.1','::1'):
+        return None
+    if os.environ.get('REPORT_PREVIEW_EXPORT_MODE') == '1':
+        return None
+    return os.environ.get('REPORT_PREVIEW_STGAT_REPLAY_AS_OF') or None
+@app.context_processor
+def inject_risk_thresholds():
+    cutoff=_stgat_replay_cutoff()
+    if cutoff:
+        from src.core.stgat_replay_dashboard import BANDS
+        return {"risk_thresholds": BANDS, "stgat_replay_mode": True}
+    return {"risk_thresholds": get_risk_thresholds_meta(), "stgat_replay_mode": False}
 
 
 def parse_event_datetime(event: dict):
@@ -524,29 +516,42 @@ def _get_model_update_status_payload():
 # === REGISTRAR HEALTH MONITOR BLUEPRINT (antes de load_data_and_models) ===
 model_calibrator = None
 auto_calibrator_daemon = None
+_STGAT_LOCAL_SESSION = (
+    bool(os.environ.get('REPORT_PREVIEW_STGAT_REPLAY_AS_OF'))
+    and os.environ.get('REPORT_PREVIEW_EXPORT_MODE') != '1'
+)
 try:
     from src.core.health_monitor import HealthMonitor, ConfidenceTracker
     from src.core.admin_health_routes import create_admin_health_blueprint
     from src.core.model_calibrator import ModelCalibrator
     
     health_monitor = HealthMonitor(base_dir=BASE_DIR)
-    confidence_tracker = ConfidenceTracker(base_dir=BASE_DIR)
-    model_calibrator = ModelCalibrator(base_dir=BASE_DIR, health_monitor=health_monitor)
+    if not _STGAT_LOCAL_SESSION:
+        confidence_tracker = ConfidenceTracker(base_dir=BASE_DIR)
+        model_calibrator = ModelCalibrator(base_dir=BASE_DIR, health_monitor=health_monitor)
     # Popular confidence_tracker com histórico já existente do efficiency_monitor
     efficiency_history_path = os.path.join(BASE_DIR, 'logs', 'efficiency_history.json')
-    confidence_tracker.seed_from_efficiency_history(efficiency_history_path)
+    if confidence_tracker is not None:
+        confidence_tracker.seed_from_efficiency_history(efficiency_history_path)
     admin_bp = create_admin_health_blueprint(
         health_monitor, confidence_tracker, model_calibrator,
         auto_calibrator_daemon=None,
         get_orchestrator=lambda: orchestrator
     )
-    app.register_blueprint(admin_bp)
-    print("✅ Admin Dashboard Registrado em /api/admin/health")
+    if not _STGAT_LOCAL_SESSION:
+        app.register_blueprint(admin_bp)
+    else:
+        @app.get('/api/admin/health/calibration-status')
+        def stgat_calibration_status():
+            return jsonify(available=False, status='not_applicable', model='ST-GAT + RL',
+                           reason='Feedback RL proprio; sem autoajuste legado de janela')
+    if not _STGAT_LOCAL_SESSION:
+        print("[Monitor legado] Admin Dashboard registrado em /api/admin/health")
     
-    print("Auto-ajuste deterministico ativo; agente Ollama desativado.")
+    print("[Modelo] Feedback RL causal; janela fixa de 85 dias." if _STGAT_LOCAL_SESSION else "[Modelo legado] Auto-ajuste deterministico ativo.")
 
     # Registro API V4 (Sentinela Granular)
-    if create_v4_api_blueprint:
+    if create_v4_api_blueprint and not _STGAT_LOCAL_SESSION:
         v4_bp = create_v4_api_blueprint(BASE_DIR)
         app.register_blueprint(v4_bp)
         print("🚀 API Sentinela V4 (500m) Registrada em /api/v4")
@@ -561,7 +566,8 @@ try:
                 pass
             time.sleep(300)  # 5 minutos
     
-    threading.Thread(target=_run_health_checks, daemon=True).start()
+    if not _STGAT_LOCAL_SESSION:
+        threading.Thread(target=_run_health_checks, daemon=True).start()
 except ImportError:
     print("⚠️ Health Monitor não disponível. Instale psutil: pip install psutil")
 except Exception as e:
@@ -960,7 +966,7 @@ def generate_daily_ranking_report():
                 if name_norm in _RMF_NODES: r = 'rmf'
                 
                 if r == reg_key:
-                    score = float(scores_map.get(name_norm, 20.0))
+                    score = float(scores_map.get(name_norm, 0.0))
                     reg_results.append({
                         'name': name,
                         'score': score,
@@ -1051,7 +1057,7 @@ def load_data_and_models():
     # Load all regional metadata (auto-discovery via glob)
     import glob as _glob
     dfs = []
-    for path in sorted(_glob.glob(os.path.join(BASE_DIR, "data", "processed", "processed_*.pkl"))):
+    for path in [os.path.join(BASE_DIR, "data", "processed", f"processed_{reg}.pkl") for reg in ("fortaleza", "rmf", "interior")]:
         reg = os.path.basename(path).replace('processed_', '').replace('.pkl', '')
         # Ignorar arquivo legado global (gerado com numpy 2.x incompatível); os três regionais o substituem
         if reg in ['graph_data_global', 'graph_data']:
@@ -1121,6 +1127,18 @@ def load_data_and_models():
     try:
         invalidate_api_risk_cache()
         orchestrator = StateOrchestrator(BASE_DIR)
+        try:
+            current_forecast = orchestrator.get_current_forecast()
+            print(
+                f"[ST-GAT 85/7] {current_forecast['nodes']} nos; "
+                f"entrada: {current_forecast['input_start']} a {current_forecast['input_end']}; "
+                f"previsao: {current_forecast['target_start']} a {current_forecast['target_end']}; "
+                f"fonte: {current_forecast['freshness_status']}; "
+                f"inferencia direta: {current_forecast['inference_seconds']}s.",
+                flush=True,
+            )
+        except Exception as forecast_error:
+            print(f"[ST-GAT 85/7] Falha na inferencia atual: {forecast_error}", flush=True)
         if not export_worker:
             start_stgcn_street_warmup()
         print(f"✅ Motor de Inteligência Ativo: {RISK_MODEL_NAME}.")
@@ -1136,6 +1154,8 @@ def load_data_and_models():
         # Sincronizar metadados de região do orquestrador (elimina hardcode)
         global _RMF_NODES, _ALL_REGIONS, REGION_LABELS
         _ALL_REGIONS = list(orchestrator.specialists.keys())
+        if not export_worker:
+            _update_project_memory()
         if 'rmf' in orchestrator.specialists:
             _RMF_NODES = set(
                 normalize_name(r['name'])
@@ -1187,8 +1207,88 @@ def load_data_and_models():
     except Exception as e:
         print(f"❌ Erro Motor: {e}")
 
+# ST-GAT historical research integration: preserve existing application and publication contracts.
+@app.get('/api/research/stgat-85d7')
+def dashboard_stgat_status():
+    if request.remote_addr not in ('127.0.0.1', '::1'):
+        return jsonify(error='Pesquisa somente local'), 403
+    try:
+        from src.core.stgat_85d7_web import api
+        return api()
+    except Exception:
+        app.logger.exception('ST-GAT research status unavailable')
+        return jsonify(error='Motor de pesquisa indisponivel'), 503
+@app.get('/api/research/stgat-85d7/replay')
+def dashboard_stgat_replay():
+    if request.remote_addr not in ('127.0.0.1', '::1'):
+        return jsonify(error='Pesquisa somente local'), 403
+    try:
+        from src.core.stgat_85d7_web import replay_api
+        return replay_api()
+    except Exception:
+        app.logger.exception('ST-GAT research replay unavailable')
+        return jsonify(error='Replay indisponivel'), 503
+@app.get('/api/research/stgat-85d7/provenance')
+def stgat_research_provenance():
+    if request.remote_addr not in ('127.0.0.1', '::1'):
+        return jsonify(error='Pesquisa somente local'), 403
+    if orchestrator is None:
+        return jsonify(status='initializing'), 503
+    try:
+        current = orchestrator.get_current_forecast()
+        current['operational_model'] = RISK_MODEL_NAME
+        current['operational_risk_replaced'] = False
+        return jsonify(current)
+    except Exception:
+        app.logger.exception('ST-GAT current inference unavailable')
+        return jsonify(status='inference_failed'), 503
 @app.route('/')
-def index(): return render_template('index.html')
+def index():
+    return render_template('index.html', prediction_horizon_days=_prediction_horizon_days())
+
+
+@app.get('/memoria')
+def project_memory():
+    query = request.args.get('q', '').strip()[:160]
+    terms = set(re.findall(r'[a-z0-9]+', normalize_name(query).lower()))
+    memory_path = os.path.join(BASE_DIR, 'config', 'project_memory.json')
+    try:
+        with open(memory_path, encoding='utf-8') as handle:
+            records = json.load(handle)
+    except (OSError, ValueError):
+        app.logger.exception('Falha ao ler a memória do projeto')
+        return render_template('project_memory.html', query=query, records=[], unavailable=True), 503
+
+    def matches(record):
+        fields = [record[key] for key in ('title', 'date', 'status', 'decision', 'evidence', 'limits')]
+        haystack = normalize_name(' '.join(fields + record['tags'])).lower()
+        return terms.issubset(re.findall(r'[a-z0-9]+', haystack))
+
+    results = sorted(filter(matches, records), key=lambda record: record['date'], reverse=True)
+    memory = _update_project_memory()
+    try:
+        for record in results:
+            if record.get('id'):
+                record['windows'] = memory.windows(record['id'])
+    except (OSError, SQLiteError, ValueError):
+        app.logger.exception('Falha ao ler a validação prospectiva da memória')
+        return render_template('project_memory.html', query=query, records=results, unavailable=True), 503
+    return render_template('project_memory.html', query=query, records=results)
+
+
+def _update_project_memory(meta=None, results=()):
+    memory = ProjectMemory(Path(BASE_DIR) / 'data' / 'runtime' / 'project_memory.sqlite3')
+    specialists = getattr(orchestrator, 'specialists', {})
+    if not specialists or os.environ.get('REPORT_PREVIEW_EXPORT_MODE') == '1':
+        return memory
+    today = datetime.now(ZoneInfo('America/Fortaleza')).date()
+    try:
+        if meta and meta.get('data_limit') and RISK_SCORE_THRESHOLDS['critical_min'] == CRITICAL_SCORE:
+            memory.record_forecast(today, meta['data_limit'], results)
+        memory.evaluate(today, specialists, normalize_name)
+    except (OSError, SQLiteError, ValueError):
+        app.logger.exception('Falha ao atualizar a validação prospectiva da memória')
+    return memory
 
 # === MIDDLEWARE PARA RASTREAMENTO DE REQUISIÇÕES ===
 @app.before_request
@@ -1437,7 +1537,18 @@ def _temporal_profile_key(region, name):
     return f"{region_key}:{normalize_name(name)}"
 
 
-def _build_predictive_temporal_profiles(reference_date=None, horizon_days=30):
+def _prediction_horizon_days():
+    if _stgat_replay_cutoff():
+        return 7
+    for specialist in getattr(orchestrator, 'specialists', {}).values():
+        if specialist.get('backend_type') == 'classical_poisson':
+            return specialist['model'].horizon_days
+    return 14
+
+
+def _build_predictive_temporal_profiles(reference_date=None, horizon_days=None):
+    if horizon_days is None:
+        horizon_days = _prediction_horizon_days()
     """
     Calcula dia da semana e faixa horaria de pico a partir do CSV bruto.
     Nao usa cache: deve refletir a chamada atual de previsao de risco.
@@ -1914,6 +2025,7 @@ _STREET_FOCI_WARMUP_STATUS = {
     'finished_at': None,
 }
 _MUNICIPALITY_SHAPES_CACHE = None
+_FORTALEZA_BAIRRO_SHAPES_CACHE = None
 _MICRONODE_GEOMETRY_CACHE = None
 
 def _load_municipality_shapes_for_street_foci():
@@ -1936,6 +2048,18 @@ def _load_municipality_shapes_for_street_foci():
         logging.exception("Falha ao carregar municipios_ceara.geojson para filtro de focos")
     _MUNICIPALITY_SHAPES_CACHE = shapes
     return shapes
+
+def _load_fortaleza_bairro_shapes():
+    global _FORTALEZA_BAIRRO_SHAPES_CACHE
+    if _FORTALEZA_BAIRRO_SHAPES_CACHE is None:
+        path = os.path.join(BASE_DIR, 'data', 'static', 'AIS - CAPITAL.geojson')
+        with open(path, 'r', encoding='utf-8') as source:
+            payload = json.load(source)
+        _FORTALEZA_BAIRRO_SHAPES_CACHE = [
+            (str(feature['properties']['Name']).split(' - AIS ')[0], shape(feature['geometry']))
+            for feature in payload.get('features', [])
+        ]
+    return _FORTALEZA_BAIRRO_SHAPES_CACHE
 
 def _municipality_from_lnglat(lng, lat):
     try:
@@ -2011,14 +2135,6 @@ def _round_hex_axial(q, r):
 
 
 def _ga_honeycomb_radius_m():
-    path = os.path.join(BASE_DIR, 'outputs', 'experiments', 'fortaleza_hybrid_capture_h30_latest_spatial_ga_summary.csv')
-    try:
-        summary = pd.read_csv(path)
-        radius_km = float(summary.iloc[0]['radius_km'])
-        if 0.1 <= radius_km <= 2.0:
-            return round(radius_km * 1000)
-    except Exception:
-        logging.warning('Resumo GA indisponivel; usando a malha operacional de 500m.')
     return 500
 
 def _load_micronode_geometries():
@@ -2084,7 +2200,7 @@ def _get_area_risk_scores_for_street_foci():
 
     try:
         exogenous_shocks, _ = build_current_exogenous_shocks()
-        scores_map = orchestrator.get_combined_risk(exogenous_shocks)
+        scores_map = _score_map_for_model_mode(DEFAULT_MODEL_MODE, exogenous_shocks)
     except Exception:
         try:
             scores_map = orchestrator.get_combined_risk()
@@ -2094,7 +2210,7 @@ def _get_area_risk_scores_for_street_foci():
 
     return {normalize_name(str(key)): float(value) for key, value in (scores_map or {}).items()}
 
-def _apply_stgcn_street_predictions(features):
+def _apply_stgcn_street_predictions(features, area_risk_scores=None):
     global stgcn_engine
     if not features:
         return features
@@ -2104,7 +2220,8 @@ def _apply_stgcn_street_predictions(features):
             from src.core.stgcn_escape_engine import STGCNEscapeEngine
             stgcn_engine = STGCNEscapeEngine(data_dir=os.path.join(BASE_DIR, 'data', 'static'), base_dir=BASE_DIR)
 
-        area_risk_scores = _get_area_risk_scores_for_street_foci()
+        if area_risk_scores is None:
+            area_risk_scores = _get_area_risk_scores_for_street_foci()
         return stgcn_engine.score_street_foci(
             features,
             area_risk_scores=area_risk_scores,
@@ -2136,19 +2253,37 @@ def _is_point_in_requested_street_region(lng, lat, region_norm, item_region):
         return municipality_region == region_norm
     return item_region == region_norm
 
-def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', min_points=2, limit=100):
-    cache_key = ('street-foci-v4-ga-honeycomb', region, radius_m, shape_kind, min_points)
+def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', min_points=1, limit=100):
+    area_risk_scores = _get_area_risk_scores_for_street_foci()
+    crime_path = Path(BASE_DIR) / 'data' / 'raw' / 'dados_status_ocorrencias_gerais_ENRIQUECIDO.csv'
+    crime_version = (crime_path.stat().st_mtime_ns, crime_path.stat().st_size) if crime_path.exists() else None
+    cache_key = ('crime-ga-v2', region, radius_m, shape_kind, min_points, limit,
+                 crime_version, tuple(sorted(area_risk_scores.items())))
     with _STREET_FOCI_CACHE_LOCK:
         cached = _STREET_FOCI_CACHE.get(cache_key)
     if cached:
         return _slice_street_foci_payload(cached, limit)
 
-    path = os.path.join(BASE_DIR, 'data', 'geo_streets_cache.json')
-    if not os.path.exists(path):
-        return {'type': 'FeatureCollection', 'features': [], 'metadata': {'total': 0}}
-
-    with open(path, 'r', encoding='utf-8') as f:
-        raw_streets = json.load(f) or []
+    # Reuse the platform's dated, georeferenced CVLI feed.
+    with app.test_request_context('/api/cvli_points?region=all&days=30'):
+        response = get_cvli_points()
+        if isinstance(response, tuple):
+            raise RuntimeError('Base CVLI indisponível para o GA')
+        crime_payload = response.get_json()
+    crime_meta = crime_payload.get('metadata') or {}
+    reference_date = pd.Timestamp(crime_meta.get('reference_date')) if crime_meta.get('reference_date') else None
+    raw_streets = []
+    for feature in crime_payload.get('features') or []:
+        props = feature.get('properties') or {}
+        lng, lat = feature['geometry']['coordinates'][:2]
+        event_date = pd.Timestamp(props['data'])
+        age = max(0, (reference_date - event_date).days) if reference_date is not None else 0
+        deaths = max(1, int(props.get('vitimas') or 1))
+        raw_streets.append({
+            'lat': lat, 'lng': lng, 'rua': props.get('rua'), 'bairro': props.get('bairro'),
+            'cidade': props.get('cidade'), 'ocorrencias': deaths,
+            'recent_crime_weight': deaths * (0.5 ** (age / 14.0)),
+        })
 
     points = []
     region_norm = str(region or 'all').lower()
@@ -2170,6 +2305,7 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
 
         points.append({
             'idx': idx,
+            'recent_crime_weight': float(item.get('recent_crime_weight', 0.0)),
             'lat': lat,
             'lng': lng,
             'rua': str(item.get('rua') or item.get('street') or 'Logradouro sem nome').strip(),
@@ -2179,10 +2315,9 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
             'ocorrencias': max(1, int(float(item.get('ocorrencias') or item.get('occurrences') or 1))),
         })
 
-    # O raio vem do melhor gene GA do experimento h30; a malha inteira usa a
-    # mesma origem e o mesmo tamanho, portanto as celulas nao se sobrepoem.
+    # Resolução e origem fixas preservam bordas compartilhadas entre células.
     honeycomb_radius_m = _ga_honeycomb_radius_m() if shape_kind == 'hex' else radius_m
-    origin_lat = sum(p['lat'] for p in points) / len(points) if points else 0.0
+    origin_lat = -5.0
     meters_per_lon = 111320.0 * max(0.15, math.cos(math.radians(origin_lat)))
     groups = {}
     for p in points:
@@ -2195,9 +2330,32 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
             key = (int(math.floor(y / radius_m)), int(math.floor(x / radius_m)))
         groups.setdefault(key, []).append(p)
 
+    # A previsão cobre bairros mesmo quando não houve CVLI geocodificado recente.
+    # Acrescente células da mesma grade dentro dos bairros monitorados.
+    cell_bairros = {}
+    if shape_kind == 'hex' and region_norm in ('fortaleza', 'all'):
+        for bairro_name, polygon in _load_fortaleza_bairro_shapes():
+            bairro_key = normalize_name(bairro_name)
+            if area_risk_scores.get(bairro_key, 0.0) <= 0:
+                continue
+            min_lng, min_lat, max_lng, max_lat = polygon.bounds
+            corners = [(lng * meters_per_lon, lat * 110540.0)
+                       for lng in (min_lng, max_lng) for lat in (min_lat, max_lat)]
+            axial = [((math.sqrt(3) * x / 3 - y / 3) / honeycomb_radius_m,
+                      (2 * y / 3) / honeycomb_radius_m) for x, y in corners]
+            for q in range(math.floor(min(a[0] for a in axial)) - 1,
+                           math.ceil(max(a[0] for a in axial)) + 2):
+                for r in range(math.floor(min(a[1] for a in axial)) - 1,
+                               math.ceil(max(a[1] for a in axial)) + 2):
+                    center_x = honeycomb_radius_m * math.sqrt(3) * (q + r / 2)
+                    center_y = honeycomb_radius_m * 1.5 * r
+                    if polygon.covers(Point(center_x / meters_per_lon, center_y / 110540.0)):
+                        cell_bairros[(q, r)] = bairro_name
+                        groups.setdefault((q, r), [])
+
     features = []
     for key, group in groups.items():
-        if len(group) < min_points:
+        if len(group) < min_points and key not in cell_bairros:
             continue
 
         total_occ = sum(p['ocorrencias'] for p in group)
@@ -2211,9 +2369,9 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
             region_rank[p['region']] = region_rank.get(p['region'], 0) + p['ocorrencias']
 
         top_streets = [name for name, _ in sorted(streets_rank.items(), key=lambda item: item[1], reverse=True)[:6]]
-        bairro = next(iter(sorted(bairros_rank.items(), key=lambda item: item[1], reverse=True)), ('', 0))[0]
+        bairro = cell_bairros.get(key) or next(iter(sorted(bairros_rank.items(), key=lambda item: item[1], reverse=True)), ('', 0))[0]
         cidade = next(iter(sorted(cities_rank.items(), key=lambda item: item[1], reverse=True)), ('', 0))[0]
-        focus_region = next(iter(sorted(region_rank.items(), key=lambda item: item[1], reverse=True)), ('interior', 0))[0]
+        focus_region = 'fortaleza' if key in cell_bairros else next(iter(sorted(region_rank.items(), key=lambda item: item[1], reverse=True)), ('interior', 0))[0]
         if shape_kind == 'hex':
             q, r = key
             center_x = honeycomb_radius_m * math.sqrt(3) * (q + r / 2)
@@ -2230,14 +2388,18 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
         features.append({
             'type': 'Feature',
             'properties': {
-                'name': f"Celula GA - {bairro or cidade or 'CE'}",
+                'name': f"Célula de risco estimado - {bairro or cidade or 'CE'}",
                 'focus_id': '',
                 'region': focus_region,
                 'bairro': bairro,
                 'cidade': cidade,
                 'radius_m': honeycomb_radius_m,
                 'cluster_distance_m': honeycomb_radius_m,
-                'street_count': len(group),
+                'street_count': len(streets_rank),
+                'event_count': len(group),
+                'recent_crime_weight': sum(p['recent_crime_weight'] for p in group),
+                'center_x': center_x if shape_kind == 'hex' else lng * meters_per_lon,
+                'center_y': center_y if shape_kind == 'hex' else lat * 110540.0,
                 'total_occurrences': total_occ,
                 'top_streets': top_streets,
                 'score': total_occ,
@@ -2254,30 +2416,21 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
         ),
         reverse=True,
     )
-    max_candidates = 300
-    features = features[:max_candidates]
-    features = _apply_stgcn_street_predictions(features)
-
-    # Viés preditivo conservador (tende para cima) e filtragem para focos de alto risco.
-    scored = []
-    for feat in features:
-        props = feat.get('properties') or {}
-        base_pred = float(props.get('predicted_cvli_probability') or props.get('stgcn_score') or props.get('risk_score') or 0.0)
-        conservative_pred = max(base_pred, min(100.0, base_pred + 8.0))
-        props['predicted_cvli_probability_raw'] = round(base_pred, 2)
-        props['predicted_cvli_probability'] = round(conservative_pred, 2)
-        props['stgcn_score'] = round(conservative_pred, 2)
-        props['risk_score'] = round(conservative_pred, 2)
-        props['score'] = round(conservative_pred, 2)
-        scored.append(feat)
-
-    non_overlapping = [f for f in scored if not _feature_intersects_existing_micronodes(f)]
-    sorted_non_overlapping = sorted(
-        non_overlapping,
-        key=lambda feat: float((feat.get('properties') or {}).get('predicted_cvli_probability') or 0),
-        reverse=True
-    )
-    features = sorted_non_overlapping[:100]
+    # Seed from the current model and exponentially decayed CVLI deaths.
+    peak_local_weight = max((f['properties']['recent_crime_weight'] for f in features), default=1.0) or 1.0
+    for feature in features:
+        props = feature['properties']
+        parent_key = props['bairro'] if props['region'] == 'fortaleza' else props['cidade']
+        model_score = area_risk_scores.get(normalize_name(parent_key), 0.0)
+        local_score = 100.0 * props['recent_crime_weight'] / peak_local_weight
+        props['parent_area_risk_score'] = model_score
+        props['risk_score'] = round(0.65 * model_score + 0.35 * local_score, 2)
+        props['score'] = props['risk_score']
+        props['prediction_horizon_days'] = _prediction_horizon_days()
+    features.sort(key=lambda f: f['properties']['risk_score'], reverse=True)
+    candidate_count = len(features)
+    features, optimization = select_honeycomb_cells(features[:300], limit=limit)
+    optimization['total_candidate_count'] = candidate_count
     max_occ = max((feat['properties']['total_occurrences'] for feat in features), default=1)
     for rank, feat in enumerate(features, 1):
         props = feat['properties']
@@ -2291,11 +2444,15 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
         'metadata': {
             'total': len(features),
             'total_available': len(features),
-            'source': 'GA h30 honeycomb over geo_streets_cache',
-            'model': 'ST-GCN Rua/Foco GA',
+            'source': 'dated_cvli_and_official_hybrid_ranking',
+            'model': 'GA de cobertura espacial do risco estimado',
+            'prediction_horizon_days': _prediction_horizon_days(),
+            'history_window_days': 30,
+            'crime_reference_date': crime_meta.get('reference_date'),
+            'optimization': optimization,
             'radius_m': honeycomb_radius_m,
             'ga_honeycomb_radius_m': honeycomb_radius_m,
-            'selection': 'top_100_predicted_stgcn',
+            'selection': 'genetic_pressure_coverage',
             'shape': shape_kind,
             'min_points': min_points,
             'region': region_norm,
@@ -2303,6 +2460,7 @@ def _build_street_foci_payload(region='all', radius_m=1000, shape_kind='hex', mi
         }
     }
     with _STREET_FOCI_CACHE_LOCK:
+        _STREET_FOCI_CACHE.clear()
         _STREET_FOCI_CACHE[cache_key] = payload
     return _slice_street_foci_payload(payload, limit)
 
@@ -2326,7 +2484,7 @@ def _warm_stgcn_street_pipeline():
         print("🧠 ST-GCN ruas/focos: aquecimento em paralelo iniciado.")
         for region in ('fortaleza', 'rmf', 'interior', 'all'):
             try:
-                _build_street_foci_payload(region, radius_m=1000, shape_kind='hex', min_points=2, limit=50)
+                _build_street_foci_payload(region, radius_m=1000, shape_kind='hex', min_points=1, limit=50)
                 _STREET_FOCI_WARMUP_STATUS['completed'].append(region)
                 print(f"✅ ST-GCN ruas/focos aquecido: {region}")
             except Exception as exc:
@@ -2352,9 +2510,9 @@ def get_street_foci():
     except Exception:
         radius_m = 1000
     try:
-        min_points = max(1, min(20, int(float(request.args.get('min_points', 2)))))
+        min_points = max(1, min(20, int(float(request.args.get('min_points', 1)))))
     except Exception:
-        min_points = 2
+        min_points = 1
     try:
         limit = max(1, min(100, int(float(request.args.get('limit', 100)))))
     except Exception:
@@ -2541,6 +2699,14 @@ def _apply_temporal_profiles_to_risk_payload(results, meta, profiles):
 
 @app.route('/api/risk')
 def get_risk():
+    cutoff=_stgat_replay_cutoff()
+    if cutoff:
+        try:
+            from src.core.stgat_replay_dashboard import payload
+            return jsonify(payload(cutoff, request.args.get('region','global').lower()))
+        except Exception:
+            app.logger.exception('ST-GAT historical replay failed')
+            return jsonify(error='Replay historico indisponivel; verifique o snapshot'),503
     if nodes_gdf is None or orchestrator is None:
         return jsonify({'error': 'Inicializando...'}), 503
         
@@ -2557,7 +2723,7 @@ def get_risk():
             results = copy.deepcopy(cache_entry['data'])
             temporal_profiles = _build_predictive_temporal_profiles(
                 reference_date=orchestrator.dates[-1] if getattr(orchestrator, 'dates', None) is not None else None,
-                horizon_days=30,
+                horizon_days=_prediction_horizon_days(),
             )
             _apply_temporal_profiles_to_risk_payload(results, meta, temporal_profiles)
             if target_region != 'global' and target_region in meta.get('counts_by_region', {}):
@@ -2569,13 +2735,14 @@ def get_risk():
         exogenous_shocks, exogenous_shocks_map = build_current_exogenous_shocks()
         temporal_profiles = _build_predictive_temporal_profiles(
             reference_date=orchestrator.dates[-1] if getattr(orchestrator, 'dates', None) is not None else None,
-            horizon_days=30,
+            horizon_days=_prediction_horizon_days(),
         )
 
         scores_map, trends_map = _score_map_for_model_mode(selected_model_mode, exogenous_shocks, return_trends=True)
             
+        component_details = orchestrator.get_last_component_details()
         results = []
-        meta = {'counts': {'crítico': 0, 'alto': 0, 'moderado': 0, 'baixo': 0}}
+        meta = {'prediction_horizon_days': _prediction_horizon_days(), 'counts': {'crítico': 0, 'alto': 0, 'moderado': 0, 'baixo': 0}}
         all_scores = []
         
         # Prepare per-region accumulators
@@ -2697,7 +2864,7 @@ def get_risk():
                 name = str(row['name'])
                 name_norm = normalize_name(name)
                 # SCORE REAL E DIRETO (Sem Amortecimento)
-                score = normalize_risk_score(scores_map.get(name_norm, 20.0))
+                score = normalize_risk_score(scores_map.get(name_norm, 0.0))
                 trend = trends_map.get(name_norm, 'stable')
                 
                 # Identificação de Região
@@ -2779,6 +2946,12 @@ def get_risk():
                     'faction': str(row.get('faction', 'N/A')), 'region_type': reg,
                     'cidade': str(row_cidade)
                 }
+                component_meta = component_details.get(name_norm, {})
+                if component_meta.get('expected_cvli') is not None:
+                    node_result.update({
+                        'expected_cvli': component_meta['expected_cvli'],
+                        'prediction_horizon_days': component_meta['prediction_horizon_days'],
+                    })
                 results.append(node_result)
                 region_buckets[reg].append(node_result)
             except Exception as e:
@@ -2962,7 +3135,7 @@ def get_risk():
         except Exception:
             meta['top10'] = []
 
-            # --- CORREÇÃO: Adicionar Datas da Janela de Inteligência (Projeção 30 dias) ---
+        # Datas do horizonte preditivo a partir do último dia da base.
         try:
             if orchestrator is not None and hasattr(orchestrator, 'dates') and orchestrator.dates is not None:
                 last_db_date = orchestrator.dates[-1]
@@ -2971,21 +3144,20 @@ def get_risk():
                 else:
                     last_db_dt = last_db_date
                 
-                # Início e fim da projeção de 30 dias à frente da base.
                 start_pred = last_db_dt + timedelta(days=1)
-                end_pred = last_db_dt + timedelta(days=30)
+                end_pred = last_db_dt + timedelta(days=meta['prediction_horizon_days'])
                 
                 meta['start_cvli'] = str(orchestrator.dates[0])
                 meta['last_date_base'] = last_db_dt.strftime('%d/%m/%Y')
                 meta['data_limit'] = last_db_dt.strftime('%Y-%m-%d')
                 meta['prediction_window'] = f"{start_pred.strftime('%d/%m')} a {end_pred.strftime('%d/%m')}"
-                meta['intelligence_label'] = f"Janela de Inteligência: {meta['prediction_window']} (Atualizada com Eventos de Hoje)"
+                meta['intelligence_label'] = f"Janela de Inteligência: {meta['prediction_window']}"
                 meta['window_cvli'] = len(orchestrator.dates)
                 meta['model_architecture'] = RISK_MODEL_NAME
                 meta['model_window_cvli'] = 120 # Nova janela de 120 dias para todos
                 
             else:
-                meta['intelligence_label'] = "Janela de Inteligência: Projeção 30 dias (Tempo Real)"
+                meta['intelligence_label'] = f"Janela de Inteligência: projeção de {meta['prediction_horizon_days']} dias"
                 meta['last_date_base'] = 'N/A'
                 meta['model_architecture'] = RISK_MODEL_NAME
                 meta['model_window_cvli'] = 120
@@ -3009,6 +3181,8 @@ def get_risk():
             meta['model_architecture'] = selected_model_meta.get('label') or DEFAULT_MODEL_LABEL
             if metric_bits:
                 meta['selected_model_validation_text'] = ' | '.join(metric_bits)
+
+        _update_project_memory(meta, results)
 
         # Cache the unfiltered results
         import copy
@@ -3195,14 +3369,14 @@ def simulate_risk():
         
         # 3. Formatar retorno idêntico ao /api/risk
         results = []
-        meta = {'counts': {'crítico': 0, 'alto': 0, 'moderado': 0, 'baixo': 0}}
+        meta = {'prediction_horizon_days': _prediction_horizon_days(), 'counts': {'crítico': 0, 'alto': 0, 'moderado': 0, 'baixo': 0}}
         all_scores = []
         
         # Copiar lógica de métricas reais do /api/risk para manter o dashboard funcional
         for i, row in nodes_gdf.iterrows():
             name = str(row['name'])
             name_norm = normalize_name(name)
-            score = normalize_risk_score(scores_map.get(name_norm, 20.0))
+            score = normalize_risk_score(scores_map.get(name_norm, 0.0))
             trend = trends_map.get(name_norm, 'stable')
             
             # Identificação de Região
@@ -3714,25 +3888,14 @@ def anomaly_status():
         return jsonify({'monitoring_active': False, 'error': 'Inicializando...'}), 503
     
     try:
-        # 1. Obter scores atuais para cálculo de tensão
-        scores_map = orchestrator.get_combined_risk()
-        scores = list(scores_map.values())
-        
-        # 2. Cálculo da Tensão Estadual (Escala 0-10)
-        # Baseado na volatilidade (STD) e na média do Top 5%
-        if scores:
-            s_mean = np.mean(scores)
-            s_std = np.std(scores)
-            top_mean = np.percentile(scores, 95)
-            # Tensão sobe se a média do topo for alta e houver muita variação
-            tension = min(10.0, (top_mean / 20.0) + (s_std / 10.0))
-        else:
-            tension = 0.0
-            
-        # Determinar Label
-        if tension >= 7.5: label = 'CRÍTICO'
-        elif tension >= 5.0: label = 'ALERTA'
-        else: label = 'ESTÁVEL'
+        response = get_risk()
+        if isinstance(response, tuple):
+            return response
+        payload = response.get_json()
+        unique = {(row['region_type'], row['clean_name']): row for row in payload['data']}
+        scores = [row['risk_score'] for row in unique.values()]
+        tension = float(np.mean(sorted(scores, reverse=True)[:5])) if scores else None
+        label = classify_risk_score(tension)[1] if tension is not None else 'SEM DADOS'
 
         # 3. Listar Eventos Ativos Reais (Janela exógena canônica de 7 dias)
         active_events = []
@@ -3765,38 +3928,19 @@ def anomaly_status():
                     except: continue
         except: pass
 
-        # 4. Cobertura Territorial (Recall@K do último ciclo de avaliação)
-        # Usa Cov@20 global do efficiency_history; fallback para heurística estatística
-        confidence = 0.5
-        try:
-            eff_path = os.path.join(BASE_DIR, 'logs', 'efficiency_history.json')
-            if os.path.exists(eff_path):
-                with open(eff_path, 'r', encoding='utf-8') as ef:
-                    eff_hist = json.load(ef)
-                if eff_hist:
-                    latest = eff_hist[-1]
-                    g = latest.get('global', {})
-                    # Prefere Cov@20 (Recall@20) = % das zonas de tensão no top-20
-                    cov = g.get('p20')
-                    if cov is not None:
-                        confidence = float(cov)
-        except Exception:
-            pass
-
-        if confidence == 0.5 and scores and s_std > 0:
-            separation = (np.max(scores) - np.mean(scores)) / s_std
-            confidence = min(0.98, 0.6 + (separation / 10.0))
-
         return jsonify({
             'monitoring_active': True,
-            'anomaly_level': float(tension),
+            'anomaly_level': tension,
+            'prediction_horizon_days': payload['meta'].get('prediction_horizon_days'),
+            'data_limit': payload['meta'].get('data_limit'),
+            'source': 'official_hybrid_risk_top5_mean',
             'anomaly_risk_level': label,
             'active_events': active_events[:5], # Top 5 eventos
-            'model_confidence': float(confidence),
+            'model_confidence': None,
             'last_check': datetime.now().strftime('%H:%M:%S')
         })
     except Exception as e:
-        return jsonify({'monitoring_active': True, 'error': str(e), 'anomaly_level': 0.0})
+        return jsonify({'monitoring_active': False, 'error': str(e), 'anomaly_level': None}), 503
 
 
 @app.route('/api/explain/<int:node_id>')
@@ -3832,12 +3976,11 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
                         override_score = _resolve_optional_model_score(override_name, fortaleza_override_scores)
                         if override_score is not None:
                             scores_map[override_name] = normalize_risk_score(override_score)
-        score_pct = float(scores_map.get(name_norm, 20.0))
+        score_pct = float(scores_map.get(name_norm, 0.0))
         score_10 = score_pct / 10.0
         component_details = {}
         try:
-            if selected_model_mode == 'stgat':
-                component_details = orchestrator.get_last_component_details()
+            component_details = orchestrator.get_last_component_details()
         except Exception:
             component_details = {}
         component_meta = component_details.get(name_norm, {}) if isinstance(component_details, dict) else {}
@@ -3853,7 +3996,7 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
         node_score_pairs = []
         for i, r in nodes_gdf.iterrows():
             nname = normalize_name(str(r.get('name') or r.get('bairro') or ''))
-            s = float(scores_map.get(nname, 20.0))
+            s = float(scores_map.get(nname, 0.0))
             all_scores.append(s)
             node_score_pairs.append((i, s))
             
@@ -4064,7 +4207,7 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
                         neighbor_values = [item[1] for item in n_scores]
                         neighbor_mean_score = float(np.mean(neighbor_values))
                         neighbor_max_score = float(np.max(neighbor_values))
-                        high_risk_neighbor_count = sum(1 for _, n_score in n_scores if n_score >= 50.0)
+                        high_risk_neighbor_count = sum(1 for _, n_score in n_scores if n_score >= RISK_SCORE_THRESHOLDS['high_min'])
                     
                     logging.info(f"📊 EXPLAIN [{name}]: recent={cvli_recent}, prev={cvli_prev}, neighbors={nearby_names}")
         except Exception as e:
@@ -4077,7 +4220,7 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
             try:
                 temporal_profiles = _build_predictive_temporal_profiles(
                     reference_date=orchestrator.dates[-1] if getattr(orchestrator, 'dates', None) is not None else None,
-                    horizon_days=30,
+                    horizon_days=component_meta.get('prediction_horizon_days') or _prediction_horizon_days(),
                 )
                 temporal_profile = temporal_profiles.get(_temporal_profile_key(region_type, name_norm), {})
             except Exception as e:
@@ -4146,7 +4289,8 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
                 'territorial_support_pct': float(component_meta.get('territorial_support_pct', 0.0) or 0.0),
                 'historical_support_pct': float(component_meta.get('historical_support_pct', 0.0) or 0.0),
                 'live_support_pct': float(component_meta.get('live_support_pct', 0.0) or 0.0),
-                'expected_cvli_30d': float(component_meta.get('expected_cvli_30d', 0.0) or 0.0),
+                'expected_cvli': component_meta.get('expected_cvli'),
+                'prediction_horizon_days': component_meta.get('prediction_horizon_days'),
                 'peak_hours': temporal_profile.get('peak_hours', ''),
                 'peak_weekday': temporal_profile.get('peak_weekday', ''),
                 'peak_time_label': temporal_profile.get('peak_time_label', ''),
@@ -4161,7 +4305,11 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
             explanation['model_architecture'] = context['model_architecture']
             explanation['primary_signal_label'] = context['primary_signal_label']
             explanation['model_signal_score'] = context['model_signal_score']
-            explanation['expected_cvli_30d'] = context['expected_cvli_30d']
+            if context['expected_cvli'] is not None:
+                explanation['expected_cvli'] = context['expected_cvli']
+                explanation['prediction_horizon_days'] = context['prediction_horizon_days']
+                # Campo legado para consumidores antigos da API.
+                explanation['expected_cvli_30d'] = context['expected_cvli']
             explanation.update(temporal_profile)
             explanation['territorial_support_pct'] = context['territorial_support_pct']
             explanation['historical_support_pct'] = context['historical_support_pct']
@@ -4181,7 +4329,7 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
                 },
             ]
 
-            # Indicador executivo de tendência futura para o horizonte de 30 dias.
+            # Tendência observada nas duas janelas históricas de 30 dias.
             delta_30d = int(cvli_recent_30 - cvli_prev_30)
             if delta_30d >= 2:
                 trend_direction = 'up'
@@ -4203,7 +4351,7 @@ def explain_node(node_id, scores_map_override=None, temporal_profile_override=No
                 'cvli_recent_30': int(cvli_recent_30),
                 'cvli_prev_30': int(cvli_prev_30),
                 'message': trend_message,
-                'horizon_days': 30,
+                'history_window_days': 30,
             }
 
             # Percentil de confiança na previsão
@@ -4771,7 +4919,7 @@ def run_agent_calibration():
     """
     return jsonify({
         'status': 'disabled',
-        'message': 'Agente Ollama desativado. Auto-ajuste deterministico permanece no orquestrador.'
+        'message': 'Calibracao externa desativada; ST-GAT utiliza feedback RL proprio.' if _STGAT_LOCAL_SESSION else 'Calibracao externa desativada.'
     }), 410
 
 @app.route('/api/agent/calibration-status', methods=['GET'])
@@ -4802,6 +4950,7 @@ if __name__ == "__main__":
     atexit.register(_cleanup_on_shutdown)
     
     load_data_and_models()
+    print('[MODELO] Inferencia ST-GAT 85/7 integrada ao startup; ranking operacional legado preservado ate validacao da calibracao.',flush=True)
     print("\n" + "="*50)
     print("DASHBOARD CPRAIO PRONTO")
     app_port = int(os.environ.get('APP_PORT', os.environ.get('PORT', '5050')))

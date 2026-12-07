@@ -6,32 +6,32 @@
       "properties": {
         "node_id": 1,
         "rank": 1,
-        "name": "Guabiraba",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
+        "name": "Planalto Caucaia",
+        "bairro": "PARQUE SOLEDADE",
+        "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 76.787,
-        "score": 76.787,
+        "risk_score": 77.134,
+        "score": 77.134,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "PARQUE SOLEDADE",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 9.662,
-        "nearby_streets_count": 24,
+        "local_street_pressure": 3.637,
+        "nearby_streets_count": 9,
         "nearby_streets": [
-          "GUABIRABA",
-          "RUA ENÓI DE ABREU BRAGA",
-          "BECO DO BURACO - VILA SÃO JOSÉ - ALTO DO CAJUEIRO"
+          "RUA 114",
+          "AVENIDA CONTÔRNO NORTE",
+          "CONDOMÍNIO PABUSSU"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.688817368421056,
-          -3.8961198947368425
+          -38.6664246,
+          -3.7444564999999996
         ]
       }
     },
@@ -40,117 +40,15 @@
       "properties": {
         "node_id": 2,
         "rank": 2,
-        "name": "Mororó",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 76.476,
-        "score": 76.476,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 9.644,
-        "nearby_streets_count": 22,
-        "nearby_streets": [
-          "MORORÓ",
-          "RUA RAIMUNDO JUSTINI DE MORAIS",
-          "RUA MARIA ESTRELA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.67521514285715,
-          -3.886540071428571
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 3,
-        "rank": 3,
-        "name": "Rodoviária - Maranguape",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maranguape",
-        "faction": "CV",
-        "risk_score": 76.11,
-        "score": 76.11,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 9.399,
-        "nearby_streets_count": 30,
-        "nearby_streets": [
-          "RODOVIÁRIA - MARANGUAPE",
-          "RUA CHICÓ ANÍSIO",
-          "TANGUEIRA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.680890857142856,
-          -3.8962617857142847
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 4,
-        "rank": 4,
-        "name": "Sítios Novos- Caucaia",
-        "bairro": "CAUCAIA",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 76.038,
-        "score": 76.038,
-        "region": "rmf",
-        "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 2.033,
-        "nearby_streets_count": 4,
-        "nearby_streets": [
-          "SÍTIOS NOVOS- CAUCAIA",
-          "RUA BOA ESPERANÇA",
-          "ESTRADA PARÁ AGRIVILA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.95021675,
-          -3.7455504687499994
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 5,
-        "rank": 5,
         "name": "Planalto Caucaia",
         "bairro": "PARQUE SOLEDADE",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 75.847,
-        "score": 75.847,
+        "risk_score": 76.814,
+        "score": 76.814,
         "region": "rmf",
         "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 3.41,
@@ -161,7 +59,7 @@
           "RUA 114"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -174,17 +72,51 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 6,
-        "rank": 6,
+        "node_id": 3,
+        "rank": 3,
+        "name": "Comunidade dos Cariocas - Caucaia",
+        "bairro": "MARECHAL RONDON",
+        "municipality": "Caucaia",
+        "faction": "CV",
+        "risk_score": 76.607,
+        "score": 76.607,
+        "region": "rmf",
+        "parent_area": "MARECHAL RONDON",
+        "parent_risk_score": 93.2,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 3.429,
+        "nearby_streets_count": 8,
+        "nearby_streets": [
+          "COMUNIDADE DOS CARIOCAS - CAUCAIA",
+          "CONDOMÍNIOS",
+          "CAJUEIROS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.63100255555556,
+          -3.7793906666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 4,
+        "rank": 4,
         "name": "Coité Pedreira",
         "bairro": "CAUCAIA",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 75.729,
-        "score": 75.729,
+        "risk_score": 76.561,
+        "score": 76.561,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 3.092,
@@ -195,7 +127,7 @@
           "RUA MARIA DO PATROCÍNIO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -208,17 +140,85 @@
     {
       "type": "Feature",
       "properties": {
+        "node_id": 5,
+        "rank": 5,
+        "name": "Sítios Novos- Caucaia",
+        "bairro": "CAUCAIA",
+        "municipality": "Caucaia",
+        "faction": "CV",
+        "risk_score": 76.21,
+        "score": 76.21,
+        "region": "rmf",
+        "parent_area": "CAUCAIA",
+        "parent_risk_score": 93.2,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 2.033,
+        "nearby_streets_count": 4,
+        "nearby_streets": [
+          "SÍTIOS NOVOS- CAUCAIA",
+          "RUA BOA ESPERANÇA",
+          "ESTRADA PARÁ AGRIVILA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.95021675,
+          -3.7455504687499994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 6,
+        "rank": 6,
+        "name": "Primavera",
+        "bairro": "CAUCAIA",
+        "municipality": "CAUCAIA",
+        "faction": "CV",
+        "risk_score": 75.847,
+        "score": 75.847,
+        "region": "rmf",
+        "parent_area": "CAUCAIA",
+        "parent_risk_score": 93.2,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 2.793,
+        "nearby_streets_count": 4,
+        "nearby_streets": [
+          "PRIMAVERA",
+          "RUA VALESCA",
+          "RUA ANTÔNIO BRASILEIRO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.82577786363637,
+          -3.7108689090909093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "node_id": 7,
         "rank": 7,
         "name": "Japuara- Caucaia",
         "bairro": "PARQUE SOLEDADE",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 75.65,
-        "score": 75.65,
+        "risk_score": 75.689,
+        "score": 75.689,
         "region": "rmf",
         "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.572,
@@ -229,7 +229,7 @@
           "RUA MARIA LUIZA SOARES"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -244,218 +244,15 @@
       "properties": {
         "node_id": 8,
         "rank": 8,
-        "name": "Planalto Caucaia",
-        "bairro": "PARQUE SOLEDADE",
-        "municipality": "CAUCAIA",
-        "faction": "CV",
-        "risk_score": 75.6,
-        "score": 75.6,
-        "region": "rmf",
-        "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.343,
-        "nearby_streets_count": 8,
-        "nearby_streets": [
-          "RUA 114",
-          "AVENIDA CONTÔRNO NORTE",
-          "CONDOMÍNIO PABUSSU"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.6664246,
-          -3.7444564999999996
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 9,
-        "rank": 9,
-        "name": "Comunidade dos Cariocas - Caucaia",
-        "bairro": "MARECHAL RONDON",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 75.537,
-        "score": 75.537,
-        "region": "rmf",
-        "parent_area": "MARECHAL RONDON",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.429,
-        "nearby_streets_count": 8,
-        "nearby_streets": [
-          "COMUNIDADE DOS CARIOCAS - CAUCAIA",
-          "CONDOMÍNIOS",
-          "CAJUEIROS"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.63100255555556,
-          -3.7793906666666666
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 10,
-        "rank": 10,
-        "name": "Alto Cemitério",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 75.428,
-        "score": 75.428,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 9.033,
-        "nearby_streets_count": 29,
-        "nearby_streets": [
-          "ALTO CEMITÉRIO",
-          "RUA CHICÓ AMADOR",
-          "RUA RAIMUNDO HERBSTER"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.685423351351346,
-          -3.887221891891892
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 11,
-        "rank": 11,
-        "name": "Coité",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 75.161,
-        "score": 75.161,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 8.874,
-        "nearby_streets_count": 18,
-        "nearby_streets": [
-          "COITÉ",
-          "RUA MANOEL QUEIRÓS DE OLIVEIRA",
-          "RUA OLÍMPIO MIGUEL DOS SANTOS"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.67582890625,
-          -3.907433
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 12,
-        "rank": 12,
-        "name": "Outra Banda",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 75.144,
-        "score": 75.144,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 8.676,
-        "nearby_streets_count": 24,
-        "nearby_streets": [
-          "RUA GONTRAN NASCIMENTO",
-          "OUTRA BANDA",
-          "RUA DOUTOR ARGEU BRAGA HERBSTER"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.679789529411764,
-          -3.8816516960784324
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 13,
-        "rank": 13,
-        "name": "Taquara - Caucaia",
-        "bairro": "URUCUTUBA",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 75.062,
-        "score": 75.062,
-        "region": "rmf",
-        "parent_area": "URUCUTUBA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 0.964,
-        "nearby_streets_count": 2,
-        "nearby_streets": [
-          "RODOVIA RAIMUNDO PESSOA DE ARAÚJO",
-          "TAQUARA - CAUCAIA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.663501657142845,
-          -3.822248923809524
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 14,
-        "rank": 14,
         "name": "Tanubapa",
         "bairro": "CAUCAIA",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 75.012,
-        "score": 75.012,
+        "risk_score": 75.633,
+        "score": 75.633,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 2.3,
@@ -466,7 +263,7 @@
           "RUA FCO. JEOVÁ DA MOTA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -479,119 +276,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 15,
-        "rank": 15,
-        "name": "Primavera",
-        "bairro": "CAUCAIA",
-        "municipality": "CAUCAIA",
-        "faction": "CV",
-        "risk_score": 74.941,
-        "score": 74.941,
-        "region": "rmf",
-        "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 2.793,
-        "nearby_streets_count": 4,
-        "nearby_streets": [
-          "PRIMAVERA",
-          "RUA VALESCA",
-          "RUA ANTÔNIO BRASILEIRO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.82577786363637,
-          -3.7108689090909093
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 16,
-        "rank": 16,
-        "name": "Jereissati Setor H - Pacatuba",
-        "bairro": "MARACANAÚ",
-        "municipality": "Pacatuba",
-        "faction": "CV",
-        "risk_score": 74.792,
-        "score": 74.792,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.875,
-        "nearby_streets_count": 22,
-        "nearby_streets": [
-          "JEREISSATI SETOR H - PACATUBA",
-          "AVENIDA XVII",
-          "AVENIDA DEZESSETE"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.614602777777776,
-          -3.8890546296296313
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 17,
-        "rank": 17,
-        "name": "Jereissati Setor D - Maracanaú",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
-        "faction": "CV",
-        "risk_score": 74.033,
-        "score": 74.033,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.541,
-        "nearby_streets_count": 26,
-        "nearby_streets": [
-          "JEREISSATI SETOR D - MARACANAÚ",
-          "JEREISSATI SETOR E - MARACANAÚ",
-          "JEREISSATI SETOR A - MARACANAÚ"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.618326520000004,
-          -3.8813451199999998
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 18,
-        "rank": 18,
+        "node_id": 9,
+        "rank": 9,
         "name": "Mingau - Caucaia",
         "bairro": "CAUCAIA",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 73.96,
-        "score": 73.96,
+        "risk_score": 74.973,
+        "score": 74.973,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 2.447,
@@ -602,7 +297,7 @@
           "RUA ALTO DAS CAMPINAS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -615,85 +310,50 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 19,
-        "rank": 19,
-        "name": "Planalto Benjamin",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
+        "node_id": 10,
+        "rank": 10,
+        "name": "Taquara - Caucaia",
+        "bairro": "URUCUTUBA",
+        "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 73.88,
-        "score": 73.88,
+        "risk_score": 74.951,
+        "score": 74.951,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "URUCUTUBA",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.973,
-        "nearby_streets_count": 22,
+        "local_street_pressure": 0.964,
+        "nearby_streets_count": 2,
         "nearby_streets": [
-          "PLANALTO BENJAMIN",
-          "AVENIDA DEZESSETE",
-          "VILA DAS FLORES"
+          "RODOVIA RAIMUNDO PESSOA DE ARAÚJO",
+          "TAQUARA - CAUCAIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.61897728571429,
-          -3.893911428571429
+          -38.663501657142845,
+          -3.822248923809524
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 20,
-        "rank": 20,
-        "name": "Parque São João",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 73.781,
-        "score": 73.781,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 8.086,
-        "nearby_streets_count": 23,
-        "nearby_streets": [
-          "PARQUE SÃO JOÃO",
-          "RUA CÔNEGO HEITOR VIÊIRA CAVALCANTE",
-          "TANGUEIRA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.67814661111111,
-          -3.9002411666666665
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 21,
-        "rank": 21,
+        "node_id": 11,
+        "rank": 11,
         "name": "Boqueirão- Caucaia",
         "bairro": "CAUCAIA",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 73.622,
-        "score": 73.622,
+        "risk_score": 74.532,
+        "score": 74.532,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 2.068,
@@ -704,7 +364,7 @@
           "RUA MANOEL RODRIGUES DE LIMA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -717,85 +377,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 22,
-        "rank": 22,
-        "name": "Jereissati Setor F - Pacatuba",
-        "bairro": "MARACANAÚ",
-        "municipality": "Pacatuba",
-        "faction": "CV",
-        "risk_score": 73.609,
-        "score": 73.609,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.564,
-        "nearby_streets_count": 20,
-        "nearby_streets": [
-          "JEREISSATI SETOR F - PACATUBA",
-          "RESIDENCIAL PACATUBA 1",
-          "RESIDENCIAL PACATUBA 2"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.609832,
-          -3.8931822857142855
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 23,
-        "rank": 23,
-        "name": "Rua do trilho",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 73.342,
-        "score": 73.342,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.925,
-        "nearby_streets_count": 26,
-        "nearby_streets": [
-          "RUA DO TRILHO",
-          "PASSARELA",
-          "FAVELA DA LAGOA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.62686676923076,
-          -3.881599692307692
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 24,
-        "rank": 24,
+        "node_id": 12,
+        "rank": 12,
         "name": "Cipó - Caucaia",
         "bairro": "PARQUE SOLEDADE",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 73.324,
-        "score": 73.324,
+        "risk_score": 74.283,
+        "score": 74.283,
         "region": "rmf",
         "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.993,
@@ -806,7 +398,7 @@
           "RUA JOSÉ ALVES BEZERRA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -819,319 +411,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 25,
-        "rank": 25,
-        "name": "Parque Santa Fé",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 73.301,
-        "score": 73.301,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.625,
-        "nearby_streets_count": 21,
-        "nearby_streets": [
-          "PARQUE SANTA FÉ",
-          "TRAVESSA VALTER PIMENTA LÍRA",
-          "RUA AGOSTINHO FERNANDES"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.685771823529414,
-          -3.899302823529411
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 26,
-        "rank": 26,
-        "name": "Comunidade do Prourb",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 73.282,
-        "score": 73.282,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.768,
-        "nearby_streets_count": 21,
-        "nearby_streets": [
-          "COMUNIDADE DO PROURB",
-          "CONDOMÍNIO DA PALMEIRINHA",
-          "MORORÓ"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.67169216666666,
-          -3.885003133333333
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 27,
-        "rank": 27,
-        "name": "Tangueira",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 73.162,
-        "score": 73.162,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.722,
-        "nearby_streets_count": 23,
-        "nearby_streets": [
-          "TANGUEIRA",
-          "PARQUE SÃO JOÃO",
-          "RUA RAIMUNDO BONIFÁCIO DA SILVA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.677139933333336,
-          -3.896820333333333
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 28,
-        "rank": 28,
-        "name": "Jereissati Setor E - Maracanaú",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
-        "faction": "CV",
-        "risk_score": 73.138,
-        "score": 73.138,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.6,
-        "nearby_streets_count": 23,
-        "nearby_streets": [
-          "JEREISSATI SETOR E - MARACANAÚ",
-          "BOA VISTA - MARACANAÚ",
-          "JEREISSATI SETOR H - PACATUBA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.619134352941174,
-          -3.887311470588235
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 29,
-        "rank": 29,
-        "name": "Arianópolis - Caucaia",
-        "bairro": "URUCUTUBA",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 73.021,
-        "score": 73.021,
-        "region": "rmf",
-        "parent_area": "URUCUTUBA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 0.707,
-        "nearby_streets_count": 2,
-        "nearby_streets": [
-          "ARIANÓPOLIS - CAUCAIA",
-          "COMUNIDADE DA VACARIA - ARATURI"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.64739823809524,
-          -3.767287619047619
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 30,
-        "rank": 30,
-        "name": "Mangabeira- Caucaia",
-        "bairro": "CAUCAIA",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 72.979,
-        "score": 72.979,
-        "region": "rmf",
-        "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 0.488,
-        "nearby_streets_count": 1,
-        "nearby_streets": [
-          "MANGABEIRA- CAUCAIA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.753065533333334,
-          -3.6610709333333338
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 31,
-        "rank": 31,
-        "name": "Jereissati Setor C - Maracanaú",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
-        "faction": "CV",
-        "risk_score": 72.855,
-        "score": 72.855,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.275,
-        "nearby_streets_count": 25,
-        "nearby_streets": [
-          "JEREISSATI SETOR C - MARACANAÚ",
-          "RUA 31",
-          "JEREISSATI SETOR B - MARACANAÚ"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.610529,
-          -3.880414538461539
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 32,
-        "rank": 32,
-        "name": "Alto do Garrote - Caucaia",
-        "bairro": "PARQUE SOLEDADE",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 72.835,
-        "score": 72.835,
-        "region": "rmf",
-        "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 1.715,
-        "nearby_streets_count": 3,
-        "nearby_streets": [
-          "RUA JOAQUIM GADELHA",
-          "ALTO DO GARROTE - CAUCAIA",
-          "RUA ZEZITO PONTES"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.70540721428572,
-          -3.6928268571428573
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 33,
-        "rank": 33,
-        "name": "JARANDRAGOEIRA",
-        "bairro": "CAUCAIA",
-        "municipality": "CAUCAIA",
-        "faction": "CV",
-        "risk_score": 72.821,
-        "score": 72.821,
-        "region": "rmf",
-        "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 1.683,
-        "nearby_streets_count": 2,
-        "nearby_streets": [
-          "JARANDRAGOEIRA",
-          "POVOADO JARANDRAGOEIRA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.74641870588235,
-          -3.8078237176470586
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 34,
-        "rank": 34,
+        "node_id": 13,
+        "rank": 13,
         "name": "Alto da Raposa",
         "bairro": "CAUCAIA",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 72.801,
-        "score": 72.801,
+        "risk_score": 73.865,
+        "score": 73.865,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.9,
@@ -1142,7 +432,7 @@
           "CAMARÁ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1155,118 +445,84 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 35,
-        "rank": 35,
-        "name": "Camará",
+        "node_id": 14,
+        "rank": 14,
+        "name": "Alto do Garrote - Caucaia",
+        "bairro": "PARQUE SOLEDADE",
+        "municipality": "Caucaia",
+        "faction": "CV",
+        "risk_score": 73.79,
+        "score": 73.79,
+        "region": "rmf",
+        "parent_area": "PARQUE SOLEDADE",
+        "parent_risk_score": 93.2,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 1.715,
+        "nearby_streets_count": 3,
+        "nearby_streets": [
+          "RUA JOAQUIM GADELHA",
+          "ALTO DO GARROTE - CAUCAIA",
+          "RUA ZEZITO PONTES"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.70540721428572,
+          -3.6928268571428573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 15,
+        "rank": 15,
+        "name": "JARANDRAGOEIRA",
         "bairro": "CAUCAIA",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 72.799,
-        "score": 72.799,
+        "risk_score": 73.763,
+        "score": 73.763,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 0.825,
+        "local_street_pressure": 1.683,
         "nearby_streets_count": 2,
         "nearby_streets": [
-          "CAMARÁ",
-          "ALTO DA RAPOSA"
+          "JARANDRAGOEIRA",
+          "POVOADO JARANDRAGOEIRA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.74877465,
-          -3.6997147499999996
+          -38.74641870588235,
+          -3.8078237176470586
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 36,
-        "rank": 36,
-        "name": "Alta Delta",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 72.781,
-        "score": 72.781,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.334,
-        "nearby_streets_count": 15,
-        "nearby_streets": [
-          "ALTA DELTA",
-          "RUA MANOEL NUNES DO NASCIMENTO",
-          "RUA MUNDINHO CARLOS"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.691858624999995,
-          -3.920908125
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 37,
-        "rank": 37,
-        "name": "Residencial Pacatuba 1",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 72.711,
-        "score": 72.711,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.574,
-        "nearby_streets_count": 20,
-        "nearby_streets": [
-          "RESIDENCIAL PACATUBA 1",
-          "RESIDENCIAL PACATUBA 2",
-          "JEREISSATI SETOR F - PACATUBA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.60664216666667,
-          -3.8910968333333336
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 38,
-        "rank": 38,
+        "node_id": 16,
+        "rank": 16,
         "name": "Campo do Urubu - Caucaia",
         "bairro": "PARQUE SOLEDADE",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 72.672,
-        "score": 72.672,
+        "risk_score": 73.715,
+        "score": 73.715,
         "region": "rmf",
         "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.789,
@@ -1277,7 +533,7 @@
           "RUA JOAO DE SALES FILHO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1290,85 +546,50 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 39,
-        "rank": 39,
-        "name": "Jereissati Setor G - Pacatuba",
-        "bairro": "MARACANAÚ",
-        "municipality": "Pacatuba",
+        "node_id": 17,
+        "rank": 17,
+        "name": "Arianópolis - Caucaia",
+        "bairro": "URUCUTUBA",
+        "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 72.537,
-        "score": 72.537,
+        "risk_score": 73.38,
+        "score": 73.38,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "URUCUTUBA",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.094,
-        "nearby_streets_count": 24,
+        "local_street_pressure": 0.707,
+        "nearby_streets_count": 2,
         "nearby_streets": [
-          "JEREISSATI SETOR G - PACATUBA",
-          "RESIDENCIAL PACATUBA 2",
-          "CAMPOS DO JORDÃO"
+          "ARIANÓPOLIS - CAUCAIA",
+          "COMUNIDADE DA VACARIA - ARATURI"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.60721523529413,
-          -3.8852174117647063
+          -38.64739823809524,
+          -3.767287619047619
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 40,
-        "rank": 40,
-        "name": "Passarela",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 72.499,
-        "score": 72.499,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.172,
-        "nearby_streets_count": 24,
-        "nearby_streets": [
-          "PASSARELA",
-          "RUA DO TRILHO",
-          "FAVELA DA LAGOA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.62390864516128,
-          -3.8811986774193548
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 41,
-        "rank": 41,
+        "node_id": 18,
+        "rank": 18,
         "name": "Carrapicho- Caucaia",
         "bairro": "URUCUTUBA",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 72.459,
-        "score": 72.459,
+        "risk_score": 73.327,
+        "score": 73.327,
         "region": "rmf",
         "parent_area": "URUCUTUBA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.346,
@@ -1378,7 +599,7 @@
           "CARRAPICHO- CAUCAIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1391,119 +612,82 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 42,
-        "rank": 42,
-        "name": "Residencial Pacatuba 2",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
+        "node_id": 19,
+        "rank": 19,
+        "name": "Camará",
+        "bairro": "CAUCAIA",
+        "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 72.451,
-        "score": 72.451,
+        "risk_score": 73.287,
+        "score": 73.287,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "CAUCAIA",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.425,
-        "nearby_streets_count": 19,
+        "local_street_pressure": 0.825,
+        "nearby_streets_count": 2,
         "nearby_streets": [
-          "RESIDENCIAL PACATUBA 2",
-          "RESIDENCIAL PACATUBA 1",
-          "JEREISSATI SETOR G - PACATUBA"
+          "CAMARÁ",
+          "ALTO DA RAPOSA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.606330428571425,
-          -3.890242
+          -38.74877465,
+          -3.6997147499999996
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 43,
-        "rank": 43,
-        "name": "Piratininga",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
+        "node_id": 20,
+        "rank": 20,
+        "name": "Mangabeira- Caucaia",
+        "bairro": "CAUCAIA",
+        "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 72.332,
-        "score": 72.332,
+        "risk_score": 73.233,
+        "score": 73.233,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "CAUCAIA",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.815,
-        "nearby_streets_count": 21,
+        "local_street_pressure": 0.488,
+        "nearby_streets_count": 1,
         "nearby_streets": [
-          "PIRATININGA",
-          "COQUEIRAL - MARACANAÚ",
-          "RUA 15"
+          "MANGABEIRA- CAUCAIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.62739308333334,
-          -3.869460666666667
+          -38.753065533333334,
+          -3.6610709333333338
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 44,
-        "rank": 44,
-        "name": "Condomínio da Santa",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 72.187,
-        "score": 72.187,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.272,
-        "nearby_streets_count": 19,
-        "nearby_streets": [
-          "CONDOMÍNIO DA SANTA",
-          "RUA GONÇALO CÂNDIDO",
-          "RUA LOTEAMENTO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.67920781818182,
-          -3.874911727272728
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 45,
-        "rank": 45,
+        "node_id": 21,
+        "rank": 21,
         "name": "Comunidade Madureira - Caucaia",
         "bairro": "PARQUE SOLEDADE",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 72.16,
-        "score": 72.16,
+        "risk_score": 73.226,
+        "score": 73.226,
         "region": "rmf",
         "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.548,
@@ -1514,7 +698,7 @@
           "RUA ITAMBE"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1527,49 +711,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 46,
-        "rank": 46,
-        "name": "Santa Rosa- Caucaia",
-        "bairro": "CAUCAIA",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 72.1,
-        "score": 72.1,
-        "region": "rmf",
-        "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 1.161,
-        "nearby_streets_count": 1,
-        "nearby_streets": [
-          "SANTA ROSA- CAUCAIA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.78958215094341,
-          -3.694259094339621
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 47,
-        "rank": 47,
+        "node_id": 22,
+        "rank": 22,
         "name": "Mingau ll",
         "bairro": "CAUCAIA",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 72.099,
-        "score": 72.099,
+        "risk_score": 73.003,
+        "score": 73.003,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.211,
@@ -1579,7 +731,7 @@
           "MINGAU - CAUCAIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1592,51 +744,49 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 48,
-        "rank": 48,
-        "name": "Boa Vista - Maracanaú",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
+        "node_id": 23,
+        "rank": 23,
+        "name": "Santa Rosa- Caucaia",
+        "bairro": "CAUCAIA",
+        "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 71.908,
-        "score": 71.908,
+        "risk_score": 72.976,
+        "score": 72.976,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "CAUCAIA",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 7.027,
-        "nearby_streets_count": 22,
+        "local_street_pressure": 1.161,
+        "nearby_streets_count": 1,
         "nearby_streets": [
-          "BOA VISTA - MARACANAÚ",
-          "ESTAÇÃO - BOA VISTA",
-          "JEREISSATI SETOR E - MARACANAÚ"
+          "SANTA ROSA- CAUCAIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.623106285714286,
-          -3.8887884285714276
+          -38.78958215094341,
+          -3.694259094339621
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 49,
-        "rank": 49,
+        "node_id": 24,
+        "rank": 24,
         "name": "Parque Veraneio - Caucaia",
         "bairro": "IPARANA",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 71.821,
-        "score": 71.821,
+        "risk_score": 72.862,
+        "score": 72.862,
         "region": "rmf",
         "parent_area": "IPARANA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.314,
@@ -1646,7 +796,7 @@
           "CONDOMÍNIO SÃO PAULO E SÃO PEDRO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1659,17 +809,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 50,
-        "rank": 50,
+        "node_id": 25,
+        "rank": 25,
         "name": "Boqueirão - Caucaia",
         "bairro": "CAUCAIA",
         "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 71.654,
-        "score": 71.654,
+        "risk_score": 72.698,
+        "score": 72.698,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.226,
@@ -1678,7 +828,7 @@
           "BOQUEIRÃO - CAUCAIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1691,183 +841,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 51,
-        "rank": 51,
-        "name": "Campo do Palmeiras",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 71.594,
-        "score": 71.594,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.58,
-        "nearby_streets_count": 16,
-        "nearby_streets": [
-          "CAMPO DO PALMEIRAS",
-          "CONDOMÍNIO DA PALMEIRINHA",
-          "ILHA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.6711151,
-          -3.88047445
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 52,
-        "rank": 52,
-        "name": "Ouro preto",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 71.559,
-        "score": 71.559,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.878,
-        "nearby_streets_count": 21,
-        "nearby_streets": [
-          "OURO PRETO",
-          "RUA 15",
-          "JEREISSATI SETOR A - MARACANAÚ"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.621796791666675,
-          -3.8714770416666666
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 53,
-        "rank": 53,
-        "name": "Distrito de Bolso",
-        "bairro": "CAUCAIA",
-        "municipality": "CAUCAIA",
-        "faction": "CV",
-        "risk_score": 71.523,
-        "score": 71.523,
-        "region": "rmf",
-        "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 0.554,
-        "nearby_streets_count": 1,
-        "nearby_streets": [
-          "DISTRITO DE BOLSO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.85515045161291,
-          -3.619330677419356
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 54,
-        "rank": 54,
-        "name": "Área Seca",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 71.508,
-        "score": 71.508,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.522,
-        "nearby_streets_count": 16,
-        "nearby_streets": [
-          "ÁREA SECA",
-          "RUA RAIMUNDO PACHÊCO",
-          "CIDADE DE DEUS - ÁREA SECA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.6646286521739,
-          -3.876095521739131
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 55,
-        "rank": 55,
-        "name": "Toco- Caucaia",
-        "bairro": "URUCUTUBA",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 71.464,
-        "score": 71.464,
-        "region": "rmf",
-        "parent_area": "URUCUTUBA",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 0.308,
-        "nearby_streets_count": 1,
-        "nearby_streets": [
-          "TOCO- CAUCAIA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.67696664583333,
-          -3.7788568333333337
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 56,
-        "rank": 56,
+        "node_id": 26,
+        "rank": 26,
         "name": "Tucunduba",
         "bairro": "CAUCAIA",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 71.43,
-        "score": 71.43,
+        "risk_score": 72.411,
+        "score": 72.411,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 0.984,
@@ -1876,7 +860,7 @@
           "TUCUNDUBA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1889,85 +873,49 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 57,
-        "rank": 57,
-        "name": "Timbó",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
+        "node_id": 27,
+        "rank": 27,
+        "name": "Distrito de Bolso",
+        "bairro": "CAUCAIA",
+        "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 71.418,
-        "score": 71.418,
+        "risk_score": 72.246,
+        "score": 72.246,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "CAUCAIA",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.043,
-        "nearby_streets_count": 20,
+        "local_street_pressure": 0.554,
+        "nearby_streets_count": 1,
         "nearby_streets": [
-          "RUA 125",
-          "TIMBÓ",
-          "JEREISSATI SETOR C - MARACANAÚ"
+          "DISTRITO DE BOLSO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.60467241176471,
-          -3.8787646764705888
+          -38.85515045161291,
+          -3.619330677419356
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "node_id": 58,
-        "rank": 58,
-        "name": "Coqueiral - Maracanaú",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
-        "faction": "CV",
-        "risk_score": 71.172,
-        "score": 71.172,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.415,
-        "nearby_streets_count": 18,
-        "nearby_streets": [
-          "COQUEIRAL - MARACANAÚ",
-          "RUA CINCO",
-          "RUA ARI LOBO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.626063411764704,
-          -3.8662988235294127
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 59,
-        "rank": 59,
+        "node_id": 28,
+        "rank": 28,
         "name": "Língua da Cobra",
         "bairro": "CAUCAIA",
         "municipality": "CAUCAIA",
         "faction": "CV",
-        "risk_score": 71.135,
-        "score": 71.135,
+        "risk_score": 72.087,
+        "score": 72.087,
         "region": "rmf",
         "parent_area": "CAUCAIA",
-        "parent_risk_score": 91.7,
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 0.766,
@@ -1976,7 +924,7 @@
           "LÍNGUA DA COBRA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -1989,34 +937,1084 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 60,
-        "rank": 60,
-        "name": "Jereissati Setor A - Maracanaú",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
+        "node_id": 29,
+        "rank": 29,
+        "name": "Toco- Caucaia",
+        "bairro": "URUCUTUBA",
+        "municipality": "Caucaia",
         "faction": "CV",
-        "risk_score": 71.12,
-        "score": 71.12,
+        "risk_score": 72.072,
+        "score": 72.072,
         "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_area": "URUCUTUBA",
+        "parent_risk_score": 93.2,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.186,
-        "nearby_streets_count": 21,
+        "local_street_pressure": 0.308,
+        "nearby_streets_count": 1,
         "nearby_streets": [
-          "JEREISSATI SETOR A - MARACANAÚ",
-          "OURO PRETO",
-          "RUA 15"
+          "TOCO- CAUCAIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.620903479999996,
-          -3.87406864
+          -38.67696664583333,
+          -3.7788568333333337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 30,
+        "rank": 30,
+        "name": "Bom Jesus - Caucaia",
+        "bairro": "PARQUE SOLEDADE",
+        "municipality": "Caucaia",
+        "faction": "CV",
+        "risk_score": 71.548,
+        "score": 71.548,
+        "region": "rmf",
+        "parent_area": "PARQUE SOLEDADE",
+        "parent_risk_score": 93.2,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 0.522,
+        "nearby_streets_count": 1,
+        "nearby_streets": [
+          "BOM JESUS - CAUCAIA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.67954290909092,
+          -3.714925909090909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 31,
+        "rank": 31,
+        "name": "Guabiraba",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 68.331,
+        "score": 68.331,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 9.662,
+        "nearby_streets_count": 24,
+        "nearby_streets": [
+          "GUABIRABA",
+          "RUA ENÓI DE ABREU BRAGA",
+          "BECO DO BURACO - VILA SÃO JOSÉ - ALTO DO CAJUEIRO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.688817368421056,
+          -3.8961198947368425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 32,
+        "rank": 32,
+        "name": "Mororó",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 68.103,
+        "score": 68.103,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 9.644,
+        "nearby_streets_count": 22,
+        "nearby_streets": [
+          "MORORÓ",
+          "RUA RAIMUNDO JUSTINI DE MORAIS",
+          "RUA MARIA ESTRELA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.67521514285715,
+          -3.886540071428571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 33,
+        "rank": 33,
+        "name": "Rodoviária - Maranguape",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maranguape",
+        "faction": "CV",
+        "risk_score": 67.715,
+        "score": 67.715,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 9.399,
+        "nearby_streets_count": 30,
+        "nearby_streets": [
+          "RODOVIÁRIA - MARANGUAPE",
+          "RUA CHICÓ ANÍSIO",
+          "TANGUEIRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.680890857142856,
+          -3.8962617857142847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 34,
+        "rank": 34,
+        "name": "Alto Cemitério",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 67.04,
+        "score": 67.04,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 9.033,
+        "nearby_streets_count": 29,
+        "nearby_streets": [
+          "ALTO CEMITÉRIO",
+          "RUA CHICÓ AMADOR",
+          "RUA RAIMUNDO HERBSTER"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.685423351351346,
+          -3.887221891891892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 35,
+        "rank": 35,
+        "name": "Coité",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 66.767,
+        "score": 66.767,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 8.874,
+        "nearby_streets_count": 18,
+        "nearby_streets": [
+          "COITÉ",
+          "RUA MANOEL QUEIRÓS DE OLIVEIRA",
+          "RUA OLÍMPIO MIGUEL DOS SANTOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.67582890625,
+          -3.907433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 36,
+        "rank": 36,
+        "name": "Outra Banda",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 66.649,
+        "score": 66.649,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 8.676,
+        "nearby_streets_count": 24,
+        "nearby_streets": [
+          "RUA GONTRAN NASCIMENTO",
+          "OUTRA BANDA",
+          "RUA DOUTOR ARGEU BRAGA HERBSTER"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.679789529411764,
+          -3.8816516960784324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 37,
+        "rank": 37,
+        "name": "Jereissati Setor H - Pacatuba",
+        "bairro": "MARACANAÚ",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 65.971,
+        "score": 65.971,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.875,
+        "nearby_streets_count": 22,
+        "nearby_streets": [
+          "JEREISSATI SETOR H - PACATUBA",
+          "AVENIDA XVII",
+          "AVENIDA DEZESSETE"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.614602777777776,
+          -3.8890546296296313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 38,
+        "rank": 38,
+        "name": "Planalto Benjamin",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 65.384,
+        "score": 65.384,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.973,
+        "nearby_streets_count": 22,
+        "nearby_streets": [
+          "PLANALTO BENJAMIN",
+          "AVENIDA DEZESSETE",
+          "VILA DAS FLORES"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61897728571429,
+          -3.893911428571429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 39,
+        "rank": 39,
+        "name": "Parque São João",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 65.375,
+        "score": 65.375,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 8.086,
+        "nearby_streets_count": 23,
+        "nearby_streets": [
+          "PARQUE SÃO JOÃO",
+          "RUA CÔNEGO HEITOR VIÊIRA CAVALCANTE",
+          "TANGUEIRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.67814661111111,
+          -3.9002411666666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 40,
+        "rank": 40,
+        "name": "Jereissati Setor F - Pacatuba",
+        "bairro": "MARACANAÚ",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 65.28,
+        "score": 65.28,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.734,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "JEREISSATI SETOR F - PACATUBA",
+          "RESIDENCIAL PACATUBA 1",
+          "RESIDENCIAL PACATUBA 2"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.609832,
+          -3.8931822857142855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 41,
+        "rank": 41,
+        "name": "Jereissati Setor D - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 65.259,
+        "score": 65.259,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.541,
+        "nearby_streets_count": 26,
+        "nearby_streets": [
+          "JEREISSATI SETOR D - MARACANAÚ",
+          "JEREISSATI SETOR E - MARACANAÚ",
+          "JEREISSATI SETOR A - MARACANAÚ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.618326520000004,
+          -3.8813451199999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 42,
+        "rank": 42,
+        "name": "Rua do trilho",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 64.98,
+        "score": 64.98,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.925,
+        "nearby_streets_count": 26,
+        "nearby_streets": [
+          "RUA DO TRILHO",
+          "PASSARELA",
+          "FAVELA DA LAGOA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.62686676923076,
+          -3.881599692307692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 43,
+        "rank": 43,
+        "name": "Comunidade do Prourb",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 64.854,
+        "score": 64.854,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.768,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "COMUNIDADE DO PROURB",
+          "CONDOMÍNIO DA PALMEIRINHA",
+          "MORORÓ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.67169216666666,
+          -3.885003133333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 44,
+        "rank": 44,
+        "name": "Parque Santa Fé",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 64.79,
+        "score": 64.79,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.625,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "PARQUE SANTA FÉ",
+          "TRAVESSA VALTER PIMENTA LÍRA",
+          "RUA AGOSTINHO FERNANDES"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.685771823529414,
+          -3.899302823529411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 45,
+        "rank": 45,
+        "name": "Tangueira",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 64.745,
+        "score": 64.745,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.722,
+        "nearby_streets_count": 23,
+        "nearby_streets": [
+          "TANGUEIRA",
+          "PARQUE SÃO JOÃO",
+          "RUA RAIMUNDO BONIFÁCIO DA SILVA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.677139933333336,
+          -3.896820333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 46,
+        "rank": 46,
+        "name": "Jereissati Setor E - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 64.663,
+        "score": 64.663,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.6,
+        "nearby_streets_count": 23,
+        "nearby_streets": [
+          "JEREISSATI SETOR E - MARACANAÚ",
+          "BOA VISTA - MARACANAÚ",
+          "JEREISSATI SETOR H - PACATUBA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.619134352941174,
+          -3.887311470588235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 47,
+        "rank": 47,
+        "name": "Residencial Pacatuba 1",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 64.657,
+        "score": 64.657,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.745,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "RESIDENCIAL PACATUBA 1",
+          "RESIDENCIAL PACATUBA 2",
+          "JEREISSATI SETOR F - PACATUBA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.60664216666667,
+          -3.8910968333333336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 48,
+        "rank": 48,
+        "name": "Residencial Pacatuba 2",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 64.383,
+        "score": 64.383,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.59,
+        "nearby_streets_count": 20,
+        "nearby_streets": [
+          "RESIDENCIAL PACATUBA 2",
+          "RESIDENCIAL PACATUBA 1",
+          "JEREISSATI SETOR G - PACATUBA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.606330428571425,
+          -3.890242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 49,
+        "rank": 49,
+        "name": "Jereissati Setor C - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 64.29,
+        "score": 64.29,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.275,
+        "nearby_streets_count": 25,
+        "nearby_streets": [
+          "JEREISSATI SETOR C - MARACANAÚ",
+          "RUA 31",
+          "JEREISSATI SETOR B - MARACANAÚ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.610529,
+          -3.880414538461539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 50,
+        "rank": 50,
+        "name": "Alta Delta",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 64.269,
+        "score": 64.269,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.334,
+        "nearby_streets_count": 15,
+        "nearby_streets": [
+          "ALTA DELTA",
+          "RUA MANOEL NUNES DO NASCIMENTO",
+          "RUA MUNDINHO CARLOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.691858624999995,
+          -3.920908125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 51,
+        "rank": 51,
+        "name": "Passarela",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 63.984,
+        "score": 63.984,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.172,
+        "nearby_streets_count": 24,
+        "nearby_streets": [
+          "PASSARELA",
+          "RUA DO TRILHO",
+          "FAVELA DA LAGOA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.62390864516128,
+          -3.8811986774193548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 52,
+        "rank": 52,
+        "name": "Jereissati Setor G - Pacatuba",
+        "bairro": "MARACANAÚ",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 63.969,
+        "score": 63.969,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.094,
+        "nearby_streets_count": 24,
+        "nearby_streets": [
+          "JEREISSATI SETOR G - PACATUBA",
+          "RESIDENCIAL PACATUBA 2",
+          "CAMPOS DO JORDÃO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.60721523529413,
+          -3.8852174117647063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 53,
+        "rank": 53,
+        "name": "Condomínio da Santa",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 63.819,
+        "score": 63.819,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.272,
+        "nearby_streets_count": 19,
+        "nearby_streets": [
+          "CONDOMÍNIO DA SANTA",
+          "RUA GONÇALO CÂNDIDO",
+          "RUA LOTEAMENTO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.67920781818182,
+          -3.874911727272728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 54,
+        "rank": 54,
+        "name": "Piratininga",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 63.675,
+        "score": 63.675,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 6.815,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "PIRATININGA",
+          "COQUEIRAL - MARACANAÚ",
+          "RUA 15"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.62739308333334,
+          -3.869460666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 55,
+        "rank": 55,
+        "name": "Boa Vista - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 63.491,
+        "score": 63.491,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 7.027,
+        "nearby_streets_count": 22,
+        "nearby_streets": [
+          "BOA VISTA - MARACANAÚ",
+          "ESTAÇÃO - BOA VISTA",
+          "JEREISSATI SETOR E - MARACANAÚ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.623106285714286,
+          -3.8887884285714276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 56,
+        "rank": 56,
+        "name": "Ouro preto",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 63.167,
+        "score": 63.167,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 6.878,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "OURO PRETO",
+          "RUA 15",
+          "JEREISSATI SETOR A - MARACANAÚ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.621796791666675,
+          -3.8714770416666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 57,
+        "rank": 57,
+        "name": "Campo do Palmeiras",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 63.031,
+        "score": 63.031,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 6.58,
+        "nearby_streets_count": 16,
+        "nearby_streets": [
+          "CAMPO DO PALMEIRAS",
+          "CONDOMÍNIO DA PALMEIRINHA",
+          "ILHA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.6711151,
+          -3.88047445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 58,
+        "rank": 58,
+        "name": "Área Seca",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 62.94,
+        "score": 62.94,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 6.522,
+        "nearby_streets_count": 16,
+        "nearby_streets": [
+          "ÁREA SECA",
+          "RUA RAIMUNDO PACHÊCO",
+          "CIDADE DE DEUS - ÁREA SECA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.6646286521739,
+          -3.876095521739131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 59,
+        "rank": 59,
+        "name": "Coqueiral - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 62.646,
+        "score": 62.646,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 6.415,
+        "nearby_streets_count": 18,
+        "nearby_streets": [
+          "COQUEIRAL - MARACANAÚ",
+          "RUA CINCO",
+          "RUA ARI LOBO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.626063411764704,
+          -3.8662988235294127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 60,
+        "rank": 60,
+        "name": "Alto da Mangueira - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 62.628,
+        "score": 62.628,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 6.212,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "ALTO DA MANGUEIRA - MARACANAÚ",
+          "RUA LUÍS GIRÃO",
+          "COLÔNIA - (EM DISPUTA)"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.62994783333333,
+          -3.8872123333333337
         ]
       }
     },
@@ -2025,32 +2023,32 @@
       "properties": {
         "node_id": 61,
         "rank": 61,
-        "name": "Vila das Flores",
+        "name": "Timbó",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 71.063,
-        "score": 71.063,
+        "risk_score": 62.619,
+        "score": 62.619,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.345,
-        "nearby_streets_count": 19,
+        "local_street_pressure": 6.043,
+        "nearby_streets_count": 20,
         "nearby_streets": [
-          "VILA DAS FLORES",
-          "PLANALTO BENJAMIN",
-          "PLANALTO VERDE"
+          "RUA 125",
+          "TIMBÓ",
+          "JEREISSATI SETOR C - MARACANAÚ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.62182189285715,
-          -3.8962576428571425
+          -38.60467241176471,
+          -3.8787646764705888
         ]
       }
     },
@@ -2063,11 +2061,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 71.005,
-        "score": 71.005,
+        "risk_score": 62.612,
+        "score": 62.612,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 6.57,
@@ -2078,7 +2076,7 @@
           "COMUNIDADE DO PROURB"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -2093,32 +2091,32 @@
       "properties": {
         "node_id": 63,
         "rank": 63,
-        "name": "Alto da Mangueira - Maracanaú",
+        "name": "Vila das Flores",
         "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
+        "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 70.97,
-        "score": 70.97,
+        "risk_score": 62.532,
+        "score": 62.532,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 6.027,
-        "nearby_streets_count": 20,
+        "local_street_pressure": 6.345,
+        "nearby_streets_count": 19,
         "nearby_streets": [
-          "ALTO DA MANGUEIRA - MARACANAÚ",
-          "RUA LUÍS GIRÃO",
-          "COLÔNIA - (EM DISPUTA)"
+          "VILA DAS FLORES",
+          "PLANALTO BENJAMIN",
+          "PLANALTO VERDE"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.62994783333333,
-          -3.8872123333333337
+          -38.62182189285715,
+          -3.8962576428571425
         ]
       }
     },
@@ -2127,15 +2125,49 @@
       "properties": {
         "node_id": 64,
         "rank": 64,
+        "name": "Jereissati Setor A - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 62.487,
+        "score": 62.487,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 6.186,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "JEREISSATI SETOR A - MARACANAÚ",
+          "OURO PRETO",
+          "RUA 15"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.802387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.620903479999996,
+          -3.87406864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 65,
+        "rank": 65,
         "name": "Santos Dumont",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 70.878,
-        "score": 70.878,
+        "risk_score": 62.334,
+        "score": 62.334,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 6.218,
@@ -2146,7 +2178,7 @@
           "RUA VALDECY SOUSA DE OLIVEIRA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -2159,17 +2191,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 65,
-        "rank": 65,
+        "node_id": 66,
+        "rank": 66,
         "name": "Ilha",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 70.709,
-        "score": 70.709,
+        "risk_score": 62.33,
+        "score": 62.33,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 6.432,
@@ -2180,7 +2212,7 @@
           "CAMPO DO PALMEIRAS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -2193,17 +2225,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 66,
-        "rank": 66,
+        "node_id": 67,
+        "rank": 67,
         "name": "Favela Da Lagoa",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 70.678,
-        "score": 70.678,
+        "risk_score": 62.295,
+        "score": 62.295,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 6.408,
@@ -2214,7 +2246,7 @@
           "RUA DO TRILHO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -2227,83 +2259,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 67,
-        "rank": 67,
-        "name": "Bom Jesus - Caucaia",
-        "bairro": "PARQUE SOLEDADE",
-        "municipality": "Caucaia",
-        "faction": "CV",
-        "risk_score": 70.554,
-        "score": 70.554,
-        "region": "rmf",
-        "parent_area": "PARQUE SOLEDADE",
-        "parent_risk_score": 91.7,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 0.522,
-        "nearby_streets_count": 1,
-        "nearby_streets": [
-          "BOM JESUS - CAUCAIA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.67954290909092,
-          -3.714925909090909
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "node_id": 68,
         "rank": 68,
-        "name": "Pato Selvagem",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 70.334,
-        "score": 70.334,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 5.942,
-        "nearby_streets_count": 12,
-        "nearby_streets": [
-          "PATO SELVAGEM",
-          "RUA FLÔR PRIMAVERA",
-          "RUA FLÔR MARGARIDA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.675674307692304,
-          -3.9126038076923075
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 69,
-        "rank": 69,
         "name": "Residencial Dummar 1",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 70.267,
-        "score": 70.267,
+        "risk_score": 61.902,
+        "score": 61.902,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 6.213,
@@ -2314,7 +2280,7 @@
           "RESIDENCIAL DUMMAR 3"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.802387"
       },
       "geometry": {
         "type": "Point",
@@ -2327,28 +2293,62 @@
     {
       "type": "Feature",
       "properties": {
+        "node_id": 69,
+        "rank": 69,
+        "name": "Pato Selvagem",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 61.804,
+        "score": 61.804,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 5.942,
+        "nearby_streets_count": 12,
+        "nearby_streets": [
+          "PATO SELVAGEM",
+          "RUA FLÔR PRIMAVERA",
+          "RUA FLÔR MARGARIDA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.675674307692304,
+          -3.9126038076923075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "node_id": 70,
         "rank": 70,
         "name": "Campos do Jordão",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 69.934,
-        "score": 69.934,
+        "risk_score": 61.773,
+        "score": 61.773,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 5.831,
-        "nearby_streets_count": 17,
+        "local_street_pressure": 6.003,
+        "nearby_streets_count": 18,
         "nearby_streets": [
           "CAMPOS DO JORDÃO",
           "RESIDENCIAL PACATUBA 2",
           "RESIDENCIAL PACATUBA 1"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2367,11 +2367,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "Maracanaú",
         "faction": "CV",
-        "risk_score": 69.581,
-        "score": 69.581,
+        "risk_score": 61.07,
+        "score": 61.07,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 5.56,
@@ -2382,7 +2382,7 @@
           "JEREISSATI SETOR A - MARACANAÚ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2401,11 +2401,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 69.34,
-        "score": 69.34,
+        "risk_score": 60.976,
+        "score": 60.976,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 5.701,
@@ -2416,7 +2416,7 @@
           "RESIDENCIAL DUMMAR 3"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2435,11 +2435,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 69.064,
-        "score": 69.064,
+        "risk_score": 60.702,
+        "score": 60.702,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 5.551,
@@ -2450,7 +2450,7 @@
           "RESIDENCIAL DUMMAR 1"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2469,11 +2469,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 68.846,
-        "score": 68.846,
+        "risk_score": 60.241,
+        "score": 60.241,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 4.977,
@@ -2484,7 +2484,7 @@
           "RUA CINCO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2503,11 +2503,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 68.626,
-        "score": 68.626,
+        "risk_score": 59.55,
+        "score": 59.55,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 3.978,
@@ -2518,7 +2518,7 @@
           "RUA JOSEFINA LIBERATO RODRIGUES"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2537,11 +2537,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 67.899,
-        "score": 67.899,
+        "risk_score": 59.393,
+        "score": 59.393,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 4.637,
@@ -2552,7 +2552,7 @@
           "VILA DAS FLORES"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2567,49 +2567,15 @@
       "properties": {
         "node_id": 77,
         "rank": 77,
-        "name": "Alvorada (Maracanaú)",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 67.603,
-        "score": 67.603,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.257,
-        "nearby_streets_count": 12,
-        "nearby_streets": [
-          "ALVORADA (MARACANAÚ)",
-          "RUA SABINO CHAGAS",
-          "RUA PADRE CÍCERO ROMÃO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.59164499999999,
-          -3.8898429473684217
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 78,
-        "rank": 78,
         "name": "Portelinha",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 67.347,
-        "score": 67.347,
+        "risk_score": 58.989,
+        "score": 58.989,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 4.605,
@@ -2620,7 +2586,7 @@
           "RODOVIA SENADOR ALMIR PINTO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2633,17 +2599,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 79,
-        "rank": 79,
+        "node_id": 78,
+        "rank": 78,
         "name": "Comunidade do Pau Serrado",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 67.217,
-        "score": 67.217,
+        "risk_score": 58.743,
+        "score": 58.743,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 4.317,
@@ -2654,7 +2620,7 @@
           "RUA PEDRO ALVES DA CUNHA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2667,17 +2633,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 80,
-        "rank": 80,
+        "node_id": 79,
+        "rank": 79,
         "name": "Mutirão",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 66.923,
-        "score": 66.923,
+        "risk_score": 58.512,
+        "score": 58.512,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 4.272,
@@ -2688,7 +2654,7 @@
           "LUZARDO VIANA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2701,17 +2667,51 @@
     {
       "type": "Feature",
       "properties": {
+        "node_id": 80,
+        "rank": 80,
+        "name": "Alvorada (Maracanaú)",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 58.446,
+        "score": 58.446,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 3.257,
+        "nearby_streets_count": 12,
+        "nearby_streets": [
+          "ALVORADA (MARACANAÚ)",
+          "RUA SABINO CHAGAS",
+          "RUA PADRE CÍCERO ROMÃO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.59164499999999,
+          -3.8898429473684217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "node_id": 81,
         "rank": 81,
         "name": "Urucara",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 66.489,
-        "score": 66.489,
+        "risk_score": 58.103,
+        "score": 58.103,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 4.078,
@@ -2722,7 +2722,7 @@
           "ALTA DELTA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2741,11 +2741,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 66.402,
-        "score": 66.402,
+        "risk_score": 58.037,
+        "score": 58.037,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 4.068,
@@ -2756,7 +2756,7 @@
           "VILA SÃO JOSÉ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2771,94 +2771,26 @@
       "properties": {
         "node_id": 83,
         "rank": 83,
-        "name": "Quadras do Luzardo Viana",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 66.039,
-        "score": 66.039,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.816,
-        "nearby_streets_count": 11,
-        "nearby_streets": [
-          "QUADRAS DO LUZARDO VIANA",
-          "MUTIRÃO",
-          "COMUNIDADE DO PAU SERRADO"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.64728139999999,
-          -3.8665042400000003
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 84,
-        "rank": 84,
-        "name": "Maracananzinho",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 65.957,
-        "score": 65.957,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.77,
-        "nearby_streets_count": 13,
-        "nearby_streets": [
-          "MARACANANZINHO",
-          "RESIDENCIAL/JABUTI - MARACANAÚ",
-          "PIRATININGA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.634940125,
-          -3.86622125
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 85,
-        "rank": 85,
         "name": "Multirão - Maracanaú",
         "bairro": "MARACANAÚ",
         "municipality": "Maracanaú",
         "faction": "CV",
-        "risk_score": 65.642,
-        "score": 65.642,
+        "risk_score": 57.834,
+        "score": 57.834,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.622,
-        "nearby_streets_count": 11,
+        "local_street_pressure": 3.938,
+        "nearby_streets_count": 12,
         "nearby_streets": [
           "MULTIRÃO - MARACANAÚ",
           "RUA LUÍS GIRÃO",
           "GRUTA - COLÔNIA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2871,17 +2803,85 @@
     {
       "type": "Feature",
       "properties": {
+        "node_id": 84,
+        "rank": 84,
+        "name": "Quadras do Luzardo Viana",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 57.647,
+        "score": 57.647,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 3.816,
+        "nearby_streets_count": 11,
+        "nearby_streets": [
+          "QUADRAS DO LUZARDO VIANA",
+          "MUTIRÃO",
+          "COMUNIDADE DO PAU SERRADO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.64728139999999,
+          -3.8665042400000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 85,
+        "rank": 85,
+        "name": "Maracananzinho",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 57.565,
+        "score": 57.565,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 3.77,
+        "nearby_streets_count": 13,
+        "nearby_streets": [
+          "MARACANANZINHO",
+          "RESIDENCIAL/JABUTI - MARACANAÚ",
+          "PIRATININGA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.634940125,
+          -3.86622125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "node_id": 86,
         "rank": 86,
         "name": "Horto",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 65.53,
-        "score": 65.53,
+        "risk_score": 56.885,
+        "score": 56.885,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 3.061,
@@ -2892,7 +2892,7 @@
           "PLANALTO VERDE"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2911,11 +2911,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "Maracanaú",
         "faction": "CV",
-        "risk_score": 65.39,
-        "score": 65.39,
+        "risk_score": 56.564,
+        "score": 56.564,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 2.647,
@@ -2926,7 +2926,7 @@
           "RUA VINTE E UM"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -2941,94 +2941,26 @@
       "properties": {
         "node_id": 88,
         "rank": 88,
-        "name": "Serra Pelada",
-        "bairro": "MARACANAÚ",
-        "municipality": "MARACANAU",
-        "faction": "CV",
-        "risk_score": 64.73,
-        "score": 64.73,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 3.143,
-        "nearby_streets_count": 8,
-        "nearby_streets": [
-          "SERRA PELADA",
-          "NOVO PARQUE IRACEMA - ALTO DO JOÃO GRANDE",
-          "ALTA DELTA"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.69774353125,
-          -3.9165278437500004
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 89,
-        "rank": 89,
-        "name": "Mucunã - Maracanaú",
-        "bairro": "MARACANAÚ",
-        "municipality": "Maracanaú",
-        "faction": "CV",
-        "risk_score": 64.505,
-        "score": 64.505,
-        "region": "rmf",
-        "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
-        "parent_risk_level": "crítico",
-        "parent_status": "CRÍTICO",
-        "local_street_pressure": 2.544,
-        "nearby_streets_count": 8,
-        "nearby_streets": [
-          "MUCUNÃ - MARACANAÚ",
-          "ALTO DA ALVORADA - MUCUNÃ",
-          "PAPOCO - MUCUNÃ"
-        ],
-        "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -38.65635572549021,
-          -3.8460578431372547
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "node_id": 90,
-        "rank": 90,
         "name": "Velho Timbó",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 63.424,
-        "score": 63.424,
+        "risk_score": 56.465,
+        "score": 56.465,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
-        "local_street_pressure": 1.362,
-        "nearby_streets_count": 4,
+        "local_street_pressure": 2.456,
+        "nearby_streets_count": 6,
         "nearby_streets": [
+          "AVENIDA CENTRAL",
           "VELHO TIMBÓ",
-          "AVENIDA JOSÉ GUILHERME",
-          "AVENIDA B"
+          "RUA TRÊS (LOT TORRÕES)"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3041,17 +2973,85 @@
     {
       "type": "Feature",
       "properties": {
+        "node_id": 89,
+        "rank": 89,
+        "name": "Serra Pelada",
+        "bairro": "MARACANAÚ",
+        "municipality": "MARACANAU",
+        "faction": "CV",
+        "risk_score": 56.367,
+        "score": 56.367,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 3.143,
+        "nearby_streets_count": 8,
+        "nearby_streets": [
+          "SERRA PELADA",
+          "NOVO PARQUE IRACEMA - ALTO DO JOÃO GRANDE",
+          "ALTA DELTA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.69774353125,
+          -3.9165278437500004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 90,
+        "rank": 90,
+        "name": "Mucunã - Maracanaú",
+        "bairro": "MARACANAÚ",
+        "municipality": "Maracanaú",
+        "faction": "CV",
+        "risk_score": 55.887,
+        "score": 55.887,
+        "region": "rmf",
+        "parent_area": "MARACANAÚ",
+        "parent_risk_score": 65.8,
+        "parent_risk_level": "crítico",
+        "parent_status": "CRÍTICO",
+        "local_street_pressure": 2.544,
+        "nearby_streets_count": 8,
+        "nearby_streets": [
+          "MUCUNÃ - MARACANAÚ",
+          "ALTO DA ALVORADA - MUCUNÃ",
+          "PAPOCO - MUCUNÃ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.65635572549021,
+          -3.8460578431372547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "node_id": 91,
         "rank": 91,
         "name": "Olho D’Água",
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 62.699,
-        "score": 62.699,
+        "risk_score": 54.084,
+        "score": 54.084,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.546,
@@ -3062,7 +3062,7 @@
           "HORTO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3081,11 +3081,11 @@
         "bairro": "ALTO ALEGRE II",
         "municipality": "Maracanaú",
         "faction": "CV",
-        "risk_score": 62.177,
-        "score": 62.177,
+        "risk_score": 53.797,
+        "score": 53.797,
         "region": "rmf",
         "parent_area": "ALTO ALEGRE II",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.697,
@@ -3096,7 +3096,7 @@
           "COMUNIDADE DA CENTRAL  - JAÇANAÚ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3115,11 +3115,11 @@
         "bairro": "ALTO ALEGRE II",
         "municipality": "Maracanaú",
         "faction": "CV",
-        "risk_score": 62.1,
-        "score": 62.1,
+        "risk_score": 53.661,
+        "score": 53.661,
         "region": "rmf",
         "parent_area": "ALTO ALEGRE II",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.542,
@@ -3130,7 +3130,7 @@
           "AREA SEM NOME"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3149,11 +3149,11 @@
         "bairro": "MARACANAÚ",
         "municipality": "MARACANAU",
         "faction": "CV",
-        "risk_score": 61.451,
-        "score": 61.451,
+        "risk_score": 53.005,
+        "score": 53.005,
         "region": "rmf",
         "parent_area": "MARACANAÚ",
-        "parent_risk_score": 77.4,
+        "parent_risk_score": 65.8,
         "parent_risk_level": "crítico",
         "parent_status": "CRÍTICO",
         "local_street_pressure": 1.17,
@@ -3164,7 +3164,7 @@
           "TV JOÃO FERREIRA DE ALENCAR 2"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3179,15 +3179,661 @@
       "properties": {
         "node_id": 95,
         "rank": 95,
+        "name": "Tabatinga",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 34.56,
+        "score": 34.56,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 4.595,
+        "nearby_streets_count": 9,
+        "nearby_streets": [
+          "TABATINGA",
+          "AVENIDA TABATINGA",
+          "RUA JOÃO UCHOA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.69608606349206,
+          -3.95539238095238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 96,
+        "rank": 96,
+        "name": "Morro do Macaco",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 34.045,
+        "score": 34.045,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 4.884,
+        "nearby_streets_count": 8,
+        "nearby_streets": [
+          "MORRO DO MACACO",
+          "RUA RUBENS CARVALHO",
+          "RUA JOÃO UCHOA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.69842306666667,
+          -3.957983533333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 97,
+        "rank": 97,
+        "name": "Pavuna",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 33.173,
+        "score": 33.173,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.629,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "PAVUNA",
+          "AVENIDA JOSÉ GUILHERME",
+          "FAVELA DA CATITA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.597941728813566,
+          -3.915259542372881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 98,
+        "rank": 98,
+        "name": "Parque Aratanha",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 32.522,
+        "score": 32.522,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.968,
+        "nearby_streets_count": 8,
+        "nearby_streets": [
+          "PARQUE ARATANHA",
+          "SÃO JOSÉ",
+          "PRACINHA- PACATUBA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.612764285714285,
+          -3.9787495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 99,
+        "rank": 99,
+        "name": "Sem Terra - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 32.247,
+        "score": 32.247,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 8.78,
+        "nearby_streets_count": 21,
+        "nearby_streets": [
+          "SEM TERRA - AQUIRAZ",
+          "RUA LUIZ SILVA",
+          "VILA DA PRATA - AQUIRAZ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.377721461538464,
+          -3.9040463076923078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 100,
+        "rank": 100,
+        "name": "Quiobal - Pacatuba",
+        "bairro": "PACATUBA",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 31.922,
+        "score": 31.922,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.707,
+        "nearby_streets_count": 6,
+        "nearby_streets": [
+          "QUIOBAL - PACATUBA",
+          "BAIRRO ALTO SÃO JOÃO",
+          "RUA LUIS MANOEL DOS SANTOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.619269880000004,
+          -3.9991833199999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 101,
+        "rank": 101,
+        "name": "Vila Da Prata - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 31.91,
+        "score": 31.91,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 8.656,
+        "nearby_streets_count": 22,
+        "nearby_streets": [
+          "VILA DA PRATA - AQUIRAZ",
+          "VILA DA PRATA",
+          "RUA SARDINHA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.3781196,
+          -3.9022949333333328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 102,
+        "rank": 102,
+        "name": "Favela da Catita",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 31.776,
+        "score": 31.776,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.592,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "FAVELA DA CATITA",
+          "FAVELA DO VERDÃO",
+          "RUA SENADOR POMPÉU"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.597913500000004,
+          -3.9208922857142867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 103,
+        "rank": 103,
+        "name": "Favela do Verdão",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 31.647,
+        "score": 31.647,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.504,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "FAVELA DO VERDÃO",
+          "FAVELA DA CATITA",
+          "PAVUNA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.60201171428571,
+          -3.919836285714286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 104,
+        "rank": 104,
+        "name": "Pracinha- Pacatuba",
+        "bairro": "PACATUBA",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 31.577,
+        "score": 31.577,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.46,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "PRACINHA- PACATUBA",
+          "PIRIPAU",
+          "PARQUE ARATANHA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61632533333333,
+          -3.981352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 105,
+        "rank": 105,
+        "name": "Piripau",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 31.511,
+        "score": 31.511,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.496,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "PIRIPAU",
+          "PRACINHA- PACATUBA",
+          "SÃO JOSÉ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61754835294117,
+          -3.9805155294117647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 106,
+        "rank": 106,
+        "name": "Bairro Alto São João",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 30.954,
+        "score": 30.954,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 2.984,
+        "nearby_streets_count": 5,
+        "nearby_streets": [
+          "BAIRRO ALTO SÃO JOÃO",
+          "QUIOBAL - PACATUBA",
+          "BECO DA MACUMBA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.622191375,
+          -3.9970976428571423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 107,
+        "rank": 107,
+        "name": "São José",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 30.905,
+        "score": 30.905,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.076,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "SÃO JOSÉ",
+          "PARQUE ARATANHA",
+          "SÃO GREGÓRIO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61360676470589,
+          -3.9758302352941173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 108,
+        "rank": 108,
+        "name": "Beco da Macumba",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 30.709,
+        "score": 30.709,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 3.05,
+        "nearby_streets_count": 8,
+        "nearby_streets": [
+          "BECO DA MACUMBA",
+          "QUIOBAL - PACATUBA",
+          "BAIRRO ALTO SÃO JOÃO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.616183899999996,
+          -3.9926936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 109,
+        "rank": 109,
+        "name": "Bairro Quandú",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 30.14,
+        "score": 30.14,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 2.392,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "BAIRRO QUANDÚ",
+          "RUA JOSÉ GOMES DE OLIVEIRA",
+          "AVENIDA ADALTO MEDEIROS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.617833933333344,
+          -4.0105579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 110,
+        "rank": 110,
+        "name": "São Gregório",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 30.054,
+        "score": 30.054,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 2.527,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "SÃO GREGÓRIO",
+          "PARQUE ARATANHA",
+          "SÃO JOSÉ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.608275687500004,
+          -3.9756806249999985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 111,
+        "rank": 111,
+        "name": "São Bento- Pacatuba",
+        "bairro": "PACATUBA",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 29.965,
+        "score": 29.965,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 2.481,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "SÃO BENTO- PACATUBA",
+          "PARQUE ARATANHA",
+          "SÃO GREGÓRIO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.60731537837839,
+          -3.9835828648648643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 112,
+        "rank": 112,
+        "name": "Monguba",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 29.719,
+        "score": 29.719,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 1.997,
+        "nearby_streets_count": 6,
+        "nearby_streets": [
+          "MONGUBA",
+          "PONTA DA SERRA DE PITAGUARI",
+          "RUA PEDRO ALVARES CABRAL"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.60384694736842,
+          -3.9319844210526327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 113,
+        "rank": 113,
+        "name": "Rabo da Gata",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 29.453,
+        "score": 29.453,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 2.33,
+        "nearby_streets_count": 6,
+        "nearby_streets": [
+          "RABO DA GATA",
+          "VILA RICA - PACATUBA",
+          "SÃO GREGÓRIO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61290124999999,
+          -3.9646503749999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 114,
+        "rank": 114,
         "name": "Cruzeiro - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 52.944,
-        "score": 52.944,
+        "risk_score": 29.383,
+        "score": 29.383,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 9.989,
@@ -3198,7 +3844,7 @@
           "RUA OSVALDO CRUZ"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3211,17 +3857,252 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 96,
-        "rank": 96,
+        "node_id": 115,
+        "rank": 115,
+        "name": "Cachoeira do Paraíso - Pacatuba",
+        "bairro": "PACATUBA",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 28.507,
+        "score": 28.507,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 1.817,
+        "nearby_streets_count": 3,
+        "nearby_streets": [
+          "CACHOEIRA DO PARAÍSO - PACATUBA",
+          "RODOVIA CE ZERO VINTE UM",
+          "BAIRRO QUANDÚ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.62847906666668,
+          -4.013121777777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 116,
+        "rank": 116,
+        "name": "Ponta da Serra de Pitaguari",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 28.402,
+        "score": 28.402,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 1.375,
+        "nearby_streets_count": 4,
+        "nearby_streets": [
+          "PONTA DA SERRA DE PITAGUARI",
+          "MONGUBA",
+          "AREA SEM NOME"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.61099531914894,
+          -3.938971106382979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 117,
+        "rank": 117,
+        "name": "Bairro do Cemitério",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 28.362,
+        "score": 28.362,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 6.626,
+        "nearby_streets_count": 18,
+        "nearby_streets": [
+          "BAIRRO DO CEMITÉRIO",
+          "RUA EUDES DE FREITAS FAÇANHA",
+          "RUA PEDRO BRASIL"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.38676467741935,
+          -3.9015492258064515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 118,
+        "rank": 118,
+        "name": "Vila Rica - Pacatuba",
+        "bairro": "PACATUBA",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 28.063,
+        "score": 28.063,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 1.426,
+        "nearby_streets_count": 3,
+        "nearby_streets": [
+          "VILA RICA - PACATUBA",
+          "AREA SEM NOME",
+          "RABO DA GATA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.606548545454544,
+          -3.9572333636363637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 119,
+        "rank": 119,
+        "name": "Gruta - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 27.78,
+        "score": 27.78,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 6.343,
+        "nearby_streets_count": 18,
+        "nearby_streets": [
+          "GRUTA - AQUIRAZ",
+          "AVENIDA NOSSA SENHORA DE LURDES",
+          "DIVINEIA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.386647187499996,
+          -3.9092983125000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 120,
+        "rank": 120,
+        "name": "Bairro São Luís - Pacatuba",
+        "bairro": "PACATUBA",
+        "municipality": "Pacatuba",
+        "faction": "CV",
+        "risk_score": 27.752,
+        "score": 27.752,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 1.354,
+        "nearby_streets_count": 2,
+        "nearby_streets": [
+          "BAIRRO SÃO LUÍS - PACATUBA",
+          "SÃO BENTO- PACATUBA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.59141088888889,
+          -3.9793777777777777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 121,
+        "rank": 121,
+        "name": "Barragem Santo Antônio",
+        "bairro": "PACATUBA",
+        "municipality": "PACATUBA",
+        "faction": "CV",
+        "risk_score": 27.747,
+        "score": 27.747,
+        "region": "rmf",
+        "parent_area": "PACATUBA",
+        "parent_risk_score": 30.4,
+        "parent_risk_level": "alto",
+        "parent_status": "ALTO",
+        "local_street_pressure": 1.312,
+        "nearby_streets_count": 1,
+        "nearby_streets": [
+          "BARRAGEM SANTO ANTÔNIO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.64323738095239,
+          -3.9403979642857156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 122,
+        "rank": 122,
         "name": "Estação - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 50.305,
-        "score": 50.305,
+        "risk_score": 26.856,
+        "score": 26.856,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 8.731,
@@ -3232,7 +4113,7 @@
           "RUA JOSÉ AIRTON TEIXEIRA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3245,17 +4126,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 97,
-        "rank": 97,
+        "node_id": 123,
+        "rank": 123,
         "name": "Maranhão - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 50.009,
-        "score": 50.009,
+        "risk_score": 26.399,
+        "score": 26.399,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 8.268,
@@ -3266,7 +4147,7 @@
           "RUA SEBASTIÃO GONÇALVES"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3279,17 +4160,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 98,
-        "rank": 98,
+        "node_id": 124,
+        "rank": 124,
         "name": "São Francisco - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 49.908,
-        "score": 49.908,
+        "risk_score": 26.375,
+        "score": 26.375,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 8.355,
@@ -3300,7 +4181,7 @@
           "RUA JOAQUIM RODRIGUES TEIXEIRA DE MENEZES"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3313,17 +4194,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 99,
-        "rank": 99,
+        "node_id": 125,
+        "rank": 125,
         "name": "Alto Alegre - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 49.565,
-        "score": 49.565,
+        "risk_score": 26.111,
+        "score": 26.111,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 8.313,
@@ -3334,7 +4215,7 @@
           "RUA MANOEL MOURA NEGRÃO"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3347,17 +4228,51 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 100,
-        "rank": 100,
+        "node_id": 126,
+        "rank": 126,
+        "name": "Sol Nascente - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 25.883,
+        "score": 25.883,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 4.707,
+        "nearby_streets_count": 14,
+        "nearby_streets": [
+          "SOL NASCENTE - AQUIRAZ",
+          "RUA ALMIR FILHO",
+          "RUA PLANALTO DO SOL"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.377781066666664,
+          -3.915501466666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 127,
+        "rank": 127,
         "name": "Amontada - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 49.351,
-        "score": 49.351,
+        "risk_score": 25.877,
+        "score": 25.877,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 8.157,
@@ -3368,7 +4283,7 @@
           "RUA FIRMINO MARTINS"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3381,17 +4296,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 101,
-        "rank": 101,
+        "node_id": 128,
+        "rank": 128,
         "name": "Novo Horizonte - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 48.838,
-        "score": 48.838,
+        "risk_score": 25.364,
+        "score": 25.364,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 7.873,
@@ -3402,7 +4317,7 @@
           "SÃO FRANCISCO - ITAPIPOCA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3415,17 +4330,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 102,
-        "rank": 102,
+        "node_id": 129,
+        "rank": 129,
         "name": "Sanharão - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 47.785,
-        "score": 47.785,
+        "risk_score": 24.302,
+        "score": 24.302,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 7.269,
@@ -3436,7 +4351,7 @@
           "BOA VISTA - ITAPIPOCA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3449,17 +4364,51 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 103,
-        "rank": 103,
+        "node_id": 130,
+        "rank": 130,
+        "name": "Divineia",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 23.871,
+        "score": 23.871,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 4.07,
+        "nearby_streets_count": 13,
+        "nearby_streets": [
+          "DIVINEIA",
+          "GRUTA - AQUIRAZ",
+          "NOVO RUMO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.38566033333334,
+          -3.914011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 131,
+        "rank": 131,
         "name": "Conj. Geraldo G. Azavedo - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 47.23,
-        "score": 47.23,
+        "risk_score": 23.706,
+        "score": 23.706,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 6.886,
@@ -3470,7 +4419,7 @@
           "SÃO FRANCISCO - ITAPIPOCA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3483,17 +4432,17 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 104,
-        "rank": 104,
+        "node_id": 132,
+        "rank": 132,
         "name": "Violete - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 47.123,
-        "score": 47.123,
+        "risk_score": 23.522,
+        "score": 23.522,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 6.683,
@@ -3504,7 +4453,7 @@
           "NOVO AMERICA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3517,17 +4466,85 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 105,
-        "rank": 105,
+        "node_id": 133,
+        "rank": 133,
+        "name": "Alto Alegre- Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 23.506,
+        "score": 23.506,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 3.871,
+        "nearby_streets_count": 11,
+        "nearby_streets": [
+          "ALTO ALEGRE- AQUIRAZ",
+          "AVENIDA TORRES DE MELO",
+          "RUA MANUEL ASSUNÇÃO PÍRES"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.393441947368416,
+          -3.9050998947368414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 134,
+        "rank": 134,
+        "name": "Novo Rumo",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 23.22,
+        "score": 23.22,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 3.629,
+        "nearby_streets_count": 10,
+        "nearby_streets": [
+          "NOVO RUMO",
+          "RUA NOSSA SENHORA LOURDES",
+          "RUA JOÃO DE CASTRO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.384965333333334,
+          -3.9206528666666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 135,
+        "rank": 135,
         "name": "Boa Vista - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 46.428,
-        "score": 46.428,
+        "risk_score": 22.965,
+        "score": 22.965,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 6.554,
@@ -3538,7 +4555,7 @@
           "RUA CHICO DE SOUSA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3551,17 +4568,51 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 106,
-        "rank": 106,
+        "node_id": 136,
+        "rank": 136,
+        "name": "Telha",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 22.632,
+        "score": 22.632,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 3.042,
+        "nearby_streets_count": 6,
+        "nearby_streets": [
+          "TELHA",
+          "RUA Fᶜº MOREIRA ALVES",
+          "RUA JOSÉ AMORA MOREIRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.46968506451613,
+          -3.963179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 137,
+        "rank": 137,
         "name": "Mourão - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 45.962,
-        "score": 45.962,
+        "risk_score": 22.48,
+        "score": 22.48,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 6.262,
@@ -3572,7 +4623,7 @@
           "SÃO FRANCISCO - ITAPIPOCA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3585,17 +4636,487 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 107,
-        "rank": 107,
+        "node_id": 138,
+        "rank": 138,
+        "name": "Bairro do Machuca",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 22.105,
+        "score": 22.105,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.024,
+        "nearby_streets_count": 2,
+        "nearby_streets": [
+          "BAIRRO DO MACHUCA",
+          "NOVO AQUIRAZ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.385119696629204,
+          -3.9389944157303374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 139,
+        "rank": 139,
+        "name": "Chácara da Prainha ou Portelinha",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 21.964,
+        "score": 21.964,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 2.676,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "CHÁCARA DA PRAINHA OU PORTELINHA",
+          "AVENIDA BONITO",
+          "RUA GOLFINHOS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.368618344827595,
+          -3.9054809999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 140,
+        "rank": 140,
+        "name": "Novo Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 21.608,
+        "score": 21.608,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 2.719,
+        "nearby_streets_count": 8,
+        "nearby_streets": [
+          "NOVO AQUIRAZ",
+          "RUA JOÃO DE CASTRO",
+          "NOVO RUMO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.38566230434783,
+          -3.929241347826088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 141,
+        "rank": 141,
+        "name": "Distrito de Prainha",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 21.377,
+        "score": 21.377,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 2.27,
+        "nearby_streets_count": 5,
+        "nearby_streets": [
+          "DISTRITO DE PRAINHA",
+          "RUA JOÃO TOMÉ DOS SANTOS",
+          "RUA SÃO CAETANO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.350489542857154,
+          -3.9031485142857134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 142,
+        "rank": 142,
+        "name": "Camará",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 21.121,
+        "score": 21.121,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 2.065,
+        "nearby_streets_count": 5,
+        "nearby_streets": [
+          "CAMARÁ",
+          "RUA ALDENORA CARDOSO PORTO",
+          "RUA JOSÉ AMORA MOREIRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.47032310000001,
+          -3.957569649999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 143,
+        "rank": 143,
+        "name": "Berra Bode",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 21.04,
+        "score": 21.04,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 2.489,
+        "nearby_streets_count": 7,
+        "nearby_streets": [
+          "BERRA BODE",
+          "NOVO RUMO",
+          "RUA NOSSA SENHORA LOURDES"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.39268379999999,
+          -3.9211143999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 144,
+        "rank": 144,
+        "name": "Pingo De Ouro - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 20.874,
+        "score": 20.874,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.369,
+        "nearby_streets_count": 3,
+        "nearby_streets": [
+          "PINGO DE OURO - AQUIRAZ",
+          "RUA PINGO DE OURO",
+          "PATACAS"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.35893891176471,
+          -3.981120382352942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 145,
+        "rank": 145,
+        "name": "Vila Pagã - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 20.625,
+        "score": 20.625,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 0.79,
+        "nearby_streets_count": 1,
+        "nearby_streets": [
+          "VILA PAGÃ - AQUIRAZ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.36179326666668,
+          -3.9610897000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 146,
+        "rank": 146,
+        "name": "Bairro do Piau",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 20.57,
+        "score": 20.57,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.803,
+        "nearby_streets_count": 5,
+        "nearby_streets": [
+          "BAIRRO DO PIAU",
+          "RUA DOS BANDEIRANTES",
+          "SOL NASCENTE - AQUIRAZ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.37036207692308,
+          -3.920935884615385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 147,
+        "rank": 147,
+        "name": "Iguapé",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 20.127,
+        "score": 20.127,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.713,
+        "nearby_streets_count": 4,
+        "nearby_streets": [
+          "RUA POSSIDÔNIO SOARES",
+          "IGUAPÉ",
+          "RUA SÃO JOÃO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.289962304347824,
+          -3.9439788695652185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 148,
+        "rank": 148,
+        "name": "Praia do Japão - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 19.862,
+        "score": 19.862,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.942,
+        "nearby_streets_count": 4,
+        "nearby_streets": [
+          "PRAIA DO JAPÃO - AQUIRAZ",
+          "RUA ESTRELA DO MAR",
+          "TRAVESSA JANGADA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.35707856,
+          -3.89468488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 149,
+        "rank": 149,
+        "name": "Praia do Presídio",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 19.721,
+        "score": 19.721,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.456,
+        "nearby_streets_count": 2,
+        "nearby_streets": [
+          "PRAIA DO PRESÍDIO",
+          "RUA DO JANGADEIRO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.311465999999996,
+          -3.9347746666666668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 150,
+        "rank": 150,
+        "name": "Novo iguape",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 19.716,
+        "score": 19.716,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 0.39,
+        "nearby_streets_count": 2,
+        "nearby_streets": [
+          "NOVO IGUAPE",
+          "PRAIA DO PRESÍDIO"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.31428258333334,
+          -3.9486580833333327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 151,
+        "rank": 151,
+        "name": "Patacas",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 19.25,
+        "score": 19.25,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.371,
+        "nearby_streets_count": 2,
+        "nearby_streets": [
+          "PATACAS",
+          "PINGO DE OURO - AQUIRAZ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.35005658333334,
+          -3.9938812499999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 152,
+        "rank": 152,
         "name": "Urbano Teixeira - Itapipoca",
         "bairro": "ITAPIPOCA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 42.486,
-        "score": 42.486,
+        "risk_score": 19.006,
+        "score": 19.006,
         "region": "rmf",
         "parent_area": "ITAPIPOCA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 4.336,
@@ -3606,7 +5127,7 @@
           "RUA VICENTE MOURA VIANA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3619,17 +5140,182 @@
     {
       "type": "Feature",
       "properties": {
-        "node_id": 108,
-        "rank": 108,
+        "node_id": 153,
+        "rank": 153,
+        "name": "Jenipapeiro - Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "Aquiraz",
+        "faction": "CV",
+        "risk_score": 18.964,
+        "score": 18.964,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.084,
+        "nearby_streets_count": 3,
+        "nearby_streets": [
+          "JENIPAPEIRO - AQUIRAZ",
+          "RUA BOM JESUS DO JENIPAPEIRO",
+          "AREA SEM NOME"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.40469420370369,
+          -3.9708663888888887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 154,
+        "rank": 154,
+        "name": "Sítio Guarda",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 18.301,
+        "score": 18.301,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 0.944,
+        "nearby_streets_count": 1,
+        "nearby_streets": [
+          "SÍTIO GUARDA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.423482931034485,
+          -4.035017379310345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 155,
+        "rank": 155,
+        "name": "Tapera de Aquiraz",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 18.255,
+        "score": 18.255,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 0.761,
+        "nearby_streets_count": 2,
+        "nearby_streets": [
+          "TAPERA DE AQUIRAZ",
+          "VILA PAGÃ - AQUIRAZ"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.3499459375,
+          -3.9479729218750013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 156,
+        "rank": 156,
+        "name": "Ribeira",
+        "bairro": "AQUIRAZ",
+        "municipality": "AQUIRAZ",
+        "faction": "CV",
+        "risk_score": 18.105,
+        "score": 18.105,
+        "region": "rmf",
+        "parent_area": "AQUIRAZ",
+        "parent_risk_score": 18.0,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 0.956,
+        "nearby_streets_count": 1,
+        "nearby_streets": [
+          "RIBEIRA"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.44152162500001,
+          -3.98041753125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 157,
+        "rank": 157,
+        "name": "Granja",
+        "bairro": "GRANJA",
+        "municipality": "GRANJA LISBOA",
+        "faction": "CV",
+        "risk_score": 14.153,
+        "score": 14.153,
+        "region": "rmf",
+        "parent_area": "GRANJA",
+        "parent_risk_score": 10.7,
+        "parent_risk_level": "moderado",
+        "parent_status": "MODERADO",
+        "local_street_pressure": 1.292,
+        "nearby_streets_count": 3,
+        "nearby_streets": [
+          "GRANJA",
+          "CUMARU",
+          "BANGUÊ I"
+        ],
+        "is_tactical": true,
+        "generated_at": "2026-12-07T10:55:26.803928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.46301473529411,
+          -4.190890470588236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "node_id": 158,
+        "rank": 158,
         "name": "Dos Pico - Itapipoca",
         "bairro": "URUBURETAMA",
         "municipality": "Itapipoca",
         "faction": "PCC",
-        "risk_score": 37.034,
-        "score": 37.034,
+        "risk_score": 13.134,
+        "score": 13.134,
         "region": "rmf",
         "parent_area": "URUBURETAMA",
-        "parent_risk_score": 43.2,
+        "parent_risk_score": 10.7,
         "parent_risk_level": "moderado",
         "parent_status": "MODERADO",
         "local_street_pressure": 0.528,
@@ -3638,7 +5324,7 @@
           "DOS PICO - ITAPIPOCA"
         ],
         "is_tactical": true,
-        "generated_at": "2026-11-15T17:49:16.353743"
+        "generated_at": "2026-12-07T10:55:26.803928"
       },
       "geometry": {
         "type": "Point",
@@ -3650,10 +5336,10 @@
     }
   ],
   "metadata": {
-    "total": 108,
+    "total": 158,
     "source": "Sentinela Micronodes Dynamic Overlay",
-    "threshold_min_score": 31.0,
-    "generated_at": "2026-11-15T17:49:16.355995",
+    "threshold_min_score": 10.0,
+    "generated_at": "2026-12-07T10:55:26.803928",
     "region": "rmf"
   }
 }

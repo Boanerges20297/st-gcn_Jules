@@ -1,0 +1,201 @@
+{
+  "method": "frozen ST-GAT; direct rank score log(rate) + linear correction over causal error, under-ranking, graph residual and temporal features; stochastic Plackett-Luce slate policy gradient; delayed rewards; tuning Jan-Aug; reused exploratory Sep-Nov",
+  "horizons": {
+    "1": {
+      "config": {
+        "lr": 0.04,
+        "temp": 0.6,
+        "decay": 0.98,
+        "seeds": 3,
+        "candidates": 12
+      },
+      "seeds_holdout": [
+        {
+          "windows": 90,
+          "events": 54,
+          "captured10": 27,
+          "captured20": 33,
+          "capture10": 0.5,
+          "capture20": 0.6111111044883728,
+          "objective": 0.5555555555555556
+        },
+        {
+          "windows": 90,
+          "events": 54,
+          "captured10": 22,
+          "captured20": 27,
+          "capture10": 0.40740740299224854,
+          "capture20": 0.5,
+          "objective": 0.4537037037037037
+        },
+        {
+          "windows": 90,
+          "events": 54,
+          "captured10": 26,
+          "captured20": 33,
+          "capture10": 0.48148149251937866,
+          "capture20": 0.6111111044883728,
+          "objective": 0.5462962962962963
+        }
+      ],
+      "tune": {
+        "stgat": {
+          "windows": 243,
+          "events": 201,
+          "captured10": 70,
+          "captured20": 94,
+          "capture10": 0.34825870394706726,
+          "capture20": 0.46766167879104614,
+          "objective": 0.4079601990049751
+        },
+        "stgat_rl_rank": {
+          "windows": 243,
+          "events": 201,
+          "captured10": 69,
+          "captured20": 98,
+          "capture10": 0.34328359365463257,
+          "capture20": 0.4875621795654297,
+          "objective": 0.4154228855721393
+        }
+      },
+      "holdout": {
+        "stgat": {
+          "windows": 90,
+          "events": 54,
+          "captured10": 25,
+          "captured20": 29,
+          "capture10": 0.46296295523643494,
+          "capture20": 0.5370370149612427,
+          "objective": 0.5
+        },
+        "stgat_rl_rank": {
+          "windows": 90,
+          "events": 54,
+          "captured10": 24,
+          "captured20": 32,
+          "capture10": 0.4444444477558136,
+          "capture20": 0.5925925970077515,
+          "objective": 0.5185185185185185
+        }
+      },
+      "nonoverlap": {
+        "stgat": {
+          "windows": 90,
+          "events": 54,
+          "captured10": 25,
+          "captured20": 29,
+          "capture10": 0.46296295523643494,
+          "capture20": 0.5370370149612427,
+          "objective": 0.5
+        },
+        "stgat_rl_rank": {
+          "windows": 90,
+          "events": 54,
+          "captured10": 24,
+          "captured20": 32,
+          "capture10": 0.4444444477558136,
+          "capture20": 0.5925925970077515,
+          "objective": 0.5185185185185185
+        }
+      }
+    },
+    "2": {
+      "config": {
+        "lr": 0.002,
+        "temp": 0.6,
+        "decay": 0.98,
+        "seeds": 3,
+        "candidates": 12
+      },
+      "seeds_holdout": [
+        {
+          "windows": 90,
+          "events": 106,
+          "captured10": 50,
+          "captured20": 57,
+          "capture10": 0.4716981053352356,
+          "capture20": 0.5377358198165894,
+          "objective": 0.5047169811320755
+        },
+        {
+          "windows": 90,
+          "events": 106,
+          "captured10": 49,
+          "captured20": 56,
+          "capture10": 0.46226415038108826,
+          "capture20": 0.5283018946647644,
+          "objective": 0.49528301886792453
+        },
+        {
+          "windows": 90,
+          "events": 106,
+          "captured10": 50,
+          "captured20": 56,
+          "capture10": 0.4716981053352356,
+          "capture20": 0.5283018946647644,
+          "objective": 0.5
+        }
+      ],
+      "tune": {
+        "stgat": {
+          "windows": 242,
+          "events": 400,
+          "captured10": 139,
+          "captured20": 179,
+          "capture10": 0.3474999964237213,
+          "capture20": 0.44749999046325684,
+          "objective": 0.3975
+        },
+        "stgat_rl_rank": {
+          "windows": 242,
+          "events": 400,
+          "captured10": 139,
+          "captured20": 180,
+          "capture10": 0.3474999964237213,
+          "capture20": 0.44999998807907104,
+          "objective": 0.39875
+        }
+      },
+      "holdout": {
+        "stgat": {
+          "windows": 90,
+          "events": 106,
+          "captured10": 49,
+          "captured20": 57,
+          "capture10": 0.46226415038108826,
+          "capture20": 0.5377358198165894,
+          "objective": 0.5
+        },
+        "stgat_rl_rank": {
+          "windows": 90,
+          "events": 106,
+          "captured10": 50,
+          "captured20": 56,
+          "capture10": 0.4716981053352356,
+          "capture20": 0.5283018946647644,
+          "objective": 0.5
+        }
+      },
+      "nonoverlap": {
+        "stgat": {
+          "windows": 45,
+          "events": 52,
+          "captured10": 23,
+          "captured20": 27,
+          "capture10": 0.4423076808452606,
+          "capture20": 0.5192307829856873,
+          "objective": 0.4807692307692308
+        },
+        "stgat_rl_rank": {
+          "windows": 45,
+          "events": 52,
+          "captured10": 24,
+          "captured20": 27,
+          "capture10": 0.4615384638309479,
+          "capture20": 0.5192307829856873,
+          "objective": 0.49038461538461536
+        }
+      }
+    }
+  }
+}

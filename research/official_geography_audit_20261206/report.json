@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-06",
+  "source": "data\\raw\\dados_status_ocorrencias_gerais_ENRIQUECIDO.csv",
+  "backup": "data\\runtime\\research\\official_geography_audit_20261206\\backups\\enriched_before_20261206_181947_e9260d42951d.csv",
+  "rows_before": 130641,
+  "rows_after": 130641,
+  "sha256_before": "e9260d42951d224f5160df1cab97d98f8c001e3d9927f1d26eb7fd18380204a3",
+  "sha256_after": "c006f9298d37da40e104798b89047fbe3605a53ecaba71b6209c6ad20981387d",
+  "changed_columns": [
+    "bairro"
+  ],
+  "gentilandia_to_benfica_rows": 473,
+  "gentilandia_cvli_rows": 2,
+  "dende_fortaleza_cvli_assignments": [
+    {
+      "row_index": 65882,
+      "id": "565",
+      "id_evento": "37103",
+      "latitude": -3.795433476,
+      "longitude": -38.5534343,
+      "polygon_match": "RACHEL DE QUEIROZ",
+      "assigned_bairro": "RACHEL DE QUEIROZ"
+    },
+    {
+      "row_index": 66025,
+      "id": "708",
+      "id_evento": "37246",
+      "latitude": -3.795014255,
+      "longitude": -38.5540301,
+      "polygon_match": "RACHEL DE QUEIROZ",
+      "assigned_bairro": "RACHEL DE QUEIROZ"
+    },
+    {
+      "row_index": 66787,
+      "id": "1471",
+      "id_evento": "38008",
+      "latitude": -3.79601475,
+      "longitude": -38.55253219,
+      "polygon_match": "RACHEL DE QUEIROZ",
+      "assigned_bairro": "RACHEL DE QUEIROZ"
+    },
+    {
+      "row_index": 67125,
+      "id": "1808",
+      "id_evento": "38346",
+      "latitude": -3.793471928,
+      "longitude": -38.55245709,
+      "polygon_match": "RACHEL DE QUEIROZ",
+      "assigned_bairro": "RACHEL DE QUEIROZ"
+    },
+    {
+      "row_index": 67366,
+      "id": "2055",
+      "id_evento": "1393679",
+      "latitude": -3.794118523,
+      "longitude": -38.55196586,
+      "polygon_match": "RACHEL DE QUEIROZ",
+      "assigned_bairro": "RACHEL DE QUEIROZ"
+    },
+    {
+      "row_index": 67369,
+      "id": "2054",
+      "id_evento": "1393680",
+      "latitude": -3.794134583,
+      "longitude": -38.55196586,
+      "polygon_match": "RACHEL DE QUEIROZ",
+      "assigned_bairro": "RACHEL DE QUEIROZ"
+    },
+    {
+      "row_index": 68708,
+      "id": "3395 | 100319",
+      "id_evento": "2455950",
+      "latitude": -3.8070509147,
+      "longitude": -38.5558762187,
+      "polygon_match": "RACHEL DE QUEIROZ",
+      "assigned_bairro": "RACHEL DE QUEIROZ"
+    }
+  ],
+  "dende_other_municipality_rows_preserved": 1,
+  "identifiers_preserved": true,
+  "mysql_modified": false,
+  "method": "point-in-polygon in AIS - CAPITAL.geojson, Fortaleza official administrative boundaries",
+  "backup_after_pedrabranca": "data\\runtime\\research\\official_geography_audit_20261206\\backups\\enriched_before_20261206_182422_7c012568443d.csv",
+  "outside_fortaleza_cvli_reclassified": {
+    "id": "6336",
+    "id_evento": "2480857",
+    "date": "2024-02-14",
+    "old_city": "FORTALEZA",
+    "new_city": "PEDRA BRANCA",
+    "latitude": -5.4441239728,
+    "longitude": -39.7294444037,
+    "polygon_match": "Pedra Branca"
+  },
+  "model_validation": {
+    "source_sha256": "c006f9298d37da40e104798b89047fbe3605a53ecaba71b6209c6ad20981387d",
+    "tensors": {
+      "top40_official_source": {
+        "shape": [
+          40,
+          1797,
+          37
+        ],
+        "unique_node_count": 40,
+        "finite": true,
+        "date_start": "2022-01-01",
+        "date_end": "2026-12-02",
+        "cvli_tensor_total": 2462.0,
+        "metadata": {
+          "fortaleza_node_mode": "top40",
+          "fortaleza_node_count": 40,
+          "fortaleza_coverage": "top40",
+          "selection_cutoff": "2025-12-31",
+          "date_start": "2022-01-01",
+          "date_end": "2026-12-02",
+          "fortaleza_cvli_records_unmapped": 0,
+          "fortaleza_cvli_unmapped_names": {},
+          "fortaleza_cvli_tactical_filter_excluded": 19,
+          "region": "fortaleza",
+          "node_count": 40
+        }
+      },
+      "all_official": {
+        "shape": [
+          121,
+          1797,
+          37
+        ],
+        "unique_node_count": 121,
+        "finite": true,
+        "date_start": "2022-01-01",
+        "date_end": "2026-12-02",
+        "cvli_tensor_total": 3420.0,
+        "metadata": {
+          "fortaleza_node_mode": "all_official",
+          "fortaleza_node_count": 121,
+          "fortaleza_coverage": "all_official_121",
+          "selection_cutoff": "2025-12-31",
+          "date_start": "2022-01-01",
+          "date_end": "2026-12-02",
+          "fortaleza_cvli_records_unmapped": 0,
+          "fortaleza_cvli_unmapped_names": {},
+          "fortaleza_cvli_tactical_filter_excluded": 19,
+          "region": "fortaleza",
+          "node_count": 121
+        },
+        "exact_official_node_set": true
+      },
+      "rmf": {
+        "shape": [
+          19,
+          1797,
+          37
+        ],
+        "finite": true,
+        "cvli_tensor_total": 3715.0
+      },
+      "interior": {
+        "shape": [
+          20,
+          1797,
+          37
+        ],
+        "finite": true,
+        "cvli_tensor_total": 3112.0
+      }
+    },
+    "matched_top40_channels_identical_to_full121": true,
+    "holdout": {
+      "horizon_days": 14,
+      "evaluation_start": "2026-09-01",
+      "last_target_date": "2026-12-02",
+      "checkpoint_train_end": "2026-06-30",
+      "checkpoint_validation_end": "2026-08-29",
+      "weekly_stride": 7,
+      "weekly_windows": 12,
+      "nonoverlap_stride": 14,
+      "nonoverlap_windows": 6,
+      "candidate_checkpoint": "models/active/experiments/all_official/fortaleza_model_candidate_h14.pth",
+      "candidate_validation_metrics": {
+        "p10": 0.3,
+        "p20": 0.5333333333333333,
+        "composite_score": 0.3933333333333333,
+        "p10_weight": 0.6,
+        "min_delta": 0.0025
+      },
+      "weekly": {
+        "candidate_hybrid_top20": {
+          "k": 20.0,
+          "windows": 12,
+          "mean_precision_bairros": 0.1958,
+          "mean_recall_bairros_full121": 0.6061,
+          "mean_capture_cvli_full121": 0.6124,
+          "total_cvli_captured": 57,
+          "total_cvli_full121": 100
+        },
+        "active_top40_hybrid_top20": {
+          "k": 20.0,
+          "windows": 12,
+          "mean_precision_bairros": 0.1292,
+          "mean_recall_bairros_full121": 0.3938,
+          "mean_capture_cvli_full121": 0.4013,
+          "total_cvli_captured": 38,
+          "total_cvli_full121": 100
+        },
+        "full121_ewma_top20": {
+          "k": 20.0,
+          "windows": 12,
+          "mean_precision_bairros": 0.2083,
+          "mean_recall_bairros_full121": 0.6333,
+          "mean_capture_cvli_full121": 0.636,
+          "total_cvli_captured": 60,
+          "total_cvli_full121": 100
+        }
+      },
+      "nonoverlap": {
+        "candidate_hybrid_top20": {
+          "k": 20.0,
+          "windows": 6,
+          "mean_precision_bairros": 0.2167,
+          "mean_recall_bairros_full121": 0.6264,
+          "mean_capture_cvli_full121": 0.6472,
+          "total_cvli_captured": 32,
+          "total_cvli_full121": 50
+        },
+        "active_top40_hybrid_top20": {
+          "k": 20.0,
+          "windows": 6,
+          "mean_precision_bairros": 0.15,
+          "mean_recall_bairros_full121": 0.4319,
+          "mean_capture_cvli_full121": 0.4457,
+          "total_cvli_captured": 22,
+          "total_cvli_full121": 50
+        },
+        "full121_ewma_top20": {
+          "k": 20.0,
+          "windows": 6,
+          "mean_precision_bairros": 0.225,
+          "mean_recall_bairros_full121": 0.6657,
+          "mean_capture_cvli_full121": 0.6752,
+          "total_cvli_captured": 32,
+          "total_cvli_full121": 50
+        }
+      },
+      "promotion_decision": "not promoted; candidate improves incumbent hybrid on this holdout but remains below EWMA baseline and used weekly training samples; requires more validation."
+    }
+  }
+}

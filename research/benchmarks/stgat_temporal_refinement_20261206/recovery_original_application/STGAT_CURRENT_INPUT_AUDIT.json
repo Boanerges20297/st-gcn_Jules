@@ -1,0 +1,34 @@
+{
+  "model": "2026-12-06-v2",
+  "source_verified": true,
+  "nodes": 121,
+  "channels": 8,
+  "window_days": 85,
+  "horizon_days": 7,
+  "input_start": "2026-09-09",
+  "input_end": "2026-12-02",
+  "target_start": "2026-12-03",
+  "target_end": "2026-12-09",
+  "pred_shape": [
+    121,
+    7
+  ],
+  "rl_shape": [
+    121,
+    7
+  ],
+  "expected_cvli_citywide": 7.780470848083496,
+  "daily_totals": [
+    1.107579231262207,
+    1.1388635635375977,
+    1.062384009361267,
+    1.1536556482315063,
+    1.1882877349853516,
+    1.005256175994873,
+    1.1244442462921143
+  ],
+  "inference_seconds": 26.171,
+  "calibrated_absolute_risk": false,
+  "score_semantics": "Expected counts and separate RL ranking; no percentile-based criticity",
+  "validation_status": "prediction_window_not_fully_observed"
+}

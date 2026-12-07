@@ -86,13 +86,18 @@ def sanitize_qtd_mortes(value, event_type):
 
 def resolve_occurrence_location(bairro, cidade):
     """Fora de Fortaleza, prioriza a cidade para evitar colisão com bairros homônimos da capital."""
+    if normalize_text(cidade) == 'FORTALEZA':
+        canonical_bairro = canonicalize_fortaleza_bairro(bairro)
+        if canonical_bairro:
+            return canonical_bairro
+
     bairro_clean = clean_name(bairro)
     cidade_clean = clean_name(cidade)
 
     if cidade_clean == 'FORTALEZA':
         # Mantém os 121 bairros oficiais como domínio fechado.  A tentativa
         # ocorre antes de clean_name, que historicamente colapsava I/II.
-        return canonicalize_fortaleza_bairro(bairro) or bairro_clean or cidade_clean
+        return bairro_clean or cidade_clean
     if cidade_clean:
         return cidade_clean
     return bairro_clean
@@ -335,6 +340,7 @@ def process_ism_data(
     update_geo_cache: bool = False,
     fortaleza_node_mode: str = 'top40',
     processed_dir: str | None = None,
+    occurrences_file: str | None = None,
 ):
     """Rebuild local dos tensores, com sincronizações caras somente por opt-in."""
     logging.info("🚀 Iniciando Rebuild ISM com Inteligência Territorial Atualizada...")
@@ -347,6 +353,22 @@ def process_ism_data(
             'data/processed' if fortaleza_node_mode == 'top40'
             else os.path.join('data', 'processed', 'experiments', fortaleza_node_mode)
         )
+    elif fortaleza_node_mode != 'top40' and os.path.normpath(processed_dir) == os.path.normpath('data/processed'):
+        raise ValueError(
+            f"A malha {fortaleza_node_mode} não pode substituir os tensores operacionais em data/processed; "
+            'escolha um diretório experimental separado.'
+        )
+
+    occurrence_source = occurrences_file or OCORRENCIAS_FILE
+    if fortaleza_node_mode == 'all_official' and not occurrences_file:
+        audit_report = os.path.join(
+            'research', 'official_geography_audit_20261206', 'report.json'
+        )
+        if not os.path.isfile(audit_report):
+            raise ValueError(
+                'O modo all_official exige uma fonte de ocorrências auditada explicitamente '
+                'ou um relatório de auditoria geográfica para a fonte canônica.'
+            )
     
     # Sincronização e merge podem processar milhares de registros e usar APIs
     # externas. Um rebuild normal só usa os dados já consolidados localmente.
@@ -410,9 +432,9 @@ def process_ism_data(
 
     # 1. Carregar Ocorrências
     clean_records = []
-    if OCORRENCIAS_FILE.endswith('.csv'):
+    if occurrence_source.endswith('.csv'):
         occ_raw = pd.read_csv(
-            OCORRENCIAS_FILE, dtype={'id': 'string', 'id_evento': 'string'}, low_memory=False,
+            occurrence_source, dtype={'id': 'string', 'id_evento': 'string'}, low_memory=False,
         )
         original_count = len(occ_raw)
         occ_raw = deduplicate_mysql_rows(occ_raw)
@@ -435,6 +457,12 @@ def process_ism_data(
             key = (location_key(bairro), location_key(cidade))
             if key not in location_cache:
                 location_cache[key] = resolve_occurrence_location(bairro, cidade)
+                if normalize_text(cidade) == 'FORTALEZA':
+                    # Keep tensor assignment consistent with the official
+                    # alias-aware coverage audit.
+                    canonical = canonicalize_fortaleza_bairro(bairro)
+                    if canonical:
+                        location_cache[key] = canonical
             return location_cache[key]
 
         tipos = source_column('tipo', '').astype(str).str.lower()
@@ -456,7 +484,7 @@ def process_ism_data(
         }).to_dict('records')
         logging.info("Normalização concluída (%s combinações territoriais únicas).", len(location_cache))
     else:
-        with open(OCORRENCIAS_FILE, 'r', encoding='utf-8') as f:
+        with open(occurrence_source, 'r', encoding='utf-8') as f:
             occ_raw = json.load(f)
         for item in occ_raw:
             if not isinstance(item, dict): continue
@@ -520,15 +548,21 @@ def process_ism_data(
         'BRANCA|FACA|PAULADA|ESPANCAMENTO|PEDRADA', regex=True, na=False,
     )
     occ_df['acaso'] = is_cvli & factions.eq('NEUTRO') & ~is_firearm & ~is_multi & (is_domestic | is_cold_weapon)
+    acaso_by_region = occ_df.loc[occ_df['acaso']].groupby('cidade_clean').size().to_dict()
     logging.info(
         "Filtro tático avaliado para %s ocorrências em %.2fs.",
         len(occ_df), time.perf_counter() - filter_started,
     )
     
-    # Excluir mortes ao acaso para limpar o sinal preditivo
-    acaso_count = len(occ_df[occ_df['acaso'] == True])
-    occ_df = occ_df[occ_df['acaso'] == False].copy()
-    
+    # The all-official model was trained on the complete canonical CVLI series.
+    # Legacy modes and non-capital regions retain their original filtering.
+    excluded = occ_df['acaso'].copy()
+    if fortaleza_node_mode == 'all_official':
+        excluded &= occ_df['cidade_clean'].ne('FORTALEZA')
+    acaso_by_region = occ_df.loc[excluded].groupby('cidade_clean').size().to_dict()
+    acaso_count = int(excluded.sum())
+    occ_df = occ_df.loc[~excluded].copy()
+
     if acaso_count > 0:
         logging.info(f"🛡️ Filtro de Anomalias: {acaso_count} mortes ao acaso excluídas (Sinal tático preservado).")
     
@@ -627,7 +661,20 @@ def process_ism_data(
     
     # 1. Fortaleza: variantes experimentais, todas sobre a mesma malha oficial.
     f_pool = df_pool[df_pool['regiao'] == 'fortaleza'].sort_values('recent_cvli', ascending=False)
-    f_all = f_pool.head(mode_sizes[fortaleza_node_mode])
+    official_names = set(official_fortaleza['name'])
+    if fortaleza_node_mode == 'all_official':
+        official_order = {name: index for index, name in enumerate(official_fortaleza['name'])}
+        f_all = f_pool[f_pool['name'].isin(official_names)].copy()
+        f_all['_official_order'] = f_all['name'].map(official_order)
+        f_all = f_all.sort_values('_official_order').drop(columns='_official_order').reset_index(drop=True)
+        if len(f_all) != mode_sizes[fortaleza_node_mode] or set(f_all['name']) != official_names:
+            missing = sorted(official_names - set(f_all['name']))
+            raise ValueError(
+                'Tensor all_official exige cobertura exata dos 121 bairros; '
+                f'encontrados={len(f_all)}, faltantes={missing[:10]}'
+            )
+    else:
+        f_all = f_pool.head(mode_sizes[fortaleza_node_mode])
     final_records.extend(f_all.to_dict('records'))
     
     # 2. RMF: Top 40 municípios/bairros por CVLI recente (todas as cidades)
@@ -654,6 +701,19 @@ def process_ism_data(
     
     date_range = pd.date_range(start_d, end_d)
     date_map = {d: i for i, d in enumerate(date_range)}
+
+    fortaleza_cvli = occ_df[
+        (occ_df['tipo'] == 'cvli') & (occ_df['cidade_clean'] == 'FORTALEZA')
+    ]
+    assigned = fortaleza_cvli['loc_clean'].isin(official_names)
+    unmapped_cvli_records = int((~assigned).sum())
+    unmapped_cvli_names = fortaleza_cvli.loc[~assigned, 'loc_clean'].value_counts().head(20).to_dict()
+    if fortaleza_node_mode == 'all_official' and unmapped_cvli_records:
+        raise ValueError(
+            'Cobertura CVLI de Fortaleza incompleta: '
+            f'{unmapped_cvli_records} registros não mapeados para os 121 bairros oficiais. '
+            f'Principais nomes sem reconciliação: {unmapped_cvli_names}'
+        )
     
     # Vetorização de booleanos
     occ_df['is_veiculo'] = occ_df['tipo_evento'].str.contains('ROUBO.*VEICULO|FURTO.*VEICULO|CARRO|MOTO', regex=True, na=False)
@@ -663,6 +723,18 @@ def process_ism_data(
     occ_df['t_idx'] = occ_df['data'].map(date_map)
     occ_df = occ_df.dropna(subset=['t_idx'])
     occ_df['t_idx'] = occ_df['t_idx'].astype(int)
+
+    tensor_metadata = {
+        'fortaleza_node_mode': fortaleza_node_mode,
+        'fortaleza_node_count': len(f_all),
+        'fortaleza_coverage': 'all_official_121' if fortaleza_node_mode == 'all_official' else fortaleza_node_mode,
+        'selection_cutoff': selection_cutoff.strftime('%Y-%m-%d'),
+        'date_start': date_range[0].strftime('%Y-%m-%d'),
+        'date_end': date_range[-1].strftime('%Y-%m-%d'),
+        'fortaleza_cvli_records_unmapped': unmapped_cvli_records,
+        'fortaleza_cvli_unmapped_names': unmapped_cvli_names,
+        'fortaleza_cvli_tactical_filter_excluded': int(acaso_by_region.get('FORTALEZA', 0)),
+    }
 
     for reg in ['fortaleza', 'rmf', 'interior']:
         reg_nodes = nodes_gdf[nodes_gdf['regiao'] == reg].copy().reset_index(drop=True)
@@ -764,10 +836,27 @@ def process_ism_data(
                 features[:, d_idx, 31] = precip
                 if precip > 5.0: features[:, d_idx, 32] = 1.0 # Chuva significativa
             
+        citywide_cvli_daily = None
+        if reg == 'fortaleza':
+            # Channel 28 is shared city-level context. Keep it independent of
+            # the selected mesh size so common bairros receive identical
+            # inputs in top-k and all-official experiments.
+            city_cvli = occ_df[
+                (occ_df['tipo'] == 'cvli') &
+                (occ_df['cidade_clean'] == 'FORTALEZA') &
+                occ_df['loc_clean'].isin(official_names)
+            ].groupby('t_idx')['qtd_mortes'].sum()
+            citywide_cvli_daily = np.zeros(len(date_range), dtype=np.float64)
+            if not city_cvli.empty:
+                citywide_cvli_daily[city_cvli.index.to_numpy(dtype=int)] = city_cvli.to_numpy(dtype=float)
+
         for n in range(N):
             features[n, :, 24] = pd.Series(features[n, :, 0]).rolling(window=7, min_periods=1).sum().values
             features[n, :, 2] = reg_nodes.iloc[n]['tension_index']
-            features[n, :, 28] = features[:, :, 0].sum(axis=0)
+            features[n, :, 28] = (
+                citywide_cvli_daily if reg == 'fortaleza'
+                else features[:, :, 0].sum(axis=0)
+            )
 
         # --- Matriz de Adjacência Tática (Substituindo adj_geo geográfica pura) ---
         frag_scores = np.zeros(N)
@@ -811,7 +900,17 @@ def process_ism_data(
         
         os.makedirs(processed_dir, exist_ok=True)
         with open(os.path.join(processed_dir, f'processed_{reg}.pkl'), 'wb') as f:
-            pickle.dump({'node_features': features, 'adj_geo': adj_geo, 'adj_conflict': adj_conflict, 'nodes_gdf': reg_nodes, 'dates': date_range}, f)
+            regional_metadata = dict(tensor_metadata)
+            regional_metadata['region'] = reg
+            regional_metadata['node_count'] = N
+            pickle.dump({
+                'node_features': features,
+                'adj_geo': adj_geo,
+                'adj_conflict': adj_conflict,
+                'nodes_gdf': reg_nodes,
+                'dates': date_range,
+                'metadata': regional_metadata,
+            }, f)
         logging.info(f"✅ {reg.upper()} Concluído (V33 Features).")
 
 if __name__ == "__main__":
@@ -827,12 +926,17 @@ if __name__ == "__main__":
         "--fortaleza-node-mode",
         choices=['top40', 'top60', 'top40_plus20_recent', 'all_official'],
         default='top40',
-        help="Malha Fortaleza; modos diferentes de top40 são salvos em data/processed/experiments/.",
+        help="Malha Fortaleza; all_official valida e inclui exatamente os 121 bairros oficiais.",
     )
     parser.add_argument(
         "--processed-dir",
         default=None,
         help="Diretório de saída dos tensores; use apenas para artefatos explicitamente isolados.",
+    )
+    parser.add_argument(
+        "--occurrences-file",
+        default=None,
+        help="Fonte local auditada de ocorrências; obrigatória para gerar all_official.",
     )
     parser.add_argument(
         "--update-geo-cache",
@@ -845,4 +949,5 @@ if __name__ == "__main__":
         update_geo_cache=args.update_geo_cache,
         fortaleza_node_mode=args.fortaleza_node_mode,
         processed_dir=args.processed_dir,
+        occurrences_file=args.occurrences_file,
     )

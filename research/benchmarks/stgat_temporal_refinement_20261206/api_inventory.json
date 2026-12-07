@@ -1,0 +1,423 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "endpoint": "index",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health",
+      "endpoint": "admin_health.dashboard_page",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/action",
+      "endpoint": "admin_health.execute_admin_action",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/admin/health/alerts",
+      "endpoint": "admin_health.get_alerts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/alerts",
+      "endpoint": "admin_health.create_alert",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/admin/health/api-stats",
+      "endpoint": "admin_health.get_api_statistics",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/audit-log",
+      "endpoint": "admin_health.get_audit_log",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/calibration-status",
+      "endpoint": "admin_health.get_calibration_status",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/confidence-history",
+      "endpoint": "admin_health.get_confidence_history",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/confidence/current",
+      "endpoint": "admin_health.get_current_confidence",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/data-quality",
+      "endpoint": "admin_health.get_data_quality",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/health-check",
+      "endpoint": "admin_health.health_check",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/metrics/system",
+      "endpoint": "admin_health.get_system_metrics",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/model-status",
+      "endpoint": "admin_health.get_model_status",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/admin/health/summary",
+      "endpoint": "admin_health.get_health_summary",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/agent/calibrate-report",
+      "endpoint": "run_agent_calibration",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/agent/calibration-status",
+      "endpoint": "get_agent_calibration_status",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/all_streets",
+      "endpoint": "get_all_streets",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/anomaly_status",
+      "endpoint": "anomaly_status",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/cvli_points",
+      "endpoint": "get_cvli_points",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/efficiency-latest",
+      "endpoint": "get_efficiency_latest",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/exogenous-events",
+      "endpoint": "get_exogenous_events_list",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/exogenous/parse",
+      "endpoint": "parse_exogenous",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/exogenous/pending-count",
+      "endpoint": "get_pending_exogenous_count",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/exogenous/save",
+      "endpoint": "save_exogenous",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/exogenous/sync-sheets",
+      "endpoint": "sync_exogenous_from_sheets",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/explain/<int:node_id>",
+      "endpoint": "explain_node",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/export_static_snapshot",
+      "endpoint": "export_static_snapshot_to_screenshot_app",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/export_static_snapshot/status",
+      "endpoint": "export_static_snapshot_status",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/geocode",
+      "endpoint": "geocode_search",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/manager_explanations/cache",
+      "endpoint": "get_manager_cache",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/manager_explanations/cache/<node_id>",
+      "endpoint": "delete_manager_cache_node",
+      "methods": [
+        "DELETE"
+      ]
+    },
+    {
+      "path": "/api/manager_explanations/cache/clear",
+      "endpoint": "clear_manager_cache",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/micronodes",
+      "endpoint": "get_micronodes",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/model-update-status",
+      "endpoint": "model_status",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/polygons",
+      "endpoint": "get_polygons",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/research/stgat-85d7",
+      "endpoint": "stgat_85d7.api",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/research/stgat-85d7/replay",
+      "endpoint": "stgat_85d7.replay_api",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/risk",
+      "endpoint": "get_risk",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/simulate",
+      "endpoint": "simulate_risk",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/stgcn/escape-routes",
+      "endpoint": "predict_escape",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/street_foci",
+      "endpoint": "get_street_foci",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/streets/critical",
+      "endpoint": "get_geo_critical_streets",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/territory",
+      "endpoint": "get_territory",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/top20_micro_nodes",
+      "endpoint": "get_visible_micronodes",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/v4/sentinella/zones",
+      "endpoint": "api_v4.get_v4_zones",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/v4/streets/nearby",
+      "endpoint": "api_v4.get_nearby_streets",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/visible_micronodes",
+      "endpoint": "get_visible_micronodes",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/connections",
+      "endpoint": "connections",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/memoria",
+      "endpoint": "project_memory",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/research/stgat-85d7",
+      "endpoint": "stgat_85d7.page",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/static/<path:filename>",
+      "endpoint": "static",
+      "methods": [
+        "GET"
+      ]
+    }
+  ],
+  "template_references": {
+    "adaptive_hybrid_research.html": [
+      "/api/research/adaptive-hybrid"
+    ],
+    "admin_health_dashboard.html": [
+      "/api/admin/health/alerts",
+      "/api/admin/health/api-stats",
+      "/api/admin/health/calibration-status",
+      "/api/admin/health/confidence-history",
+      "/api/admin/health/data-quality",
+      "/api/admin/health/summary",
+      "/api/model-update-status"
+    ],
+    "client_dashboard.html": [
+      "/api/client/dashboard"
+    ],
+    "connections.html": [
+      "/api/exogenous-events",
+      "/api/risk"
+    ],
+    "connections_v2.html": [
+      "/api/network-graph"
+    ],
+    "dashboard_ELITE.html": [],
+    "index.html": [
+      "/api/admin/health",
+      "/api/admin/health/calibration-status",
+      "/api/agent/calibration-status",
+      "/api/all_streets",
+      "/api/anomaly_status",
+      "/api/cvli_points",
+      "/api/exogenous/pending-count",
+      "/api/exogenous/save",
+      "/api/exogenous/sync-sheets",
+      "/api/explain/",
+      "/api/export_static_snapshot",
+      "/api/export_static_snapshot/status",
+      "/api/geocode",
+      "/api/micronodes",
+      "/api/model-update-status",
+      "/api/polygons",
+      "/api/risk",
+      "/api/simulate",
+      "/api/stgcn/escape-routes",
+      "/api/street_foci",
+      "/api/streets/critical",
+      "/api/territory",
+      "/api/visible_micronodes"
+    ],
+    "project_memory.html": [],
+    "stgat_85d7_research.html": [
+      "/api/research/stgat-85d7",
+      "/api/research/stgat-85d7/replay"
+    ]
+  }
+}

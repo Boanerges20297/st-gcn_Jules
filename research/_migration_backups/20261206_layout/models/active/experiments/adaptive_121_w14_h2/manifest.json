@@ -1,0 +1,34 @@
+{
+  "version": "2026-12-06-v1",
+  "status": "experimental_local",
+  "nodes": 121,
+  "window_days": 14,
+  "horizons_days": [
+    1,
+    2
+  ],
+  "source": "data\\runtime\\research\\all_official_training\\occurrences_full_coverage.csv",
+  "source_sha256": "272f76f1c5e61c5fee3241571841c14a15a4e82be1d1416472e3c1a9d1d18651",
+  "observed_through": "2026-11-30",
+  "controller": {
+    "1": {
+      "decay": 0.95,
+      "eta": 8.0,
+      "prior": 0.0
+    },
+    "2": {
+      "decay": 0.9,
+      "eta": 8.0,
+      "prior": 0.0
+    }
+  },
+  "artifacts": {
+    "stgat.pth": "6c5c5d52830fe75c144ec01ed05df03a1e3ebb14cb138674b81ed220e125a2d9",
+    "poisson.pkl": "a5d2cc1b3ceac2c765daf52a63372f709a80e793bedbf7d5a4032fb30cad4a24",
+    "tensor.npz": "43c326a0822c044cb1530243dedbbc1ec7a0eb7f1f26c40fcf452a05235a4857",
+    "adaptive_controller_report.json": "e7cd6025e5c5ad9e7d74a7d7adcbe97b179fb15ab5cddc5d0a5a727a6fcd0f94",
+    "adaptive_controller_weights.csv": "e464cca52361d5a8bc8c36e34265313bca7e96ec95e0f1d5e8a62d2d7e85d2b4",
+    "phase1_tensor.json": "0c8dad5825469ef18e12f97d5be1ec983892187ce59bc577ea06161e96fdc0e4",
+    "phase2_train.json": "fbc88a77a2ba5cd9e0e17c461b4712fd3d1eb8504f0cd3530d400b2017daaa5f"
+  }
+}

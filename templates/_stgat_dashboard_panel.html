@@ -1,0 +1,42 @@
+{% if request.remote_addr in ('127.0.0.1', '::1') %}
+<section id="stgat-research-panel" aria-label="ST-GAT RL pesquisa" style="margin:0 0 10px;padding:10px 14px;border:1px solid #6b8cae;border-radius:8px;background:rgba(86,132,182,.10);color:inherit">
+  <details open>
+    <summary style="cursor:pointer;font-weight:700">ST-GAT + RL | Pesquisa de Fortaleza</summary>
+    <p class="small mb-2" style="margin-top:5px">Replay experimental de 121 bairros, janela de 85 dias e horizonte de 7 dias. Os indicadores de risco, mapas e simuladores existentes permanecem vinculados ao motor legado. O score RL n&atilde;o representa probabilidade nem criticidade calibrada.</p>
+    <div id="stgat-status" role="status" aria-live="polite">Verificando pesos e valida&ccedil;&atilde;o...</div>
+    <div id="stgat-metrics" style="display:flex;flex-wrap:wrap;gap:12px;margin:8px 0"></div>
+    <details id="stgat-horizons"><summary style="cursor:pointer">Proje&ccedil;&otilde;es di&aacute;rias agregadas (snapshot de pesquisa)</summary>
+      <div id="stgat-replay-status" role="status" aria-live="polite">Abra para executar o novo motor.</div>
+      <div style="overflow-x:auto"><table class="table table-sm mb-0" style="color:inherit"><thead><tr><th>Horizonte</th><th>Data</th><th>Contagem esperada (cidade)</th></tr></thead><tbody id="stgat-replay-rows"></tbody></table></div>
+    </details>
+  </details>
+</section>
+<script>
+(function(){
+ const byId=id=>document.getElementById(id);
+ const status=byId('stgat-status'), metrics=byId('stgat-metrics'), detail=byId('stgat-horizons'), replay=byId('stgat-replay-status');
+ const add=(label,value)=>{const el=document.createElement('span');el.style.cssText='min-width:110px;padding:5px 9px;border-left:3px solid #6b8cae';const strong=document.createElement('strong');strong.textContent=value;el.append(strong,document.createElement('br'),document.createTextNode(label));metrics.append(el);};
+ const get=async url=>{const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);return res.json();};
+ let ready=false, running=false, done=false;
+ get('/api/research/stgat-85d7').then(d=>{
+   if(d.nodes!==121||d.window_days!==85||d.horizon_days!==7)throw Error('Contrato de modelo incompatível');
+   status.textContent='Snapshot até '+d.observed_through+' | '+d.version+' | validação técnica; validação independente pendente.';
+   add('Bairros',d.nodes);add('Janela histórica',d.window_days+' dias');add('Horizonte',d.horizon_days+' dias');
+   add('Captura média K10/K20 (ST-GAT)',(100*d.base).toFixed(2)+'%');
+   add('Captura média K10/K20 (ST-GAT + RL)',(100*d.rl).toFixed(2)+'%');
+   ready=true;
+ }).catch(e=>{status.textContent='Falha ao verificar motor: '+e.message;});
+ detail.addEventListener('toggle',async()=>{
+   if(!detail.open||running||done)return;
+   if(!ready){replay.textContent='Aguarde a verificação do motor e reabra esta seção.';return;}
+   running=true;replay.textContent='Executando inferência do ensemble e feedback causal...';
+   try{const d=await get('/api/research/stgat-85d7/replay');
+     if(d.horizons.length!==7)throw Error('Horizontes incompletos');
+     const tbody=byId('stgat-replay-rows');tbody.replaceChildren();
+     for(const row of d.horizons){const tr=document.createElement('tr');for(const x of ['D+'+row.lead_days,row.target_date,Number(row.city_expected_cvli).toFixed(3)]){const td=document.createElement('td');td.textContent=x;tr.append(td);}tbody.append(tr);}
+     replay.textContent='Inferência executada. Base até '+d.observed_through+'. Snapshot histórico, sem validação operacional.';done=true;
+   }catch(e){replay.textContent='Falha no replay: '+e.message+'. Feche e reabra para tentar novamente.';}finally{running=false;}
+ });
+})();
+</script>
+{% endif %}

@@ -1,28 +1,28 @@
 {
   "global": {
-    "total_nodes": 79,
-    "active_locations": 5,
+    "total_nodes": 2106,
+    "active_locations": 6,
     "top_region": "interior",
     "top_name": "SOBRAL",
-    "avg_risk": 13.65
+    "avg_risk": 0.51
   },
   "regions": {
     "fortaleza": {
-      "total_nodes": 40,
-      "avg_risk": 8.62,
-      "max_risk": 72.3,
+      "total_nodes": 550,
+      "avg_risk": 0.57,
+      "max_risk": 78.4,
       "top_name": "JANGURUSSU"
     },
     "rmf": {
       "total_nodes": 19,
-      "avg_risk": 14.2,
-      "max_risk": 91.7,
+      "avg_risk": 12.29,
+      "max_risk": 93.2,
       "top_name": "CAUCAIA"
     },
     "interior": {
       "total_nodes": 20,
-      "avg_risk": 23.18,
-      "max_risk": 98.5,
+      "avg_risk": 26.03,
+      "max_risk": 94.7,
       "top_name": "SOBRAL"
     }
   }

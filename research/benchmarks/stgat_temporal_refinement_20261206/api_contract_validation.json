@@ -1,0 +1,798 @@
+{
+  "catalog": {
+    "counts": {
+      "active": 12,
+      "retired": 46,
+      "total": 58
+    },
+    "routes": [
+      {
+        "endpoint": "index",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/",
+        "status": "active"
+      },
+      {
+        "endpoint": "admin_health.dashboard_page",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.execute_admin_action",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/admin/health/action",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.create_alert",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/admin/health/alerts",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_alerts",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/alerts",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_api_statistics",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/api-stats",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_audit_log",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/audit-log",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_calibration_status",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/calibration-status",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_confidence_history",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/confidence-history",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_current_confidence",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/confidence/current",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_data_quality",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/data-quality",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.health_check",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/health-check",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_system_metrics",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/metrics/system",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_model_status",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/model-status",
+        "status": "retired"
+      },
+      {
+        "endpoint": "admin_health.get_health_summary",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/admin/health/summary",
+        "status": "retired"
+      },
+      {
+        "endpoint": "run_agent_calibration",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/agent/calibrate-report",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_agent_calibration_status",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/agent/calibration-status",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_all_streets",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/all_streets",
+        "status": "retired"
+      },
+      {
+        "endpoint": "anomaly_status",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/anomaly_status",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_cvli_points",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/cvli_points",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_efficiency_latest",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/efficiency-latest",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_exogenous_events_list",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/exogenous-events",
+        "status": "retired"
+      },
+      {
+        "endpoint": "parse_exogenous",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/exogenous/parse",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_pending_exogenous_count",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/exogenous/pending-count",
+        "status": "retired"
+      },
+      {
+        "endpoint": "save_exogenous",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/exogenous/save",
+        "status": "retired"
+      },
+      {
+        "endpoint": "sync_exogenous_from_sheets",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/exogenous/sync-sheets",
+        "status": "retired"
+      },
+      {
+        "endpoint": "explain_node",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/explain/<int:node_id>",
+        "status": "retired"
+      },
+      {
+        "endpoint": "export_static_snapshot_to_screenshot_app",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/export_static_snapshot",
+        "status": "retired"
+      },
+      {
+        "endpoint": "export_static_snapshot_status",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/export_static_snapshot/status",
+        "status": "retired"
+      },
+      {
+        "endpoint": "geocode_search",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/geocode",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_manager_cache",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/manager_explanations/cache",
+        "status": "retired"
+      },
+      {
+        "endpoint": "delete_manager_cache_node",
+        "expected_local_status": 410,
+        "methods": [
+          "DELETE"
+        ],
+        "path": "/api/manager_explanations/cache/<node_id>",
+        "status": "retired"
+      },
+      {
+        "endpoint": "clear_manager_cache",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/manager_explanations/cache/clear",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_micronodes",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/micronodes",
+        "status": "retired"
+      },
+      {
+        "endpoint": "model_status",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/model-update-status",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_polygons",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/polygons",
+        "status": "retired"
+      },
+      {
+        "endpoint": "stgat_85d7.api",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/stgat-85d7",
+        "status": "active"
+      },
+      {
+        "endpoint": "stgat_85d7.replay_api",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/stgat-85d7/replay",
+        "status": "active"
+      },
+      {
+        "endpoint": "research_contract.catalog",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/v1/catalog",
+        "status": "active"
+      },
+      {
+        "endpoint": "research_contract.health",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/v1/health",
+        "status": "active"
+      },
+      {
+        "endpoint": "research_contract.metrics",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/v1/metrics",
+        "status": "active"
+      },
+      {
+        "endpoint": "research_contract.model",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/v1/model",
+        "status": "active"
+      },
+      {
+        "endpoint": "research_contract.replay",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/v1/replay",
+        "status": "active"
+      },
+      {
+        "endpoint": "research_contract.snapshot",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/research/v1/snapshot",
+        "status": "active"
+      },
+      {
+        "endpoint": "get_risk",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/risk",
+        "status": "retired"
+      },
+      {
+        "endpoint": "simulate_risk",
+        "expected_local_status": 410,
+        "methods": [
+          "POST"
+        ],
+        "path": "/api/simulate",
+        "status": "retired"
+      },
+      {
+        "endpoint": "predict_escape",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/stgcn/escape-routes",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_street_foci",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/street_foci",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_geo_critical_streets",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/streets/critical",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_territory",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/territory",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_visible_micronodes",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/top20_micro_nodes",
+        "status": "retired"
+      },
+      {
+        "endpoint": "api_v4.get_v4_zones",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v4/sentinella/zones",
+        "status": "retired"
+      },
+      {
+        "endpoint": "api_v4.get_nearby_streets",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/v4/streets/nearby",
+        "status": "retired"
+      },
+      {
+        "endpoint": "get_visible_micronodes",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/api/visible_micronodes",
+        "status": "retired"
+      },
+      {
+        "endpoint": "connections",
+        "expected_local_status": 410,
+        "methods": [
+          "GET"
+        ],
+        "path": "/connections",
+        "status": "retired"
+      },
+      {
+        "endpoint": "project_memory",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/memoria",
+        "status": "active"
+      },
+      {
+        "endpoint": "stgat_85d7.page",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/research/stgat-85d7",
+        "status": "active"
+      },
+      {
+        "endpoint": "static",
+        "expected_local_status": null,
+        "methods": [
+          "GET"
+        ],
+        "path": "/static/<path:filename>",
+        "status": "active"
+      }
+    ],
+    "schema_version": "1.0",
+    "scope": "local historical research"
+  },
+  "tests": [
+    {
+      "path": "/api/admin/health",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/action",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/alerts",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/alerts",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/api-stats",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/audit-log",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/calibration-status",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/confidence-history",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/confidence/current",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/data-quality",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/health-check",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/metrics/system",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/model-status",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/admin/health/summary",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/agent/calibrate-report",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/agent/calibration-status",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/all_streets",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/anomaly_status",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/cvli_points",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/efficiency-latest",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/exogenous-events",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/exogenous/parse",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/exogenous/pending-count",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/exogenous/save",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/exogenous/sync-sheets",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/explain/1",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/export_static_snapshot",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/export_static_snapshot/status",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/geocode",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/manager_explanations/cache",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/manager_explanations/cache/contract-test",
+      "method": "DELETE",
+      "status": 410
+    },
+    {
+      "path": "/api/manager_explanations/cache/clear",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/micronodes",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/model-update-status",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/polygons",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/risk",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/simulate",
+      "method": "POST",
+      "status": 410
+    },
+    {
+      "path": "/api/stgcn/escape-routes",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/street_foci",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/streets/critical",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/territory",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/top20_micro_nodes",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/v4/sentinella/zones",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/v4/streets/nearby",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/visible_micronodes",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/connections",
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "path": "/api/research/v1/catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/research/v1/model",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/research/v1/metrics",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/research/v1/health",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/research/v1/snapshot",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/research/v1/replay",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "validated": true
+}

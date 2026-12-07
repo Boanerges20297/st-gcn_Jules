@@ -1,0 +1,56 @@
+{
+  "moves": [
+    [
+      "data\\runtime\\research\\official_geography_audit_20261206",
+      "research\\official_geography_audit_20261206"
+    ],
+    [
+      "data\\runtime\\research\\all_official_training",
+      "research\\all_official_training"
+    ],
+    [
+      "ESTRATEGIA_HIBRIDO_ADAPTATIVO_121.md",
+      "research\\official_geography_audit_20261206\\docs\\ESTRATEGIA_HIBRIDO_ADAPTATIVO_121.md"
+    ],
+    [
+      "EXPERIMENTO_NB_RL_DISPERSAO_20261206.md",
+      "research\\official_geography_audit_20261206\\docs\\EXPERIMENTO_NB_RL_DISPERSAO_20261206.md"
+    ],
+    [
+      "EXPERIMENTO_PERSISTENCIA_MOMENTUM_20261206.md",
+      "research\\official_geography_audit_20261206\\docs\\EXPERIMENTO_PERSISTENCIA_MOMENTUM_20261206.md"
+    ],
+    [
+      "scripts\\activate_adaptive_research_view.py",
+      "research\\official_geography_audit_20261206\\scripts\\activate_adaptive_research_view.py"
+    ],
+    [
+      "scripts\\promote_adaptive_hybrid_research.py",
+      "research\\official_geography_audit_20261206\\scripts\\promote_adaptive_hybrid_research.py"
+    ]
+  ],
+  "updated_references": [
+    "ESTRATEGIA_HIBRIDO_ADAPTATIVO_121.md",
+    "EXPERIMENTO_NB_RL_DISPERSAO_20261206.md",
+    "EXPERIMENTO_PERSISTENCIA_MOMENTUM_20261206.md",
+    "src\\core\\adaptive_hybrid_121.py",
+    "src\\core\\adaptive_hybrid_runtime.py",
+    "src\\core\\data_processing.py",
+    "scripts\\activate_adaptive_research_view.py",
+    "scripts\\promote_adaptive_hybrid_research.py",
+    "research\\organize_20261206.py",
+    "models\\active\\experiments\\adaptive_121_w14_h2\\manifest.json",
+    "data\\runtime\\research\\official_geography_audit_20261206\\hybrid_121_w14_h2.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\run_walk_forward_14d.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\run_walk_forward_14d_candidate.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\run_walk_forward_14d_candidate_h14.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\run_walk_forward_14d_candidate_h14_nonoverlap.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\run_walk_forward_14d_candidate_nonoverlap.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\run_walk_forward_14d_nonoverlap.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\sweep_hybrid_full101.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\train_full121_candidate.py",
+    "data\\runtime\\research\\official_geography_audit_20261206\\train_full121_candidate_h14.py"
+  ],
+  "source_sha256": "272f76f1c5e61c5fee3241571841c14a15a4e82be1d1416472e3c1a9d1d18651",
+  "validation": "121 nodes each horizon"
+}

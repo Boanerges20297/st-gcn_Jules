@@ -1,0 +1,39 @@
+{
+  "source_sha256": "272f76f1c5e61c5fee3241571841c14a15a4e82be1d1416472e3c1a9d1d18651",
+  "base_sha256": "7b4317402113a48a74488b2b8d66338ef95d3294c1a845955ebd5e35d717b7a6",
+  "source_rows": 3439,
+  "included_rows": 3436,
+  "unmapped": 0,
+  "nodes": 121,
+  "days": 1795,
+  "start": "2022-01-01",
+  "end": "2026-11-30",
+  "X": [
+    1704,
+    8,
+    121,
+    14
+  ],
+  "Y": [
+    1704,
+    121,
+    2
+  ],
+  "adj": [
+    121,
+    121
+  ],
+  "channels": [
+    "daily_cvli",
+    "rolling7",
+    "rolling14",
+    "rolling30",
+    "rolling90",
+    "weekday_sin",
+    "weekday_cos",
+    "city_daily_cvli"
+  ],
+  "graph": "geographic only; no retrospective conflict snapshot",
+  "target": "day1, day2 separately; 48h=sum",
+  "excluded_partial_december": true
+}

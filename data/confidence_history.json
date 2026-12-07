@@ -1794,7 +1794,7 @@
   },
   {
     "date": "2026-11-04 00:00:00",
-    "timestamp": "2026-11-15T17:49:38.192613",
+    "timestamp": "2026-12-06T16:56:09.490316",
     "global": {
       "p10": 0.9,
       "p20": 0.85,
@@ -1844,6 +1844,62 @@
         "active_locations": 11,
         "total_nodes": 20,
         "total_events": 30,
+        "f1_score": 0.0
+      }
+    }
+  },
+  {
+    "date": "2026-12-02 00:00:00",
+    "timestamp": "2026-12-07T10:55:43.728189",
+    "global": {
+      "p10": 1.0,
+      "p20": 0.9,
+      "precision": 1.0,
+      "recall": 0.72,
+      "recall10": 0.4,
+      "recall20": 0.72,
+      "active_locations": 25,
+      "total_nodes": 79,
+      "total_events": 61,
+      "assigned_total_events": 61,
+      "unmapped_total_events": 0,
+      "f1_score": 0.8372
+    },
+    "regions": {
+      "fortaleza": {
+        "p10": 0.2,
+        "p20": 0.1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "recall10": 1.0,
+        "recall20": 1.0,
+        "active_locations": 2,
+        "total_nodes": 40,
+        "total_events": 2,
+        "f1_score": 0.0
+      },
+      "rmf": {
+        "p10": 0.6,
+        "p20": 0.4211,
+        "precision": 0.6,
+        "recall": 1.0,
+        "recall10": 0.75,
+        "recall20": 1.0,
+        "active_locations": 8,
+        "total_nodes": 19,
+        "total_events": 16,
+        "f1_score": 0.0
+      },
+      "interior": {
+        "p10": 1.0,
+        "p20": 0.75,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall10": 0.6667,
+        "recall20": 1.0,
+        "active_locations": 15,
+        "total_nodes": 20,
+        "total_events": 43,
         "f1_score": 0.0
       }
     }

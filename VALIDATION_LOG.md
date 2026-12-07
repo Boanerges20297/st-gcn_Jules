@@ -788,3 +788,37 @@ Este arquivo registra a performance das predições do sistema (Champion + Chall
 | INTERIOR  |      6       |     3      | 30.0% | 15.0% | 50.0%  | 50.0%  |   ⚠️   |
 
 ---
+
+<!-- validation-session: merge_new_data|2026-11-18|2026-12-01|Poisson Ranker Estadual -->
+
+### 🔄 Sessão de Validação: 2026-12-06 16:51
+**Período Gabarito:** 2026-11-18 a 2026-12-01
+
+**Origem:** merge_new_data
+
+**Arquitetura:** Poisson Ranker Estadual
+
+| Região    | N_CVLI Bruto | Hits Bruto | P@10  |  P@20 |  R@10  |  R@20  | Status |
+|:----------|:------------:|:----------:|:-----:|:-----:|:------:|:------:|:------:|
+| FORTALEZA |      2       |     1      | 10.0% | 5.0%  | 50.0%  | 50.0%  |   🚨    |
+| RMF       |      4       |     2      | 20.0% | 10.0% | 50.0%  | 50.0%  |   ⚠️   |
+| INTERIOR  |      6       |     4      | 40.0% | 20.0% | 66.7%  | 66.7%  |   ✅    |
+
+---
+
+<!-- validation-session: startup|2026-11-02|2026-12-01|Híbrido Poisson 80% + ST-GAT v5 20% -->
+
+### 🔄 Sessão de Validação: 2026-12-06 17:02
+**Período Gabarito:** 2026-11-02 a 2026-12-01
+
+**Origem:** startup
+
+**Arquitetura:** Híbrido Poisson 80% + ST-GAT v5 20%
+
+| Região    | N_CVLI Bruto | Hits Bruto | P@10  |  P@20 |  R@10  |  R@20  | Status |
+|:----------|:------------:|:----------:|:-----:|:-----:|:------:|:------:|:------:|
+| FORTALEZA |      10      |     7      | 70.0% | 40.0% | 70.0%  | 80.0%  |   ✅    |
+| RMF       |      6       |     2      | 20.0% | 15.0% | 33.3%  | 50.0%  |   ⚠️   |
+| INTERIOR  |      7       |     4      | 40.0% | 20.0% | 57.1%  | 57.1%  |   ✅    |
+
+---

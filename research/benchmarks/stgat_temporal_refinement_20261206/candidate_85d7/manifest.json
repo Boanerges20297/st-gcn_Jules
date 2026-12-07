@@ -1,0 +1,110 @@
+{
+  "version": "2026-12-06-v2",
+  "status": "candidate_local_research",
+  "nodes": 121,
+  "window_days": 85,
+  "horizon_days": 7,
+  "lead_semantics": "exact daily",
+  "source": "research\\all_official_training\\occurrences_full_coverage.csv",
+  "source_sha256": "272f76f1c5e61c5fee3241571841c14a15a4e82be1d1416472e3c1a9d1d18651",
+  "observed_through": "2026-11-30",
+  "controller": {
+    "2026": {
+      "1": {
+        "lr": 0.04,
+        "decay": 0.98
+      },
+      "2": {
+        "lr": 0.002,
+        "decay": 0.98
+      },
+      "3": {
+        "lr": 0.002,
+        "decay": 0.98
+      },
+      "4": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "5": {
+        "lr": 0.04,
+        "decay": 0.98
+      },
+      "6": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "7": {
+        "lr": 0.002,
+        "decay": 0.995
+      }
+    },
+    "2027": {
+      "1": {
+        "lr": 0.04,
+        "decay": 0.98
+      },
+      "2": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "3": {
+        "lr": 0.04,
+        "decay": 0.98
+      },
+      "4": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "5": {
+        "lr": 0.002,
+        "decay": 0.98
+      },
+      "6": {
+        "lr": 0.002,
+        "decay": 0.98
+      },
+      "7": {
+        "lr": 0.002,
+        "decay": 0.98
+      }
+    },
+    "2028": {
+      "1": {
+        "lr": 0.002,
+        "decay": 0.98
+      },
+      "2": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "3": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "4": {
+        "lr": 0.04,
+        "decay": 0.98
+      },
+      "5": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "6": {
+        "lr": 0.002,
+        "decay": 0.995
+      },
+      "7": {
+        "lr": 0.002,
+        "decay": 0.995
+      }
+    }
+  },
+  "artifacts": {
+    "observed.npz": "c37a7e78c7961f91ff3690f5f5c5c75b7a199104a3b8680fb0944f5f0093b594",
+    "stg_at_2026.pth": "5ff969140aa420ea97bd5618dc1d04865c8b732e161989cfe275b0dcf884f426",
+    "stg_at_2027.pth": "569e631e463a93db7f81e9770ccc0fb850cc8c131e749c8e8fafb62a2bc4dc39",
+    "stg_at_2028.pth": "67b8e659af41fb6b54f690a7f9626ff2661708fe23444662ee3e7ec651b1aeab"
+  },
+  "selection": "Retrospective 85 days; three backbone seeds averaged; independent validation pending"
+}

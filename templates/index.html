@@ -291,12 +291,18 @@
 </div>
 
 <div class="container-fluid">
-    <div class="row mb-2">
-        <div class="col-12 text-center py-1">
+{% if stgat_replay_mode %}<p class="small text-center mb-1" role="status"><strong>ST-GAT + RL | Replay hist&oacute;rico de Fortaleza | 85 dias / 7 dias.</strong> As cores representam o percentil m&eacute;dio do ranking, n&atilde;o criticidade nem probabilidade. Simula&ccedil;&otilde;es e publica&ccedil;&atilde;o n&atilde;o fazem parte deste replay.</p>{% endif %}
+    <header class="row align-items-center mb-2 py-1">
+        <div class="col-lg-8 offset-lg-2 text-center">
             <h4 class="rp-title fw-bold text-primary mb-0"><i class="fas fa-shield-alt"></i> Dashboard de Inteligência Preditiva</h4>
             <p class="rp-subtitle text-muted mb-0" style="font-size:0.82rem;">Termômetro de Tensão Territorial — Áreas Monitoradas</p>
         </div>
-    </div>
+        <nav class="col-lg-2 text-center text-lg-end mt-2 mt-lg-0" aria-label="Memória e decisões">
+            <a id="project-memory-link" href="{{ url_for('project_memory') }}" class="btn btn-outline-primary btn-sm">Memória do projeto</a>
+        </nav>
+    </header>
+
+
     
     <!-- BANNER DE STATUS DO AGENTE ANALÍTICO EM TEMPO REAL -->
     <div class="row mb-3 justify-content-center animate-agent-alert" id="agent-alert-container" style="display:none; transition: all 0.3s ease;">
@@ -330,27 +336,27 @@
         <div class="col-md-2 col-4">
             <div class="card metric-card border-danger mb-0 py-1">
                 <div class="card-body text-center p-2">
-                    <h6 class="card-title text-danger mb-0" style="font-size:0.75rem;">Alta Tensão Crítica</h6>
+                    <h6 class="card-title text-danger mb-0" style="font-size:0.75rem;">{% if stgat_replay_mode %}Faixa 75-100{% else %}Alta Tensão Crítica{% endif %}</h6>
                     <p class="card-text fw-bold mb-0" style="font-size:1.6rem;line-height:1.2;" id="high-risk-count">-</p>
-                    <small class="text-muted" style="font-size:0.68rem;">Crítico (≥71)</small>
+                    <small class="text-muted" style="font-size:0.68rem;">Crítico (≥{{ risk_thresholds.critical_min|int }})</small>
                 </div>
             </div>
         </div>
         <div class="col-md-2 col-4">
             <div class="card metric-card border-warning mb-0 py-1">
                 <div class="card-body text-center p-2">
-                    <h6 class="card-title text-warning mb-0" style="font-size:0.75rem;">Tensão Elevada</h6>
+                    <h6 class="card-title text-warning mb-0" style="font-size:0.75rem;">{% if stgat_replay_mode %}Faixa 50-75{% else %}Tensão Elevada{% endif %}</h6>
                     <p class="card-text fw-bold mb-0" style="font-size:1.6rem;line-height:1.2;" id="medium-risk-count">-</p>
-                    <small class="text-muted" style="font-size:0.68rem;">Alto (51-70)</small>
+                    <small class="text-muted" style="font-size:0.68rem;">Alto ({{ risk_thresholds.high_min|int }}–{{ risk_thresholds.high_max|string|replace('.', ',') }})</small>
                 </div>
             </div>
         </div>
         <div class="col-md-2 col-4">
             <div class="card metric-card border-info mb-0 py-1">
                 <div class="card-body text-center p-2">
-                    <h6 class="card-title text-info mb-0" style="font-size:0.75rem;">Tensão Moderada</h6>
+                    <h6 class="card-title text-info mb-0" style="font-size:0.75rem;">{% if stgat_replay_mode %}Faixa 25-50{% else %}Tensão Moderada{% endif %}</h6>
                     <p class="card-text fw-bold mb-0" style="font-size:1.6rem;line-height:1.2;" id="low-risk-count">-</p>
-                    <small class="text-muted" style="font-size:0.68rem;">Moderado (31-50)</small>
+                    <small class="text-muted" style="font-size:0.68rem;">Moderado ({{ risk_thresholds.moderate_min|int }}–{{ risk_thresholds.moderate_max|string|replace('.', ',') }})</small>
                 </div>
             </div>
         </div>
@@ -359,9 +365,9 @@
         <div class="col-md-10 rp-map-col">
             <div class="card shadow-sm h-100 w-100">
                 <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
-                    <span><i class="fas fa-map-marked-alt"></i> Mapa Tático Operacional</span>
+                    <span><i class="fas fa-map-marked-alt"></i> {% if stgat_replay_mode %}Mapa de replay histórico{% else %}Mapa Tático Operacional{% endif %}</span>
                     <div class="rp-map-badges">
-                        <span class="badge bg-info me-2">⏱️ Janela 30 Dias</span>
+                        <span class="badge bg-info me-2">⏱️ Previsão de <span class="prediction-horizon-days">{{ prediction_horizon_days }}</span> dias</span>
                         <span class="badge bg-success">Motor REPORT PREVIEW Ativo</span>
                     </div>
                 </div>
@@ -399,17 +405,17 @@
         <div class="col-md-2 rp-sidebar-col" style="overflow: hidden;">
             <div class="card shadow-sm h-100 w-100" style="display: flex; flex-direction: column; overflow: hidden;">
                 <div class="card-header">
-                    <strong>Fatores de Tensão</strong>
+                    <strong>{% if stgat_replay_mode %}Indicadores do replay{% else %}Fatores de Tensão{% endif %}</strong>
                     <div class="alert alert-warning alert-sm mt-2 mb-0 p-2 small">
-                        <i class="fas fa-info-circle"></i> <strong>Nota:</strong> Projeção de tensão territorial para os <strong>próximos 30 dias</strong>, não apenas amanhã
+                        <i class="fas fa-info-circle"></i> <strong>Nota:</strong> Projeção de tensão territorial para os <strong>próximos <span class="prediction-horizon-days">{{ prediction_horizon_days }}</span> dias</strong>.
                     </div>
                 </div>
                 <div class="card-body sidebar-card-body" style="overflow-y: auto; flex: 1; padding: 12px; font-size: 0.9rem;">
                     <div id="window-info" class="mb-1" style="font-size: 0.8rem;">
                         <small class="text-muted d-block" id="base-historica-info">Base Histórica: 19/11/2025 → 19/03/2026 (120 dias)</small>
-                        <small class="text-primary fw-bold" id="horizon-info">Horizonte de Predição: 30 dias</small>
-                        <small class="text-success d-block" id="validity-info">📅 Janela de Inteligência: Projeção 30 dias (Tempo Real)</small>
-                        <small class="text-secondary d-block" id="model-window-info">Modelo: Híbrido Poisson 80% + ST-GAT v5 20% (Janela: 120d)</small>
+                        <small class="text-primary fw-bold" id="horizon-info">Horizonte de previsão: <span class="prediction-horizon-days">{{ prediction_horizon_days }}</span> dias</small>
+                        <small class="text-success d-block" id="validity-info">📅 Intervalo da previsão: aguardando datas da base</small>
+                        <small class="text-secondary d-block" id="model-window-info">{% if stgat_replay_mode %}Modelo: ST-GAT + RL (Janela: 85d){% else %}Modelo: aguardando identifica&ccedil;&atilde;o{% endif %}</small>
                         <small class="text-warning d-none" id="model-validation-info"></small>
                     </div>
 
@@ -420,7 +426,7 @@
                         <button class="btn btn-outline-info btn-sm" id="btn-sync-sheets" title="Importar eventos exógenos registrados na planilha Google Sheets">
                             <i class="fas fa-table"></i> Importar Eventos (Sheets)
                         </button>
-                        <button class="btn btn-success btn-sm" id="btn-export-screenshot-publish" title="Exportar snapshot, sincronizar e publicar no repositório screenshot">
+                        <button class="btn btn-success btn-sm" id="btn-export-screenshot-publish" {% if stgat_replay_mode %}disabled aria-disabled="true"{% endif %} title="Exportar snapshot, sincronizar e publicar no repositório screenshot">
                             <i class="fas fa-upload"></i> Atualizar e Publicar Git
                         </button>
                         <a href="/connections" class="btn btn-outline-dark btn-sm">
@@ -434,10 +440,10 @@
 
                     <div class="d-grid gap-1 mb-2 simulation-ui-container" style="gap: 6px !important;">
                         <div class="btn-group" role="group">
-                            <button class="btn btn-outline-primary btn-sm" id="btn-simulate" title="Simular posicionamento de equipe no terreno">
+                            <button class="btn btn-outline-primary btn-sm" id="btn-simulate" {% if stgat_replay_mode %}disabled aria-disabled="true"{% endif %} title="Simular posicionamento de equipe no terreno">
                                 <i class="fas fa-motorcycle"></i> Equipe
                             </button>
-                            <button class="btn btn-outline-danger btn-sm" id="btn-simulate-exo" title="Simular cenário de conflito ou evento crítico">
+                            <button class="btn btn-outline-danger btn-sm" id="btn-simulate-exo" {% if stgat_replay_mode %}disabled aria-disabled="true"{% endif %} title="Simular cenário de conflito ou evento crítico">
                                 <i class="fas fa-radiation"></i> Conflito
                             </button>
                         </div>
@@ -487,24 +493,24 @@
                                         <strong id="metric-top5-mean">—</strong>
                                     </div>
                                     <div class="metric-mini" title="Tensão média das 10 áreas no topo do termômetro. Útil para priorização territorial tática.">
-                                        <span class="text-muted">Alerta do Top 10:</span>
+                                        <span class="text-muted">Média do Top 10:</span>
                                         <strong id="metric-top10-mean">—</strong>
                                     </div>
                                     <div class="metric-mini" title="O menor score necessário para entrar no grupo das 5 áreas mais críticas. Define a linha de corte.">
-                                        <span class="text-muted">Corte de Prioridade:</span>
+                                        <span class="text-muted">Corte do Top 5:</span>
                                         <strong id="metric-top5-min">—</strong>
                                     </div>
                                 </div>
                                 <div class="col-6">
-                                    <div class="metric-mini" title="Tensão média global de todos os territórios monitorados. Indica o nível geral de pressão territorial no Estado.">
-                                        <span class="text-muted">Calor do Estado:</span>
+                                    <div class="metric-mini" title="Média do índice dos territórios únicos da região selecionada, em pontos.">
+                                        <span class="text-muted">Média da seleção:</span>
                                         <div style="display:flex;align-items:center;gap:8px;">
                                             <strong id="metric-overall-mean">—</strong>
                                             <span id="metric-state-label" style="display:inline-block;padding:3px 8px;border-radius:12px;font-size:0.8rem;color:#fff;background:#6c757d;">—</span>
                                         </div>
                                     </div>
-                                    <div class="metric-mini" title="Indica se a tensão está concentrada em poucos territórios (sinal nítido) ou espalhada pelo estado (pressão difusa).">
-                                        <span class="text-muted">Volatilidade:</span>
+                                    <div class="metric-mini" title="Desvio padrão dos scores entre territórios da seleção, em pontos.">
+                                        <span class="text-muted">Dispersão dos scores:</span>
                                         <strong id="metric-overall-std">—</strong>
                                     </div>
                                     <div class="metric-mini" title="Estado de operação do motor de inteligência Report Preview.">
@@ -515,21 +521,21 @@
                             </div>
                         </div>
                         <div class="alert alert-info mt-1 mb-0 p-1" style="font-size: 0.75rem;">
-                            <i class="fas fa-info-circle"></i> Cobertura Territorial (Cov@K): % das zonas de tensão conhecidas presentes no top-K do termômetro
+                            <i class="fas fa-info-circle"></i> Índices em pontos para a previsão de <span class="prediction-horizon-days">{{ prediction_horizon_days }}</span> dias. Médias e dispersão descrevem o ranking atual.
                         </div>
                         </div>
                     </div>
                     
-                    <!-- Status de Anomalias (Collapsible) -->
+                    <!-- Pressão e eventos recentes (Collapsible) -->
                     <div id="anomaly-section" style="margin-top: 0; margin-bottom: 0; border-top: 1px solid #ddd; padding-top: 8px;">
                         <button class="btn btn-sm btn-link p-0 text-warning fw-bold" data-bs-toggle="collapse" data-bs-target="#anomaly-collapse" aria-expanded="false">
-                            <i class="fas fa-exclamation-triangle"></i> Status de Anomalias
+                            <i class="fas fa-exclamation-triangle"></i> Pressão e eventos recentes
                         </button>
                         <div id="anomaly-collapse" class="collapse" style="margin-top: 6px;">
                         <div id="anomaly-content" class="small">
-                            <div id="anomaly-level-indicator" title="Índice de 0 a 10 que mede a pressão territorial combinada: CVLI recente + eventos exógenos + territórios de facção. Acima de 7.5 indica instabilidade territorial severa.">
+                            <div id="anomaly-level-indicator" title="Média dos cinco maiores scores do ranking híbrido oficial na região selecionada, em pontos.">
                                 <p class="mb-2">
-                                    <span class="text-muted">Tensão Estadual (0-10):</span>
+                                    <span class="text-muted">Pressão no Top 5:</span>
                                     <strong id="anomaly-level">—</strong>
                                     <span class="badge bg-secondary" id="anomaly-badge">Radar Offline</span>
                                 </p>
@@ -538,7 +544,7 @@
                                 <p class="text-muted small">Sincronizando com motor Report Preview...</p>
                             </div>
                             <div id="model-confidence-container">
-                                <p class="text-muted small mb-1" title="Cobertura dos territórios de facção e CVLI no topo do termômetro. Acima de 80% indica que o modelo está surfaçando as zonas de tensão corretamente.">Cobertura Territorial: <strong id="confidence-percent">—</strong></p>
+                                <p class="text-muted small mb-1" title="Horizonte informado pelo modelo ativo. Os eventos listados usam a janela histórica de sete dias.">Horizonte da previsão: <strong id="confidence-percent">—</strong></p>
                                 <small class="text-muted" style="font-size: 0.7rem;" title="Horário do último processamento de dados realizado pelo motor Report Preview.">Última varredura estadual: <span id="last-anomaly-check">—</span></small>
                             </div>
                         </div>
@@ -553,7 +559,7 @@
                                 <option value="rmf">Região Metropolitana (RMF)</option>
                                 <option value="interior">Interior do Estado</option>
                             </select>
-                            <small class="text-muted d-block mt-2" id="official-model-info"><b>Modelo oficial:</b> Híbrido Poisson 80% + ST-GAT v5 20%.</small>
+                            <small class="text-muted d-block mt-2" id="official-model-info">{% if stgat_replay_mode %}<b>Motor:</b> ST-GAT + RL | Fortaleza. RMF e Interior: treinamento pendente.{% else %}Aguardando identifica&ccedil;&atilde;o do motor.{% endif %}</small>
                             <div class="form-check mt-2">
                                 <input class="form-check-input" type="checkbox" id="toggle-visible-micronodes">
                                 <label class="form-check-label small fw-bold text-danger" for="toggle-visible-micronodes">
@@ -576,7 +582,7 @@
                         <div class="form-check mt-1">
                             <input class="form-check-input" type="checkbox" id="toggle-all-streets">
                             <label class="form-check-label small fw-bold text-success" for="toggle-all-streets">
-                                <i class="fas fa-project-diagram"></i> Colmeia ST-GCN GA (Top 100)
+                                <i class="fas fa-project-diagram"></i> Colmeia GA dinâmica (até 100 células)
                             </label>
                         </div>
                         <h6 class="mb-2 fw-bold text-dark" id="top-list-title" style="font-size: 0.9rem;">🌡️ Top 10 Territórios em Tensão</h6>
@@ -588,7 +594,7 @@
     </div>
     <div class="row mt-4">
         <div class="col-12 text-center text-muted">
-            <small>Sistema desenvolvido para apoio à decisão tática. O modelo ativo é o ST-GAT V5.</small>
+            <small>{% if stgat_replay_mode %}ST-GAT + RL | Pesquisa hist&oacute;rica.{% else %}Motor identificado na resposta da API.{% endif %}</small>
         </div>
     </div>
 </div>
@@ -790,6 +796,7 @@
         if ($(this).is(':checked')) {
             syncStreetFociForRegion($('#region-filter').val());
         } else {
+            ++streetFociRequestId;
             streetFocusMode = false;
             map.getPane('streetsPane').style.zIndex = 400; // Bairros por cima
             map.getPane('streetsPane').style.pointerEvents = 'none';
@@ -857,15 +864,7 @@
         map.getPane('streetsPane').style.pointerEvents = 'auto';
         map.getPane('areaPolygonsPane').style.pointerEvents = 'none';
 
-        var shouldReload = !streetsLoaded
-            || streetsLoadedRegion !== targetRegion
-            || allStreetsLayer.getLayers().length === 0;
-
-        if (shouldReload) {
-            loadStreetFoci(targetRegion);
-        } else if (!map.hasLayer(allStreetsLayer)) {
-            map.addLayer(allStreetsLayer);
-        }
+        loadStreetFoci(targetRegion);
     }
 
     function featureCenterLatLng(feature, layer) {
@@ -896,13 +895,20 @@
         return map.getCenter();
     }
 
-    function loadStreetFoci(region) {
-        var selectedRegion = normalizeStreetFocusRegion(region || $('#region-filter').val() || 'all');
-        showLoading("Calculando a colmeia GA e os 100 focos ST-GCN...");
+    var streetFociRequestId = 0;
 
-        fetch('/api/street_foci?region=' + encodeURIComponent(selectedRegion) + '&shape=hex&min_points=2&limit=100')
-            .then(r => r.json())
+    function loadStreetFoci(region) {
+        var requestId = ++streetFociRequestId;
+        var selectedRegion = normalizeStreetFocusRegion(region || $('#region-filter').val() || 'all');
+        showLoading("Otimizando a colmeia GA com os CVLI recentes...");
+
+        fetch('/api/street_foci?region=' + encodeURIComponent(selectedRegion) + '&shape=hex&min_points=1&limit=100')
+            .then(function(response) {
+                if (!response.ok) throw new Error('Falha no cálculo da colmeia GA');
+                return response.json();
+            })
             .then(data => {
+                if (requestId !== streetFociRequestId || !$('#toggle-all-streets').is(':checked')) return;
                 allStreetsData = data;
                 allStreetsLayer.clearLayers();
 
@@ -910,7 +916,7 @@
                     pane: 'streetsPane',
                     style: function(feature) {
                         var props = feature.properties || {};
-                        var color = streetFocusColor(Number(props.predicted_cvli_probability || props.stgcn_score || props.intensity_pct || 0));
+                        var color = streetFocusColor(Number(props.risk_score ?? props.intensity_pct ?? 0));
                         return {
                             color: color,
                             weight: 1.5,
@@ -921,7 +927,7 @@
                     },
                     pointToLayer: function(feature, latlng) {
                         var props = feature.properties || {};
-                    var color = streetFocusColor(Number(props.predicted_cvli_probability || props.stgcn_score || props.intensity_pct || 0));
+                    var color = streetFocusColor(Number(props.risk_score ?? props.intensity_pct ?? 0));
                         return L.circle(latlng, {
                             radius: Number(props.radius_m || 500),
                             color: color,
@@ -935,9 +941,11 @@
                     onEachFeature: function(feature, layer) {
                         var props = feature.properties || {};
                         var streets = Array.isArray(props.top_streets) ? props.top_streets : [];
-                        var stgcnScore = Number(props.predicted_cvli_probability || props.stgcn_score || 0);
+                        var estimatedScore = Number(props.risk_score ?? 0);
                         var hoverTooltip = `<strong>${props.focus_id || props.name}</strong><br>
-                            <b>Predição ST-GCN:</b> ${stgcnScore.toFixed(1)}%<br>
+                            <b>Índice estimado:</b> ${estimatedScore.toFixed(1)} pts<br>
+                            <b>Horizonte territorial:</b> ${props.prediction_horizon_days} dias<br>
+                            <b>CVLI na célula (30 dias):</b> ${props.total_occurrences}<br>
                             <b>Base:</b> ${props.bairro || props.cidade || 'CE'}<br>
                             <b>Raio:</b> ${Math.round(props.radius_m || 500)}m`;
                         layer.bindTooltip(hoverTooltip, {
@@ -952,7 +960,7 @@
                             if (layer.bringToFront) layer.bringToFront();
                             });
                             layer.on('mouseout', function() {
-                                var color = streetFocusColor(Number(props.predicted_cvli_probability || props.stgcn_score || props.intensity_pct || 0));
+                                var color = streetFocusColor(Number(props.risk_score ?? props.intensity_pct ?? 0));
                             layer.setStyle({ color: color, weight: 1.5, fillOpacity: 0.22 });
                         });
                     }
@@ -974,6 +982,7 @@
                 hideLoading(true);
             })
             .catch(err => {
+                if (requestId !== streetFociRequestId) return;
                 hideLoading(true);
                 console.error("Erro ao carregar focos de ruas:", err);
             });
@@ -986,10 +995,28 @@
         }
     });
 
+    const territorialRiskBands = {{ risk_thresholds|tojson }};
+    const initialPredictionHorizon = {{ prediction_horizon_days|tojson }};
+
+    function dashboardPredictionHorizon() {
+        return (metaDataGlobal && metaDataGlobal.prediction_horizon_days) || initialPredictionHorizon;
+    }
+
+    function expectedCvliText(data) {
+        if (!Number.isFinite(data.expected_cvli) || !Number.isInteger(data.prediction_horizon_days)) {
+            return '';
+        }
+        return data.expected_cvli.toFixed(2) + ' CVLI em ' + data.prediction_horizon_days + ' dias';
+    }
+
+    function riskBandRange(minimum, maximum) {
+        return minimum + '–' + maximum.toLocaleString('pt-BR');
+    }
+
     function getColor(d) {
-         return d >= 71 ? '#8B0000' :
-             d >= 51 ? '#E63946' :
-             d >= 31 ? '#F4A261' :
+         return d >= territorialRiskBands.critical_min ? '#8B0000' :
+             d >= territorialRiskBands.high_min ? '#E63946' :
+             d >= territorialRiskBands.moderate_min ? '#F4A261' :
                     '#A8DADC';
     }
 
@@ -1012,16 +1039,16 @@
         var isPoint = (feature.geometry && feature.geometry.type === 'Point');
         
         // Opacidade baseada no risco para refletir o ranking visualmente
-        var isHigh = (score >= 51);
+        var isHigh = (score >= territorialRiskBands.high_min);
         
         var borderColor = isHigh ? 'white' : '#999999';
         var borderWeight = isPoint ? 2 : (isHigh ? 2 : 1);
         
         // Opacidade dinâmica para dar destaque ao Top do Ranking
         var fillOpacity = isPoint ? 1.0 : 
-                          (score >= 71 ? 0.60 : 
-                          (score >= 51 ? 0.45 : 
-                          (score >= 31 ? 0.28 : 0.12)));
+                          (score >= territorialRiskBands.critical_min ? 0.60 :
+                          (score >= territorialRiskBands.high_min ? 0.45 :
+                          (score >= territorialRiskBands.moderate_min ? 0.28 : 0.12)));
 
         return {
             radius: isPoint ? 10 : 10,
@@ -1036,9 +1063,9 @@
     }
 
     function getStatus(score, type) {
-        if (score >= 71) return { label: 'CRÍTICO (' + type + ')', class: 'bg-danger' };
-        if (score >= 51) return { label: 'ALTO (' + type + ')', class: 'bg-danger opacity-75' };
-        if (score >= 31) return { label: 'MODERADO (' + type + ')', class: 'bg-warning text-dark' };
+        if (score >= territorialRiskBands.critical_min) return { label: 'CRÍTICO (' + type + ')', class: 'bg-danger' };
+        if (score >= territorialRiskBands.high_min) return { label: 'ALTO (' + type + ')', class: 'bg-danger opacity-75' };
+        if (score >= territorialRiskBands.moderate_min) return { label: 'MODERADO (' + type + ')', class: 'bg-warning text-dark' };
         return { label: 'BAIXO (' + type + ')', class: 'bg-info text-dark' };
     }
 
@@ -1046,11 +1073,11 @@
     legend.onAdd = function (map) {
         var div = L.DomUtil.create('div', 'legend');
         div.innerHTML = '<strong>Tensão Territorial (Ranking)</strong><br>';
-        div.innerHTML += '<i style="background:' + getColor(75) + '"></i> Crítico (≥ 71)<br>';
-        div.innerHTML += '<i style="background:' + getColor(60) + '"></i> Alto (51–70)<br>';
-        div.innerHTML += '<i style="background:' + getColor(40) + '"></i> Moderado (31–50)<br>';
-        div.innerHTML += '<i style="background:' + getColor(20) + '"></i> Baixo (0–30)<br>';
-        div.innerHTML += '<hr style="margin: 5px 0; opacity: 0.5;"><small style="color: #666;">🕐 <strong>Janela:</strong> Próximos 30 dias<br/><strong>📊 Ranking:</strong> Cobertura Territorial (Cov@K)</small>';
+        div.innerHTML += '<i style="background:' + getColor(territorialRiskBands.critical_min) + '"></i> Crítico (≥' + territorialRiskBands.critical_min + ')<br>';
+        div.innerHTML += '<i style="background:' + getColor(territorialRiskBands.high_min) + '"></i> Alto (' + riskBandRange(territorialRiskBands.high_min, territorialRiskBands.high_max) + ')<br>';
+        div.innerHTML += '<i style="background:' + getColor(territorialRiskBands.moderate_min) + '"></i> Moderado (' + riskBandRange(territorialRiskBands.moderate_min, territorialRiskBands.moderate_max) + ')<br>';
+        div.innerHTML += '<i style="background:' + getColor(0) + '"></i> Baixo (' + riskBandRange(0, territorialRiskBands.low_max) + ')<br>';
+        div.innerHTML += '<hr style="margin: 5px 0; opacity: 0.5;"><small style="color: #666;">🕐 <strong>Previsão:</strong> Próximos ' + dashboardPredictionHorizon() + ' dias<br/><strong>📊 Ranking:</strong> Cobertura Territorial (Cov@K)</small>';
         return div;
     };
     legend.addTo(map);
@@ -1509,16 +1536,14 @@
         var faction = feature.faction || data.faction || 'N/D';
         var statusLabel = feature.status_label || data.status_label || 'N/D';
         var riskScore = (typeof data.risk_score_pct === 'number')
-            ? data.risk_score_pct.toFixed(1) + '%'
-            : (typeof feature.risk_score === 'number' ? feature.risk_score.toFixed(1) + '%' : 'N/D');
+            ? data.risk_score_pct.toFixed(1) + ' pts'
+            : (typeof feature.risk_score === 'number' ? feature.risk_score.toFixed(1) + ' pts' : 'N/D');
         var confidencePct = (typeof data.confidence_pct === 'number')
             ? data.confidence_pct.toFixed(1) + '%'
             : (typeof data.confidence === 'number' ? (data.confidence * 100).toFixed(1) + '%' : 'N/D');
-        var modelFamily = data.model_family || data.model_architecture || 'Poisson Ranker Estadual';
-        var primarySignalLabel = data.primary_signal_label || 'Sinal Poisson do ranking operacional';
-        var expectedCvli30d = (typeof data.expected_cvli_30d === 'number')
-            ? data.expected_cvli_30d.toFixed(2)
-            : 'N/D';
+        var modelFamily = data.model_family || data.model_architecture || 'Modelo nao identificado';
+        var primarySignalLabel = data.primary_signal_label || 'Sinal nao informado';
+        var expectedCvli = expectedCvliText(data);
         var reportMoment = formatTimestampForReport(state.capturedAt);
         var argumentBullets = [];
 
@@ -1554,7 +1579,9 @@
         if (data.peak_time_label || data.peak_hours) {
             modelSection += '<p><strong>Pico temporal provavel:</strong> ' + escapeHtml(data.peak_time_label || data.peak_hours) + '</p>';
         }
-        modelSection += '<p><strong>CVLI esperado no horizonte de 30 dias:</strong> ' + escapeHtml(expectedCvli30d) + '</p>';
+        if (expectedCvli) {
+            modelSection += '<p><strong>Estimativa do modelo:</strong> ' + escapeHtml(expectedCvli) + '</p>';
+        }
         modelSection += buildExplainabilityList(data.model_drivers || [], function(driver) {
             if (!driver || !driver.label) return '';
             var valueText = (typeof driver.value_pct === 'number') ? driver.value_pct.toFixed(1) + '%' : 'N/D';
@@ -1804,9 +1831,9 @@
             }).forEach(function(item) {
                 var score = Number(item.risk_score);
                 if (!Number.isFinite(score)) return;
-                if (score >= 71) criticalRisk++;
-                else if (score >= 51) highRisk++;
-                else if (score >= 31) mediumRisk++;
+                if (score >= territorialRiskBands.critical_min) criticalRisk++;
+                else if (score >= territorialRiskBands.high_min) highRisk++;
+                else if (score >= territorialRiskBands.moderate_min) mediumRisk++;
                 else stableAreas++;
             });
             $('#high-risk-count').text(criticalRisk);
@@ -1831,15 +1858,14 @@
             $('#base-historica-info').text('Base Histórica: ' + dateText + ' (' + days + ' dias)');
         }
 
-        // Horizonte fixo: 30 dias.
-        $('#horizon-info').text('Horizonte de Predição: 30 dias');
+        $('.prediction-horizon-days').text(dashboardPredictionHorizon());
         if (metaDataGlobal && metaDataGlobal.intelligence_label) {
             $('#validity-info').html('<i class="fas fa-brain"></i> ' + metaDataGlobal.intelligence_label);
         }
 
         // Show model's internal window and architecture
         try {
-            var modelArch = (metaDataGlobal && metaDataGlobal.model_architecture) || 'Híbrido Poisson 80% + ST-GAT v5 20%';
+            var modelArch = (metaDataGlobal && metaDataGlobal.model_architecture) || 'Modelo nao identificado';
             var modelWindow = (metaDataGlobal && metaDataGlobal.model_window_cvli) || 120;
             $('#model-window-info').html('Modelo: <strong>' + modelArch + '</strong> (Janela: ' + modelWindow + 'd)');
             var selectedDescription = (metaDataGlobal && metaDataGlobal.selected_model_description) || '';
@@ -1857,16 +1883,16 @@
             // Mostra informações de ranking se disponível
             if (metaDataGlobal && metaDataGlobal.ranking_info) {
                 var rankInfo = metaDataGlobal.ranking_info;
-                var rankText = 'Top 1% atual: >=' + rankInfo.top_1_percent_threshold.toFixed(0) + '% | ' +
-                              'Top 5% atual: >=' + rankInfo.top_5_percent_threshold.toFixed(0) + '% | ' +
-                              'Top 10% atual: >=' + rankInfo.top_10_percent_threshold.toFixed(0) + '%';
+                var rankText = 'Top 1% atual: >=' + rankInfo.top_1_percent_threshold.toFixed(0) + ' pts | ' +
+                              'Top 5% atual: >=' + rankInfo.top_5_percent_threshold.toFixed(0) + ' pts | ' +
+                              'Top 10% atual: >=' + rankInfo.top_10_percent_threshold.toFixed(0) + ' pts';
                 $('#ranking-details').text(rankText);
                 if (rankInfo.risk_bands) {
-                    var riskBands = rankInfo.risk_bands;
-                    var bandText = 'Faixas oficiais: Baixo 0-' + riskBands.low_max.toFixed(0) +
-                                  ' | Moderado ' + riskBands.moderate_min.toFixed(0) + '-50' +
-                                  ' | Alto ' + riskBands.high_min.toFixed(0) + '-70' +
-                                  ' | Critico >=' + riskBands.critical_min.toFixed(0);
+                    var riskBands = {...territorialRiskBands, ...rankInfo.risk_bands};
+                    var bandText = 'Faixas do índice em pontos | Baixo ' + riskBandRange(0, riskBands.low_max) +
+                                  ' | Moderado ' + riskBandRange(riskBands.moderate_min, riskBands.moderate_max) +
+                                  ' | Alto ' + riskBandRange(riskBands.high_min, riskBands.high_max) +
+                                  ' | Crítico ≥' + riskBands.critical_min;
                     $('#risk-band-details').text(bandText).show();
                 } else {
                     $('#risk-band-details').hide();
@@ -1905,32 +1931,35 @@
         // Atualizar estatísticas descritivas do modelo
         try {
             if (metaDataGlobal) {
-                var fmt = function(v) { return (typeof v === 'number') ? v.toFixed(1) + '%' : '—'; };
-                $('#metric-top5-mean').text(fmt(metaDataGlobal.stats_top5_mean));
-                $('#metric-top10-mean').text(fmt(metaDataGlobal.stats_top10_mean));
-                $('#metric-top5-min').text(fmt(metaDataGlobal.stats_top5_min));
-                $('#metric-overall-mean').text(fmt(metaDataGlobal.stats_overall_mean));
-                $('#metric-overall-std').text(fmt(metaDataGlobal.stats_overall_std));
-
-                // Se houver manager_view, atualiza os badges/labels específicos
-                if (metaDataGlobal.manager_view) {
-                    var mv = metaDataGlobal.manager_view;
-                    try {
-                        var lbl = mv.state_temperature_label || '—';
-                        var color = mv.state_temperature_color || '#6c757d';
-                        $('#metric-state-label').text(lbl).css({'background': color, 'color': '#fff'});
-                    } catch (e) {}
-                    
-                    if (typeof mv.confidence_pct === 'number') {
-                        $('#confidence-percent').text(mv.confidence_pct.toFixed(1) + '%');
+                var selectedRegion = normalizeDashboardRegion($('#region-filter').val(), 'all');
+                var uniqueScores = new Map();
+                (riskDataGlobal || []).forEach(function(row) {
+                    var region = normalizeDashboardRegion(row.region_type || row.region, 'unknown');
+                    if ((selectedRegion === 'all' || region === selectedRegion) && Number.isFinite(row.risk_score)) {
+                        uniqueScores.set(region + '|' + (row.clean_name || normalizeName(row.name)), row.risk_score);
                     }
-                }
+                });
+                var scores = Array.from(uniqueScores.values()).sort(function(a, b) { return b - a; });
+                var mean = function(values) { return values.length ? values.reduce(function(a,b) { return a+b; }, 0) / values.length : null; };
+                var average = mean(scores);
+                var dispersion = scores.length ? Math.sqrt(mean(scores.map(function(v) { return Math.pow(v-average,2); }))) : null;
+                var fmt = function(v) { return Number.isFinite(v) ? v.toFixed(1) + ' pts' : '—'; };
+                $('#metric-top5-mean').text(fmt(mean(scores.slice(0,5))));
+                $('#metric-top10-mean').text(fmt(mean(scores.slice(0,10))));
+                $('#metric-top5-min').text(fmt(scores.length ? scores[Math.min(5,scores.length)-1] : null));
+                $('#metric-overall-mean').text(fmt(average));
+                $('#metric-overall-std').text(fmt(dispersion));
+                var state = Number.isFinite(average) ? getStatus(average, 'seleção') : {label:'SEM DADOS',class:'bg-secondary'};
+                $('#metric-state-label').text(state.label.split(' (')[0]).attr('class', 'badge ' + state.class);
+                $('#metric-status').text(scores.length ? 'Ranking disponível' : 'Sem dados');
+
             }
         } catch (e) {
             console.warn('Failed to update metrics', e);
         }
 
         syncRiskCardsFromVisibleMap();
+        if ($('#toggle-all-streets').is(':checked')) loadStreetFoci($('#region-filter').val());
         // Update Map Style
         if (geojsonLayer) {
             geojsonLayer.eachLayer(function(layer) {
@@ -2110,6 +2139,7 @@
                         var nameKey = item.clean_name || normalizeName(item.name || '');
                         var composite = nameKey + '|' + regionKey;
                         riskByName[composite] = item;
+                    (item.lookup_aliases || []).forEach(function(alias) { riskByName[alias + "|" + regionKey] = item; });
                     } catch (e) {
                         // ignore malformed items
                     }
@@ -2138,6 +2168,8 @@
                     feature.properties.name = r.name || rawName;
                     feature.properties.node_id = (r.node_id !== undefined && r.node_id !== null) ? r.node_id : null;
                     feature.properties.metrics = r.metrics || {};
+                    feature.properties.expected_cvli = r.expected_cvli;
+                    feature.properties.prediction_horizon_days = r.prediction_horizon_days;
                         feature.properties.peak_hours = (r.peak_hours || ((r.metrics || {}).peak_hours) || feature.properties.peak_hours || '');
                         feature.properties.peak_weekday = (r.peak_weekday || ((r.metrics || {}).peak_weekday) || feature.properties.peak_weekday || '');
                         feature.properties.peak_time_label = (r.peak_time_label || ((r.metrics || {}).peak_time_label) || feature.properties.peak_time_label || '');
@@ -2160,7 +2192,7 @@
                     var nodeName = feature.properties.name || 'Nó Dinâmico';
                     var nodeId = feature.properties.node_id || feature.properties.id || '';
                     var riskScoreRaw = feature.properties.risk_score;
-                    var riskDisplay = (typeof riskScoreRaw === 'number') ? (riskScoreRaw.toFixed(1) + '%') : '—';
+                    var riskDisplay = (typeof riskScoreRaw === 'number') ? (riskScoreRaw.toFixed(1) + ' pts') : '—';
                     var popupText = '<strong>' + nodeName + '</strong><br/>' +
                                     'ID: ' + nodeId + '<br/>' +
                                     'Risco: ' + riskDisplay + '<br/>' +
@@ -2244,6 +2276,7 @@
             var nameKey = item.clean_name || normalizeName(item.name || '');
             var composite = nameKey + '|' + regionKey;
             riskByName[composite] = item;
+                    (item.lookup_aliases || []).forEach(function(alias) { riskByName[alias + "|" + regionKey] = item; });
         });
 
         // 3. Atualizar as propriedades de cada feature na fonte completa
@@ -2309,6 +2342,7 @@
                 var nameKey = item.clean_name || normalizeName(item.name || '');
                 var composite = nameKey + '|' + regionKey;
                 riskByName[composite] = item;
+                    (item.lookup_aliases || []).forEach(function(alias) { riskByName[alias + "|" + regionKey] = item; });
             } catch(e) {}
         });
 
@@ -2329,6 +2363,8 @@
             feature.properties.name = r.name || rawName;
             feature.properties.node_id = (r.node_id !== undefined && r.node_id !== null) ? r.node_id : null;
             feature.properties.metrics = r.metrics || {};
+            feature.properties.expected_cvli = r.expected_cvli;
+            feature.properties.prediction_horizon_days = r.prediction_horizon_days;
             feature.properties.peak_hours = (r.peak_hours || ((r.metrics || {}).peak_hours) || feature.properties.peak_hours || '');
             feature.properties.peak_weekday = (r.peak_weekday || ((r.metrics || {}).peak_weekday) || feature.properties.peak_weekday || '');
             feature.properties.peak_time_label = (r.peak_time_label || ((r.metrics || {}).peak_time_label) || feature.properties.peak_time_label || '');
@@ -2634,9 +2670,9 @@
     }
 
         function getRiskLevel(score) {
-            if (score >= 71) return { label: 'Crítico', class: 'bg-danger text-white' };
-            if (score >= 51) return { label: 'Alto', class: 'bg-warning text-dark' };
-            if (score >= 31) return { label: 'Moderado', class: 'bg-info text-dark' };
+            if (score >= territorialRiskBands.critical_min) return { label: 'Crítico', class: 'bg-danger text-white' };
+            if (score >= territorialRiskBands.high_min) return { label: 'Alto', class: 'bg-warning text-dark' };
+            if (score >= territorialRiskBands.moderate_min) return { label: 'Moderado', class: 'bg-info text-dark' };
             return { label: 'Baixo', class: 'bg-secondary text-white' };
         }
     
@@ -2745,7 +2781,6 @@
             var feature = layer.feature;
             // Prefer final backend `risk_score` (post-ranking). Fallback to CVLI raw percentiles.
             var score = typeof feature.properties.risk_score !== 'undefined' && feature.properties.risk_score !== null ? feature.properties.risk_score : (feature.properties.risk_score_cvli || 0);
-            var predVal = feature.properties.cvli_pred;
             var peakHoursText = feature.properties.peak_time_label || ((feature.properties.metrics || {}).peak_time_label) || feature.properties.peak_hours || ((feature.properties.metrics || {}).peak_hours) || '';
             var typeLabel = 'Inteligência';
             var status = getStatus(score, typeLabel);
@@ -2755,8 +2790,8 @@
             // Friendly fields provided by backend: status_label, tension_text, cvli_prediction_text
             var friendlyLabel = feature.properties.status_label || status.label;
             var level = getRiskLevel(score);
-            var riskText = feature.properties.risk_text || (Math.round(score) + '% — ' + friendlyLabel);
-            var predText = feature.properties.cvli_prediction_text || (predVal && predVal > 0 ? ('Estimativa: ~' + predVal.toFixed(1) + ' ocorrências/30d') : 'Sem eventos recentes na janela');
+            var riskText = feature.properties.risk_text || (score.toFixed(1) + ' pts — ' + friendlyLabel);
+            var predText = expectedCvliText(feature.properties) || 'Estimativa indisponível';
             
             // BUSCAR RUAS CRÍTICAS GEOLOCALIZADAS VIA API
             var bairroParam = feature.properties.name || '';
@@ -2891,9 +2926,8 @@
         var reasonsHtml = '<h5>' + feature.properties.name + '</h5>';
         reasonsHtml += '<p><strong>Facção:</strong> ' + (feature.properties.faction || 'N/A') + '</p>';
         var sideStatus = feature.properties.status_label || status.label;
-        var sidePred = feature.properties.cvli_prediction_text || (predVal && predVal > 0 ? ('~' + predVal.toFixed(1) + ' eventos/30d') : 'Sem eventos recentes na janela');
         reasonsHtml += '<p><strong>Status:</strong> ' + sideStatus + '</p>';
-        reasonsHtml += '<p><strong>Previsão (' + typeLabel + '):</strong> ' + sidePred + '</p>';
+        reasonsHtml += '<p><strong>Previsão (' + typeLabel + '):</strong> ' + predText + '</p>';
         (feature.properties.reasons || []).forEach(function(r) { reasonsHtml += '<li>' + r + '</li>'; });
         reasonsHtml += '</ul>';
         $('#selected-info').html(reasonsHtml);
@@ -2933,32 +2967,31 @@
                         trend = {
                             direction: legacyTrend.indexOf('increas') >= 0 || legacyTrend.indexOf('alta') >= 0 ? 'up' : (legacyTrend.indexOf('queda') >= 0 || legacyTrend.indexOf('down') >= 0 ? 'down' : 'stable'),
                             label: legacyTrend.indexOf('increas') >= 0 || legacyTrend.indexOf('alta') >= 0 ? 'Alta de Risco' : (legacyTrend.indexOf('queda') >= 0 || legacyTrend.indexOf('down') >= 0 ? 'Queda de Risco' : 'Estável'),
-                            message: 'Tendência inferida a partir do padrão temporal recente.',
-                            horizon_days: 30
+                            message: 'Tendência inferida a partir do padrão temporal recente.'
                         };
                     }
                 }
                 if (trend) {
                     var trendColor = trend.direction === 'up' ? '#dc3545' : (trend.direction === 'down' ? '#198754' : '#0d6efd');
                     var trendIcon = trend.direction === 'up' ? '↗' : (trend.direction === 'down' ? '↘' : '→');
-                    var horizon = trend.horizon_days || 30;
                     html += '<div style="background:#f8fbff; border:1px solid #dbe7ff; border-left:4px solid ' + trendColor + '; padding:10px 12px; margin:8px 0; border-radius:6px;">'
                           + '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">'
-                          + '<strong style="font-size:0.9rem; color:#1f2937;">Tendência Futura (' + horizon + 'd)</strong>'
+                          + '<strong style="font-size:0.9rem; color:#1f2937;">Tendência recente</strong>'
                           + '<span style="font-weight:700; color:' + trendColor + ';">' + trendIcon + ' ' + (trend.label || 'Estável') + '</span>'
                           + '</div>'
                           + '<div style="font-size:0.88rem; color:#334155;">' + (trend.message || 'Sem desvio relevante na série recente.') + '</div>'
                           + '</div>';
                 }
                 
-                var modelFamily = data.model_family || data.model_architecture || 'Poisson Ranker';
-                var primarySignalLabel = data.primary_signal_label || 'Sinal Poisson do ranking operacional';
+                var modelFamily = data.model_family || data.model_architecture || 'Modelo nao identificado';
+                var primarySignalLabel = data.primary_signal_label || 'Sinal nao informado';
                 if (modelFamily || primarySignalLabel) {
                     html += '<div style="background:#eef6ff; border:1px solid #d7e6ff; border-radius:6px; padding:10px 12px; margin:8px 0;">'
                           + '<div style="font-size:0.82rem; font-weight:700; color:#315ea8; margin-bottom:4px;">Leitura do modelo ativo</div>'
                           + '<div style="font-size:0.9rem; color:#1f2937;"><strong>' + escapeHtml(modelFamily) + '</strong> usando <strong>' + escapeHtml(primarySignalLabel) + '</strong>.</div>';
-                    if (typeof data.expected_cvli_30d === 'number') {
-                        html += '<div style="font-size:0.85rem; color:#475569; margin-top:4px;">CVLI esperado no horizonte de 30 dias: <strong>' + data.expected_cvli_30d.toFixed(2) + '</strong>.</div>';
+                    var expectedCvli = expectedCvliText(data);
+                    if (expectedCvli) {
+                        html += '<div style="font-size:0.85rem; color:#475569; margin-top:4px;">Estimativa do modelo: <strong>' + escapeHtml(expectedCvli) + '</strong>.</div>';
                     }
                     html += '</div>';
                 }
@@ -2984,9 +3017,9 @@
                     });
                 }
 
-                // 2. Drivers do Poisson
+                // 2. Fatores do modelo
                 if (data.model_drivers && data.model_drivers.length > 0) {
-                    html += '<div class="mb-2"><strong style="font-size: 0.9rem;">Drivers do Poisson para esta área:</strong></div>';
+                    html += '<div class="mb-2"><strong style="font-size: 0.9rem;">Fatores do modelo para esta área:</strong></div>';
                     data.model_drivers.forEach(function(driver) {
                         if (!driver) return;
                         var valueText = (typeof driver.value_pct === 'number') ? driver.value_pct.toFixed(1) + '%' : 'N/D';
@@ -3067,21 +3100,21 @@
     }
     
     function loadAnomalyStatus() {
-        fetch('/api/anomaly_status')
+        fetch('/api/anomaly_status?region=' + encodeURIComponent($('#region-filter').val() === 'all' ? 'global' : $('#region-filter').val()))
             .then(response => {
                 if (!response.ok) throw new Error('Anomaly status fetch failed');
                 return response.json();
             })
             .then(data => {
                 // Proteção contra campos indefinidos
-                var level = (typeof data.anomaly_level === 'number') ? data.anomaly_level : 0;
-                var tension = level.toFixed(1);
+                var level = data.anomaly_level;
+                var tension = Number.isFinite(level) ? level.toFixed(1) + ' pts' : '—';
                 $('#anomaly-level').text(tension);
                 
                 // Update badge color
                 var badgeClass = 'bg-secondary';
-                if (level >= 7.5) badgeClass = 'bg-danger';
-                else if (level >= 5.0) badgeClass = 'bg-warning text-dark';
+                if (level >= territorialRiskBands.critical_min) badgeClass = 'bg-danger';
+                else if (level >= territorialRiskBands.high_min) badgeClass = 'bg-warning text-dark';
                 else if (level > 0) badgeClass = 'bg-success';
                 
                 $('#anomaly-badge').attr('class', 'badge ' + badgeClass).text(data.anomaly_risk_level || 'S/ DADOS');
@@ -3104,8 +3137,8 @@
                 
                 // Update model confidence
                 var confidence = '—';
-                if (typeof data.model_confidence === 'number') {
-                    confidence = (data.model_confidence * 100).toFixed(1) + '%';
+                if (Number.isInteger(data.prediction_horizon_days)) {
+                    confidence = data.prediction_horizon_days + ' dias';
                 }
                 $('#confidence-percent').text(confidence);
                 
@@ -3115,6 +3148,9 @@
                 }
             })
             .catch(error => {
+                $('#anomaly-level').text('—');
+                $('#anomaly-badge').attr('class', 'badge bg-secondary').text('Indisponível');
+                $('#confidence-percent').text('—');
                 console.warn('Failed to load anomaly status:', error);
             });
     }
@@ -3186,8 +3222,8 @@
 
                 htmlSrv += `<a href="#" class="list-group-item list-group-item-action py-2 ps-2 pe-1" data-nodeid="${item.node_id}" data-name="${item.name}">
                         <div class="d-flex w-100 justify-content-between align-items-center">
-                            <span class="mb-1" style="line-height:1.2;">${displayIdx}. ${item.name}${peakHtml ? '<br>' + peakHtml : ''}</span>
-                            <div class="text-end ms-2" style="min-width: 70px;">
+                            <span class="mb-1" style="line-height:1.2; min-width:0; overflow-wrap:anywhere;">${displayIdx}. ${item.name}${peakHtml ? '<br>' + peakHtml : ''}</span>
+                            <div class="text-end ms-2 flex-shrink-0 text-nowrap" style="min-width: 85px;">
                                 <small class="d-block text-muted" style="font-size: 0.7rem; line-height: 1;">Tensão</small>
                                 <span class="${cls} fw-bold" style="font-size: 0.85rem;">${item.status_label || ''}</span>
                             </div>
@@ -3295,10 +3331,10 @@
             // Create a clickable item
             html += `<a href="#" class="list-group-item list-group-item-action py-2 ps-2 pe-1" data-idx="${idx}">
                         <div class="d-flex w-100 justify-content-between align-items-center">
-                             <span class="mb-1" style="line-height:1.2;">
+                             <span class="mb-1" style="line-height:1.2; min-width:0; overflow-wrap:anywhere;">
                                  ${idx+1}. ${item.name}${regionSuffix}${peakHoursHtml}
                              </span>
-                             <div class="text-end ms-2" style="min-width: 70px;">
+                             <div class="text-end ms-2 flex-shrink-0 text-nowrap" style="min-width: 85px;">
                                  <small class="d-block text-muted" style="font-size: 0.7rem; line-height: 1;">Tensão</small>
                                  <span class="${riskInfo.class} fw-bold" style="font-size: 0.85rem;">${riskInfo.label}</span>
                              </div>
@@ -3607,6 +3643,7 @@
     var lastCalibrationTime = null;
 
     function checkAutoAjusteStatus() {
+        {% if stgat_replay_mode %}return;{% endif %}
         $.ajax({
             url: '/api/admin/health/calibration-status',
             type: 'GET',

@@ -1,0 +1,32 @@
+INFO:src.core.health_monitor:✅ HealthMonitor inicializado
+INFO:src.core.health_monitor:✅ ConfidenceTracker populado com 12 registros do efficiency history
+✅ Admin Dashboard Registrado em /api/admin/health
+Auto-ajuste deterministico ativo; agente Ollama desativado.
+🚀 API Sentinela V4 (500m) Registrada em /api/v4
+[ST-GAT + RL] Motor padrao local: Fortaleza | validacao historica
+[ST-GAT + RL] Verificando pesos e executando inferencia...
+[ST-GAT + RL] INFERENCIA VERIFICADA {"status": "inference_verified", "model_id": "stgat_121_w85_h7_rl", "version": "2026-12-06-v2", "manifest_sha256": "817cb48c19cf8634fa142e68cc4b959f4309cf2616fa9f961eac57d493d0de6b", "nodes": 121, "channels": 8, "window_days": 85, "horizon_days": 7, "checkpoints": 3, "weights_verified": true, "inference_seconds": 29.034, "output_shape": [121, 7], "observed_through": "2026-11-25", "certified_through": "2026-12-02", "validation_scope": "completed historical replay; not independent or calibrated", "region": "fortaleza", "regional_training": {"fortaleza": "trained", "rmf": "pending", "interior": "pending"}}
+[ST-GAT + RL] AVALIACAO HISTORICA {"lead": 1, "active_nodes": 1, "observed_events": 1, "p10": 0.0, "recall10": 0.0, "capture10": 0.0, "p20": 0.0, "recall20": 0.0, "capture20": 0.0}
+[ST-GAT + RL] AVALIACAO HISTORICA {"lead": 2, "active_nodes": 1, "observed_events": 1, "p10": 0.0, "recall10": 0.0, "capture10": 0.0, "p20": 0.0, "recall20": 0.0, "capture20": 0.0}
+[ST-GAT + RL] AVALIACAO HISTORICA {"lead": 3, "active_nodes": 0, "observed_events": 0, "p10": 0.0, "recall10": null, "capture10": null, "p20": 0.0, "recall20": null, "capture20": null}
+[ST-GAT + RL] AVALIACAO HISTORICA {"lead": 4, "active_nodes": 0, "observed_events": 0, "p10": 0.0, "recall10": null, "capture10": null, "p20": 0.0, "recall20": null, "capture20": null}
+[ST-GAT + RL] AVALIACAO HISTORICA {"lead": 5, "active_nodes": 0, "observed_events": 0, "p10": 0.0, "recall10": null, "capture10": null, "p20": 0.0, "recall20": null, "capture20": null}
+[ST-GAT + RL] AVALIACAO HISTORICA {"lead": 6, "active_nodes": 2, "observed_events": 3, "p10": 0.0, "recall10": 0.0, "capture10": 0.0, "p20": 0.05, "recall20": 0.5, "capture20": 0.3333333432674408}
+[ST-GAT + RL] AVALIACAO HISTORICA {"lead": 7, "active_nodes": 0, "observed_events": 0, "p10": 0.0, "recall10": null, "capture10": null, "p20": 0.0, "recall20": null, "capture20": null}
+[ST-GAT + RL] RMF/INTERIOR: treinamento pendente; sem metricas regionais ficticias.
+[ST-GAT + RL] Monitor de producao legado e publicacao automatica nao iniciados; resultados de pesquisa local.
+
+==================================================
+DASHBOARD ST-GAT + RL PRONTO (PESQUISA HISTORICA)
+ACESSE: http://localhost:49187
+==================================================
+
+ * Serving Flask app 'app'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:49187
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [07/Dec/2026 11:17:53] "GET /api/research/stgat-85d7/provenance HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [07/Dec/2026 11:17:53] "GET /api/risk?region=fortaleza HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [07/Dec/2026 11:17:53] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [07/Dec/2026 11:17:55] "GET /api/polygons HTTP/1.1" 200 -

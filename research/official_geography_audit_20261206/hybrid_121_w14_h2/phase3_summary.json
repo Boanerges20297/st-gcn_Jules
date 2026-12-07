@@ -1,0 +1,67 @@
+{
+  "metrics": [
+    {
+      "model": "adaptive",
+      "horizon": 1,
+      "nll": 0.0367741422920072,
+      "mae": 0.016627075485342573,
+      "brier": 0.005714178987350648
+    },
+    {
+      "model": "adaptive",
+      "horizon": 2,
+      "nll": 0.06428333139362159,
+      "mae": 0.031996606706396154,
+      "brier": 0.011162718550661
+    },
+    {
+      "model": "fixed",
+      "horizon": 1,
+      "nll": 0.03687235587458621,
+      "mae": 0.016873825974275454,
+      "brier": 0.0057176346290331885
+    },
+    {
+      "model": "fixed",
+      "horizon": 2,
+      "nll": 0.06444188915575455,
+      "mae": 0.032410726641152986,
+      "brier": 0.011173263811590891
+    },
+    {
+      "model": "poisson",
+      "horizon": 1,
+      "nll": 0.040613725565102864,
+      "mae": 0.021363786602008352,
+      "brier": 0.005787555032888171
+    },
+    {
+      "model": "poisson",
+      "horizon": 2,
+      "nll": 0.07238535332976974,
+      "mae": 0.04231874894608977,
+      "brier": 0.01147764135727735
+    },
+    {
+      "model": "stgat",
+      "horizon": 1,
+      "nll": 0.036589866306901246,
+      "mae": 0.01637494153071855,
+      "brier": 0.005717324592403308
+    },
+    {
+      "model": "stgat",
+      "horizon": 2,
+      "nll": 0.06386513696205956,
+      "mae": 0.03130983531352009,
+      "brier": 0.011168896600722221
+    }
+  ],
+  "test_days": 333,
+  "feedback_updates": 331,
+  "final_weights": [
+    0.1002008231234433,
+    0.1
+  ],
+  "note": "Retrospective walk-forward; source completeness not independently certified; online supervised feedback, not policy-gradient RL."
+}

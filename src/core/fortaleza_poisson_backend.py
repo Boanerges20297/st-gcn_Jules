@@ -282,6 +282,10 @@ class FortalezaPoissonRuntime:
         return int(self.payload.get("window", 90))
 
     @property
+    def horizon_days(self) -> int:
+        return int(self.payload.get("horizon_days", 14))
+
+    @property
     def feature_cols(self) -> list[str]:
         return list(self.payload.get("feature_cols", FEATURE_COLS))
 
@@ -399,6 +403,9 @@ class FortalezaPoissonRuntime:
                 "base_window": self.window,
                 "historical_fallback": False,
                 "trend": "stable",
+                "expected_cvli": float(raw_pred[idx]),
+                "prediction_horizon_days": self.horizon_days,
+                # Alias legado. O horizonte real vem do payload do modelo.
                 "expected_cvli_30d": float(raw_pred[idx]),
                 "primary_signal_label": "Sinal Poisson do ranking operacional",
                 "model_family": "Poisson Ranker",

@@ -1,0 +1,536 @@
+{
+  "source_rows": 3436,
+  "faction_known": 0,
+  "selected_k": 10,
+  "bic_grid": [
+    {
+      "k": 1,
+      "bic": 38908.33612853579
+    },
+    {
+      "k": 2,
+      "bic": 37847.78266370532
+    },
+    {
+      "k": 3,
+      "bic": 37219.98314726235
+    },
+    {
+      "k": 4,
+      "bic": 36902.15106417846
+    },
+    {
+      "k": 5,
+      "bic": 36406.590363639414
+    },
+    {
+      "k": 6,
+      "bic": 36184.18187322493
+    },
+    {
+      "k": 7,
+      "bic": 36012.01787114579
+    },
+    {
+      "k": 8,
+      "bic": 35893.641729378716
+    },
+    {
+      "k": 9,
+      "bic": 35802.07940198843
+    },
+    {
+      "k": 10,
+      "bic": 35732.575545300584
+    }
+  ],
+  "variants": [
+    {
+      "k": 2,
+      "bic": 37847.78266370532,
+      "counts_train": [
+        1689,
+        1492
+      ],
+      "counts_2026": [
+        181,
+        74
+      ],
+      "transitions": {
+        "n": 237,
+        "same_rate": 0.5443037974683544,
+        "expected_same_prior90": 0.5678062969429539,
+        "within_mean_km": 5.6860446828764015,
+        "cross_mean_km": 13.039299859459952,
+        "long_jump_share": 0.4345991561181435,
+        "cross_share_long_jumps": 0.8737864077669902
+      },
+      "global": {
+        "all": {
+          "train_n": 2973,
+          "test": {
+            "n": 236,
+            "static": 9.04884100528151,
+            "linear": 16.02365404708942,
+            "shrink": 7.854914385670901,
+            "history90": 6.896286301753547,
+            "positive_direction": 0.26548672566371684,
+            "cosine": -0.40090437880385754,
+            "alpha": -0.5
+          }
+        },
+        "same_context": {
+          "train_n": 787,
+          "test": {
+            "n": 79,
+            "static": 5.77960014490183,
+            "linear": 9.543262664084137,
+            "shrink": 5.317354276083877,
+            "history90": 5.9861139676679676,
+            "positive_direction": 0.3611111111111111,
+            "cosine": -0.2656540609970339,
+            "alpha": -0.5
+          }
+        },
+        "cross_context": {
+          "train_n": 2186,
+          "test": {
+            "n": 157,
+            "static": 10.6938730305681,
+            "linear": 19.284487927709918,
+            "shrink": 9.1317758420873,
+            "history90": 7.35427110680298,
+            "positive_direction": 0.22077922077922077,
+            "cosine": -0.46413829362263226,
+            "alpha": -0.5
+          }
+        }
+      },
+      "local_conditional": {
+        "train_n": 3005,
+        "test": {
+          "n": 234,
+          "static": 5.827610178874712,
+          "linear": 10.177559258125891,
+          "shrink": 5.218052337397489,
+          "history90": 4.350990304006776,
+          "positive_direction": 0.3111111111111111,
+          "cosine": -0.3462370938165576,
+          "alpha": -0.5
+        }
+      }
+    },
+    {
+      "k": 3,
+      "bic": 37219.98314726235,
+      "counts_train": [
+        903,
+        1330,
+        948
+      ],
+      "counts_2026": [
+        51,
+        162,
+        42
+      ],
+      "transitions": {
+        "n": 237,
+        "same_rate": 0.4219409282700422,
+        "expected_same_prior90": 0.440261423268013,
+        "within_mean_km": 4.73983388671041,
+        "cross_mean_km": 12.17343620614372,
+        "long_jump_share": 0.4345991561181435,
+        "cross_share_long_jumps": 0.9514563106796117
+      },
+      "global": {
+        "all": {
+          "train_n": 2973,
+          "test": {
+            "n": 236,
+            "static": 9.04884100528151,
+            "linear": 16.02365404708942,
+            "shrink": 7.854914385670901,
+            "history90": 6.896286301753547,
+            "positive_direction": 0.26548672566371684,
+            "cosine": -0.40090437880385754,
+            "alpha": -0.5
+          }
+        },
+        "same_context": {
+          "train_n": 380,
+          "test": {
+            "n": 56,
+            "static": 4.7407051514191085,
+            "linear": 8.13532257275936,
+            "shrink": 4.322185272142995,
+            "history90": 5.995087365665877,
+            "positive_direction": 0.36,
+            "cosine": -0.27418054159105437,
+            "alpha": -0.55
+          }
+        },
+        "cross_context": {
+          "train_n": 2593,
+          "test": {
+            "n": 180,
+            "static": 10.389149937594256,
+            "linear": 18.477801616880996,
+            "shrink": 8.960446498613283,
+            "history90": 7.176659304091934,
+            "positive_direction": 0.23863636363636365,
+            "cosine": -0.4369054689211312,
+            "alpha": -0.5
+          }
+        }
+      },
+      "local_conditional": {
+        "train_n": 2997,
+        "test": {
+          "n": 232,
+          "static": 4.652169786632826,
+          "linear": 8.026479326929186,
+          "shrink": 4.174648624704802,
+          "history90": 3.4539991145755797,
+          "positive_direction": 0.29596412556053814,
+          "cosine": -0.3485875368177128,
+          "alpha": -0.5
+        }
+      }
+    },
+    {
+      "k": 4,
+      "bic": 36902.15106417846,
+      "counts_train": [
+        921,
+        793,
+        811,
+        656
+      ],
+      "counts_2026": [
+        40,
+        41,
+        137,
+        37
+      ],
+      "transitions": {
+        "n": 235,
+        "same_rate": 0.33617021276595743,
+        "expected_same_prior90": 0.3388574159494674,
+        "within_mean_km": 3.7863508165641173,
+        "cross_mean_km": 11.70212109086929,
+        "long_jump_share": 0.4340425531914894,
+        "cross_share_long_jumps": 1.0
+      },
+      "global": {
+        "all": {
+          "train_n": 2961,
+          "test": {
+            "n": 233,
+            "static": 9.091995420677598,
+            "linear": 16.066250621205672,
+            "shrink": 7.834508473337696,
+            "history90": 6.875531561741123,
+            "positive_direction": 0.26339285714285715,
+            "cosine": -0.40644360166361676,
+            "alpha": -0.5
+          }
+        },
+        "same_context": {
+          "train_n": 232,
+          "test": {
+            "n": 37,
+            "static": 3.567416433128251,
+            "linear": 6.076806772981216,
+            "shrink": 3.093815790765854,
+            "history90": 5.533781566751375,
+            "positive_direction": 0.3125,
+            "cosine": -0.31984547088878645,
+            "alpha": -0.5
+          }
+        },
+        "cross_context": {
+          "train_n": 2729,
+          "test": {
+            "n": 196,
+            "static": 10.134900637714974,
+            "linear": 17.95201298030927,
+            "shrink": 8.72943515321095,
+            "history90": 7.128821101611634,
+            "positive_direction": 0.2552083333333333,
+            "cosine": -0.4208766234594219,
+            "alpha": -0.5
+          }
+        }
+      },
+      "local_conditional": {
+        "train_n": 2993,
+        "test": {
+          "n": 231,
+          "static": 4.013987192650744,
+          "linear": 7.119883426911512,
+          "shrink": 3.47278584846222,
+          "history90": 3.0966757345092324,
+          "positive_direction": 0.24774774774774774,
+          "cosine": -0.4140879058108377,
+          "alpha": -0.5
+        }
+      }
+    },
+    {
+      "k": 5,
+      "bic": 36406.590363639414,
+      "counts_train": [
+        907,
+        370,
+        784,
+        430,
+        690
+      ],
+      "counts_2026": [
+        39,
+        23,
+        136,
+        21,
+        36
+      ],
+      "transitions": {
+        "n": 235,
+        "same_rate": 0.32340425531914896,
+        "expected_same_prior90": 0.32321785948591536,
+        "within_mean_km": 3.861461451241312,
+        "cross_mean_km": 11.516864996162484,
+        "long_jump_share": 0.4340425531914894,
+        "cross_share_long_jumps": 0.9803921568627451
+      },
+      "global": {
+        "all": {
+          "train_n": 2954,
+          "test": {
+            "n": 233,
+            "static": 9.091995420677598,
+            "linear": 16.066250621205672,
+            "shrink": 7.834508473337696,
+            "history90": 6.875531561741123,
+            "positive_direction": 0.26339285714285715,
+            "cosine": -0.40644360166361676,
+            "alpha": -0.5
+          }
+        },
+        "same_context": {
+          "train_n": 200,
+          "test": {
+            "n": 36,
+            "static": 3.530968082023047,
+            "linear": 6.133162218011963,
+            "shrink": 3.029099093339144,
+            "history90": 5.466307228636653,
+            "positive_direction": 0.2903225806451613,
+            "cosine": -0.3508580831547222,
+            "alpha": -0.5
+          }
+        },
+        "cross_context": {
+          "train_n": 2754,
+          "test": {
+            "n": 197,
+            "static": 10.108223766827667,
+            "linear": 17.88143428879437,
+            "shrink": 8.712654349885653,
+            "history90": 7.133054790125694,
+            "positive_direction": 0.25906735751295334,
+            "cosine": -0.41537184556919055,
+            "alpha": -0.5
+          }
+        }
+      },
+      "local_conditional": {
+        "train_n": 2988,
+        "test": {
+          "n": 229,
+          "static": 3.923373064480396,
+          "linear": 6.959461891885759,
+          "shrink": 3.404512359931506,
+          "history90": 3.0471001573552323,
+          "positive_direction": 0.25,
+          "cosine": -0.42465544818611184,
+          "alpha": -0.5
+        }
+      }
+    },
+    {
+      "k": 6,
+      "bic": 36184.18187322493,
+      "counts_train": [
+        419,
+        723,
+        395,
+        524,
+        367,
+        753
+      ],
+      "counts_2026": [
+        20,
+        123,
+        22,
+        21,
+        23,
+        46
+      ],
+      "transitions": {
+        "n": 235,
+        "same_rate": 0.2680851063829787,
+        "expected_same_prior90": 0.27446154932041245,
+        "within_mean_km": 3.583314613427727,
+        "cross_mean_km": 11.040138279292023,
+        "long_jump_share": 0.4340425531914894,
+        "cross_share_long_jumps": 0.9803921568627451
+      },
+      "global": {
+        "all": {
+          "train_n": 2951,
+          "test": {
+            "n": 233,
+            "static": 9.091995420677598,
+            "linear": 16.066250621205672,
+            "shrink": 7.834508473337696,
+            "history90": 6.875531561741123,
+            "positive_direction": 0.26339285714285715,
+            "cosine": -0.40644360166361676,
+            "alpha": -0.5
+          }
+        },
+        "same_context": {
+          "train_n": 152,
+          "test": {
+            "n": 28,
+            "static": 3.1048738797162594,
+            "linear": 5.356505740025706,
+            "shrink": 2.7107272004761147,
+            "history90": 5.203769552961633,
+            "positive_direction": 0.30434782608695654,
+            "cosine": -0.31713557445691115,
+            "alpha": -0.55
+          }
+        },
+        "cross_context": {
+          "train_n": 2799,
+          "test": {
+            "n": 205,
+            "static": 9.909748606760122,
+            "linear": 17.529045044000988,
+            "shrink": 8.533893729176388,
+            "history90": 7.103869787330515,
+            "positive_direction": 0.25870646766169153,
+            "cosine": -0.4166629281599065,
+            "alpha": -0.5
+          }
+        }
+      },
+      "local_conditional": {
+        "train_n": 2981,
+        "test": {
+          "n": 227,
+          "static": 3.803251920586511,
+          "linear": 6.690255512869516,
+          "shrink": 3.3174302702439347,
+          "history90": 2.966255512344681,
+          "positive_direction": 0.27522935779816515,
+          "cosine": -0.4005539668849531,
+          "alpha": -0.5
+        }
+      }
+    },
+    {
+      "k": 10,
+      "bic": 35732.575545300584,
+      "counts_train": [
+        573,
+        322,
+        154,
+        364,
+        303,
+        381,
+        346,
+        406,
+        216,
+        116
+      ],
+      "counts_2026": [
+        23,
+        32,
+        14,
+        24,
+        12,
+        84,
+        27,
+        20,
+        14,
+        5
+      ],
+      "transitions": {
+        "n": 235,
+        "same_rate": 0.1574468085106383,
+        "expected_same_prior90": 0.16645315307933672,
+        "within_mean_km": 2.510523890733001,
+        "cross_mean_km": 10.26143040771239,
+        "long_jump_share": 0.4340425531914894,
+        "cross_share_long_jumps": 0.9901960784313726
+      },
+      "global": {
+        "all": {
+          "train_n": 2951,
+          "test": {
+            "n": 233,
+            "static": 9.091995420677598,
+            "linear": 16.066250621205672,
+            "shrink": 7.834508473337696,
+            "history90": 6.875531561741123,
+            "positive_direction": 0.26339285714285715,
+            "cosine": -0.40644360166361676,
+            "alpha": -0.5
+          }
+        },
+        "same_context": {
+          "train_n": 76,
+          "test": {
+            "n": 12,
+            "static": 2.587594896304137,
+            "linear": 4.071811409986658,
+            "shrink": 2.6339374345444164,
+            "history90": 5.792598303515189,
+            "positive_direction": 0.6666666666666666,
+            "cosine": 0.11042340468480526,
+            "alpha": -0.6
+          }
+        },
+        "cross_context": {
+          "train_n": 2875,
+          "test": {
+            "n": 221,
+            "static": 9.445175539648101,
+            "linear": 16.71753238833069,
+            "shrink": 8.118010765364511,
+            "history90": 6.934333367617643,
+            "positive_direction": 0.24651162790697675,
+            "cosine": -0.42807989495262055,
+            "alpha": -0.5
+          }
+        }
+      },
+      "local_conditional": {
+        "train_n": 2949,
+        "test": {
+          "n": 219,
+          "static": 2.8927501130361053,
+          "linear": 5.142841755581587,
+          "shrink": 2.47752205605129,
+          "history90": 2.2499933421615306,
+          "positive_direction": 0.25961538461538464,
+          "cosine": -0.41828501286799474,
+          "alpha": -0.5
+        }
+      }
+    }
+  ],
+  "method": "GMM fit historical 2022-25 only; test 2026 to Nov30; no faction labels; conditional local next event context known retrospectively; no prospective geographic assignment; simultaneous cross-context timestamps break global triplets; all local chronology retained; no permuting."
+}

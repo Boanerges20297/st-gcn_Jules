@@ -152,13 +152,14 @@ class ExplanationGenerator:
 
         model_family = str(context.get('model_family') or 'modelo operacional')
         primary_signal_label = str(context.get('primary_signal_label') or 'sinal principal do ranking')
-        expected_cvli_30d = self._safe_float(context.get('expected_cvli_30d'))
+        expected_cvli = context.get('expected_cvli')
+        horizon_days = context.get('prediction_horizon_days')
         signal_text = (
             f"🎯 **Leitura do {model_family}**: A confiança de {confidence * 100.0:.1f}% indica que a criticidade "
             f"não está apoiada em um único evento isolado, mas em um padrão recorrente no {primary_signal_label.lower()}."
         )
-        if expected_cvli_30d > 0:
-            signal_text += f" A projeção operacional para 30 dias está em {expected_cvli_30d:.2f}."
+        if expected_cvli is not None and horizon_days:
+            signal_text += f" O Poisson estima {expected_cvli:.2f} CVLI para {horizon_days} dias."
         factors.append({
             'name': 'Consistência do Modelo',
             'explanation': signal_text,

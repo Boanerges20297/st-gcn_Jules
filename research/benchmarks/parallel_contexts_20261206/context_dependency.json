@@ -1,0 +1,42 @@
+[
+  {
+    "k": 2,
+    "window": 90,
+    "strength": 50,
+    "n": 237,
+    "marginal_nll": 0.6309035861947497,
+    "transition_nll": 0.6335149730155695,
+    "marginal_accuracy": 0.6962025316455697,
+    "transition_accuracy": 0.6962025316455697
+  },
+  {
+    "k": 4,
+    "window": 365,
+    "strength": 50,
+    "n": 235,
+    "marginal_nll": 1.3032420227018529,
+    "transition_nll": 1.311022923223079,
+    "marginal_accuracy": 0.40425531914893614,
+    "transition_accuracy": 0.3574468085106383
+  },
+  {
+    "k": 6,
+    "window": 365,
+    "strength": 50,
+    "n": 235,
+    "marginal_nll": 1.5971670406879317,
+    "transition_nll": 1.6102478509827167,
+    "marginal_accuracy": 0.4085106382978723,
+    "transition_accuracy": 0.425531914893617
+  },
+  {
+    "k": 10,
+    "window": 90,
+    "strength": 50,
+    "n": 235,
+    "marginal_nll": 2.1597807239749276,
+    "transition_nll": 2.1694480659563227,
+    "marginal_accuracy": 0.30638297872340425,
+    "transition_accuracy": 0.2936170212765957
+  }
+]

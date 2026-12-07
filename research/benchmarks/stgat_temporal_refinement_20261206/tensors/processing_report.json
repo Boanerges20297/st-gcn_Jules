@@ -1,0 +1,41 @@
+{
+  "status": "benchmark_parity_passed",
+  "window_days": 85,
+  "horizon_days": 7,
+  "channels": [
+    "count",
+    "roll7",
+    "roll14",
+    "roll30",
+    "roll90",
+    "weekday_sin",
+    "weekday_cos",
+    "city_total"
+  ],
+  "nodes": 121,
+  "source": "C:\\Users\\Boanerges\\Desktop\\Projetos\\Report Preview\\data\\raw\\dados_status_ocorrencias_gerais_ENRIQUECIDO.csv",
+  "source_sha256": "c006f9298d37da40e104798b89047fbe3605a53ecaba71b6209c6ad20981387d",
+  "source_latest_date": "2026-12-02",
+  "observed_through": "2026-12-02",
+  "coverage_basis": "latest_date_all_categories",
+  "coverage_independently_verified": false,
+  "records": 3439,
+  "latest_cvli_date": "2026-12-01",
+  "X_shape": [
+    1701,
+    8,
+    121,
+    85
+  ],
+  "Y_shape": [
+    1701,
+    121,
+    7
+  ],
+  "train": 1273,
+  "validation": 86,
+  "test": 330,
+  "artifact": "C:\\Users\\Boanerges\\Desktop\\Projetos\\Report Preview\\research\\benchmarks\\stgat_temporal_refinement_20261206\\tensors\\tensor_121_w85_h7.npz",
+  "artifact_sha256": "d8a457405c449361281a1945a3976df0d9ae54384dd3c89aec17443e758aee85",
+  "active_snapshot_updated": true
+}

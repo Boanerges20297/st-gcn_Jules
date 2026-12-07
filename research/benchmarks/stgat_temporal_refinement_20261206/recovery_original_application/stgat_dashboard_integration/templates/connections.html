@@ -1,0 +1,861 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Estratégico de Decisão | ST-GAT Report</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0d6efd;
+            --dark-bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.1);
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --success: #10b981;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark-bg);
+            color: #f1f5f9;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        /* --- LOADER MODERNO --- */
+        .loading-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--dark-bg);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .loader-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            padding: 2.5rem;
+            border-radius: 20px;
+            width: 400px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .progress-container {
+            height: 6px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            margin: 20px 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #0d6efd, #60a5fa);
+            box-shadow: 0 0 15px rgba(13, 110, 253, 0.5);
+            border-radius: 10px;
+            transition: width 0.4s ease;
+        }
+
+        .loader-status {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .loader-msg {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* --- OVERLAY DE FILTRO (LEVE) --- */
+        .filter-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(15, 23, 42, 0.4);
+            backdrop-filter: blur(4px);
+            z-index: 100;
+            display: none;
+            justify-content: center;
+            align-items: flex-start; /* Alinha no topo */
+            padding-top: 150px;      /* Distância para ficar na altura do ranking */
+            border-radius: 16px;
+        }
+
+        .filter-loader-content {
+            background: var(--card-bg);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            border: 1px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .dashboard-header {
+            background-color: var(--card-bg);
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-title h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0;
+            background: linear-gradient(90deg, #fff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-title p {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* --- ESTILO CUSTOM POPOVER --- */
+        .popover {
+            background-color: #0f1724; /* slightly darker for contrast */
+            border: 1px solid rgba(13,110,253,0.15);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+            max-width: 360px;
+            color: #e6f0fb; /* default text color inside popover */
+        }
+
+        .popover-header {
+            background-color: var(--primary);
+            color: #ffffff;
+            font-weight: 700;
+            border-bottom: none;
+            padding: 0.55rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .popover-body {
+            color: #e6eef6; /* light text for readability */
+            padding: 1rem;
+            line-height: 1.45;
+        }
+
+        /* Ensure muted and small text inside popovers remains readable */
+        .popover .text-muted,
+        .popover .text-white-50,
+        .popover small,
+        .popover .small {
+            color: #98a9bf !important;
+        }
+
+        .popover .text-primary,
+        .popover .text-info,
+        .popover .text-warning {
+            color: var(--primary) !important;
+        }
+
+        .popover-body b {
+            color: #ffffff;
+        }
+
+        .main-container {
+            padding: 2rem;
+            width: 100%;
+            box-sizing: border-box;
+            position: relative; /* Necessário para o overlay absoluto */
+        }
+
+        /* --- CARDS DE RESUMO --- */
+        .stat-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid var(--border-color);
+            transition: transform 0.2s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .stat-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .icon-blue { background: rgba(13, 110, 253, 0.2); color: #0d6efd; }
+        .icon-red { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+        .icon-yellow { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
+        .icon-green { background: rgba(16, 185, 129, 0.2); color: #10b981; }
+
+        .stat-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.025em;
+        }
+
+        /* --- TABELAS E SEÇÕES --- */
+        .section-card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+            overflow: hidden;
+        }
+
+        .section-header {
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .table {
+            color: #f1f5f9;
+            margin-bottom: 0;
+        }
+
+        .table th {
+            background-color: rgba(255, 255, 255, 0.02);
+            color: var(--text-muted);
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .table td {
+            padding: 1rem 1.5rem;
+            vertical-align: middle;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .risk-badge {
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.875rem;
+        }
+
+        .risk-high { background-color: rgba(239, 68, 68, 0.2); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); }
+        .risk-medium { background-color: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
+        .risk-low { background-color: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+
+        .trend-up { color: var(--danger); }
+        .trend-down { color: var(--success); }
+
+        /* --- SIDEBAR RECENT EVENTS --- */
+        .event-item {
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            transition: background 0.2s;
+        }
+
+        .event-item:hover {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+
+        .event-time {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-bottom: 0.25rem;
+        }
+
+        .event-title {
+            font-size: 0.9375rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .event-desc {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .faction-tag {
+            font-size: 0.7rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+
+        /* --- FILTROS --- */
+        .filter-btn {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.875rem;
+            transition: all 0.2s;
+        }
+
+        .filter-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .loading-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--dark-bg);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        @media (max-width: 992px) {
+            .main-container { padding: 1rem; }
+            .header-title h1 { font-size: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loader" class="loading-overlay">
+        <div class="loader-card">
+            <div class="loader-status" id="load-step">Inicializando</div>
+            <div class="progress-container">
+                <div class="progress-bar-fill" id="load-progress"></div>
+            </div>
+            <div class="loader-msg" id="load-msg">Conectando aos especialistas regionais...</div>
+        </div>
+    </div>
+
+    <header class="dashboard-header">
+        <div class="header-title">
+            <h1>Dashboard Estratégico de Decisão</h1>
+            <p>Termômetro de Tensão Territorial — Análise por Região</p>
+        </div>
+        <div class="header-actions">
+            <button class="btn btn-outline-light btn-sm me-2" onclick="forceReload()">
+                <i class="fas fa-sync-alt"></i> Atualizar
+            </button>
+            <a href="/" class="btn btn-primary btn-sm">
+                <i class="fas fa-map"></i> Voltar ao Mapa
+            </a>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <!-- Overlay de Carregamento de Filtro -->
+        <div id="filter-loader" class="filter-overlay">
+            <div class="filter-loader-content">
+                <div class="spinner-border spinner-border-sm text-primary"></div>
+                <span class="fw-600 text-white" style="font-size: 0.9rem;">Consultando Especialista...</span>
+            </div>
+        </div>
+
+        <!-- Cards de Resumo -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <div class="stat-icon icon-red">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="stat-value" id="count-critical">--</div>
+                    <div class="stat-label">Áreas Críticas (≥90%)</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <div class="stat-icon icon-yellow">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-value" id="count-high">--</div>
+                    <div class="stat-label">Alta Tensão (80-89%)</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <div class="stat-icon icon-blue">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <div class="stat-value" id="p10-global">--%</div>
+                    <div class="stat-label">Cobertura Territorial (Cov@20)</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <div class="stat-icon icon-green">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-value" id="active-events">--</div>
+                    <div class="stat-label">Eventos Ativos (14d)</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Coluna Principal: Ranking -->
+            <div class="col-lg-8">
+                <div class="section-card">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <i class="fas fa-list-ol text-primary"></i> 
+                            Ranking de Prioridade Operacional (Top 15)
+                        </h2>
+                        <div class="d-flex gap-2">
+                            <button class="filter-btn active" data-region="fortaleza">Capital</button>
+                            <button class="filter-btn" data-region="rmf">RMF</button>
+                            <button class="filter-btn" data-region="interior">Interior</button>
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table" id="ranking-table">
+                            <thead>
+                                <tr>
+                                    <th>Pos</th>
+                                    <th>Localidade</th>
+                                    <th>Região</th>
+                                    <th>Tensão Territorial</th>
+                                    <th>Tendência</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Preenchido via JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna Lateral: Feed de Eventos -->
+            <div class="col-lg-4">
+                <div class="section-card h-100">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <i class="fas fa-rss text-danger"></i> 
+                            Eventos Territoriais Ativos (14d)
+                        </h2>
+                    </div>
+                    <div id="events-feed" style="max-height: 600px; overflow-y: auto;">
+                        <!-- Preenchido via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        let currentRegion = 'fortaleza';
+        const dataCache = {
+            'fortaleza': null,
+            'rmf': null,
+            'interior': null
+        };
+
+        let isInitialLoad = true;
+
+        async function initDashboard(forceRefresh = false) {
+            // Se já temos dados em cache e não for um refresh forçado, renderiza instantaneamente
+            if (dataCache[currentRegion] && !forceRefresh) {
+                const cached = dataCache[currentRegion];
+                updateSummaryCards(cached.riskData, cached.eff);
+                updateManagerView(cached.riskData.meta.manager_view, cached.riskData, cached.eff);
+                renderRankingTable(cached.riskData.data);
+                return;
+            }
+
+            // Define qual loader usar
+            if (isInitialLoad) {
+                $('#loader').fadeIn(200);
+            } else {
+                $('#filter-loader').css('display', 'flex').hide().fadeIn(200);
+            }
+            
+            const updateLoad = (pct, step, msg) => {
+                if (isInitialLoad) {
+                    $('#load-progress').css('width', pct + '%');
+                    $('#load-step').text(step);
+                    $('#load-msg').text(msg);
+                }
+            };
+
+            try {
+                if (isInitialLoad) {
+                    updateLoad(20, 'Sincronização', 'Recuperando matrizes de adjacência regional...');
+                    await new Promise(r => setTimeout(r, 300));
+                }
+                
+                updateLoad(45, 'Inteligência', 'Executando inferência ST-GAT em tempo real...');
+                const riskResp = await fetch(`/api/risk?region=${currentRegion}`);
+                const riskData = await riskResp.json();
+                
+                updateLoad(70, 'Consolidação', 'Cruzando indicadores exógenos e facções...');
+                const meta = riskData.meta || {};
+                const eff = meta.efficiency_metrics || {};
+
+                // Salvar no Cache
+                dataCache[currentRegion] = { riskData, eff };
+
+                updateLoad(90, 'Renderização', 'Gerando ranking de prioridade operacional...');
+                updateSummaryCards(riskData, eff);
+                updateManagerView(meta.manager_view, riskData, eff);
+                renderRankingTable(riskData.data);
+                
+                if (forceRefresh || !$('#events-feed').children().length) {
+                    loadEventsFeed();
+                }
+
+                if (isInitialLoad) {
+                    updateLoad(100, 'Pronto', 'Dashboard estratégico consolidado.');
+                    await new Promise(r => setTimeout(r, 300));
+                    $('#loader').fadeOut(600);
+                    isInitialLoad = false;
+                } else {
+                    $('#filter-loader').fadeOut(400);
+                }
+            } catch (e) {
+                console.error("Erro crítico na inicialização:", e);
+                if (isInitialLoad) {
+                    $('#load-step').text('Erro Crítico');
+                    $('#load-msg').text('Falha na comunicação com o servidor de IA.');
+                    $('#load-progress').css('background', 'var(--danger)');
+                } else {
+                    $('#filter-loader').fadeOut();
+                    alert("Falha ao carregar região selecionada.");
+                }
+            }
+        }
+
+        // Função para o botão de Refresh Manual
+        function forceReload() {
+            // Limpa o cache
+            dataCache['fortaleza'] = null;
+            dataCache['rmf'] = null;
+            dataCache['interior'] = null;
+            initDashboard(true);
+        }
+
+        function updateSummaryCards(riskData, eff) {
+            const data = Array.isArray(riskData.data) ? riskData.data : [];
+            const meta = riskData.meta || {};
+            const counts = meta.counts || {};
+            const thresholds = meta.risk_thresholds || {};
+            const criticalMin = Number(thresholds.critical_min ?? {{ risk_thresholds.critical_min }});
+            const highMin = Number(thresholds.high_min ?? {{ risk_thresholds.high_min }});
+            const criticalFromMeta = Number(
+                counts['crítico'] ?? counts['critico'] ?? 0
+            );
+            const highFromMeta = Number(counts['alto'] ?? 0);
+
+            const criticalFromData = data.filter(n => Number(n.risk_score || 0) >= criticalMin).length;
+            const highFromData = data.filter(n => {
+                const score = Number(n.risk_score || 0);
+                return score >= highMin && score < criticalMin;
+            }).length;
+
+            const critical = criticalFromMeta > 0 ? criticalFromMeta : criticalFromData;
+            const high = highFromMeta > 0 ? highFromMeta : highFromData;
+
+            $('#count-critical').text(critical);
+            $('#count-high').text(high);
+            
+            // Prioriza métrica da região selecionada, fallback para global
+            const regEff = eff[currentRegion] || eff.global;
+            
+            // Cobertura Territorial (Cov@20): Usa recall20 (Recall) ou p20 (Precision) se disponível
+            let covValue = 'Calculando...';
+            if (regEff) {
+                const val = (regEff.recall20 !== undefined) ? regEff.recall20 : regEff.p20;
+                if (val !== undefined) {
+                    covValue = (val * 100).toFixed(1) + '%';
+                }
+            } else {
+                covValue = 'N/A';
+            }
+            $('#p10-global').text(covValue);
+            
+            const activeEvents = regEff ? (regEff.total_events || 0) : 0;
+            $('#active-events').text(activeEvents);
+        }
+
+        function updateManagerView(manager, riskData, eff) {
+            const meta = (riskData && riskData.meta) || {};
+            const data = Array.isArray(riskData && riskData.data) ? riskData.data : [];
+            const thresholds = meta.risk_thresholds || {};
+            const regEff = (eff && (eff[currentRegion] || eff.global)) || {};
+
+            let temperaturePct = 0;
+            if (data.length) {
+                const sum = data.reduce((acc, n) => acc + Number(n.risk_score || 0), 0);
+                temperaturePct = Number((sum / data.length).toFixed(1));
+            }
+
+            const criticalMin = Number(thresholds.critical_min ?? {{ risk_thresholds.critical_min }});
+            const highMin = Number(thresholds.high_min ?? {{ risk_thresholds.high_min }});
+            const moderateMin = Number(thresholds.moderate_min ?? {{ risk_thresholds.moderate_min }});
+            let temperatureLabel = 'Baixo';
+            let temperatureColor = '#A8DADC';
+
+            if (temperaturePct >= criticalMin) {
+                temperatureLabel = 'Crítico';
+                temperatureColor = '#8B0000';
+            } else if (temperaturePct >= highMin) {
+                temperatureLabel = 'Alto';
+                temperatureColor = '#E63946';
+            } else if (temperaturePct >= moderateMin) {
+                temperatureLabel = 'Moderado';
+                temperatureColor = '#F4A261';
+            }
+
+            let coveragePct = Number(manager && manager.confidence_pct);
+            if (!Number.isFinite(coveragePct)) {
+                const covRaw = (regEff.recall20 !== undefined) ? regEff.recall20 : regEff.p20;
+                coveragePct = Number.isFinite(Number(covRaw)) ? Number((Number(covRaw) * 100).toFixed(1)) : 0;
+            }
+            coveragePct = Number(coveragePct.toFixed(1));
+
+            let coverageLabel = (manager && manager.confidence_label) || 'Baixa';
+            if (coveragePct >= 80) coverageLabel = 'Alta';
+            else if (coveragePct >= 60) coverageLabel = 'Moderada';
+            else if (coveragePct >= 40) coverageLabel = 'Baixa';
+            else coverageLabel = 'Muito baixa';
+            
+            // Inserir Temperatura do Estado no Header de forma discreta mas visível
+            const tempHtml = `
+                <div class="d-flex align-items-center gap-3 ms-4 border-start ps-4 border-secondary">
+                    <div>
+                        <div class="stat-label">Clima de Segurança</div>
+                        <div class="fw-bold" style="color: ${temperatureColor}">${temperatureLabel} (${temperaturePct}%)</div>
+                    </div>
+                    <div>
+                        <div class="stat-label">Cobertura @K</div>
+                        <div class="fw-bold text-white">${coverageLabel} (${coveragePct}%)</div>
+                    </div>
+                </div>
+            `;
+            
+            // Se já existir, remove para não duplicar no reload
+            $('.manager-indicator').remove();
+            const indicator = $('<div class="manager-indicator d-flex"></div>').append(tempHtml);
+            $('.header-title').after(indicator);
+        }
+
+        function renderRankingTable(nodes) {
+            const factionColors = {
+                'CV':      { bg: 'rgba(239,68,68,0.2)',   color: '#f87171', label: 'CV' },
+                'TCP':     { bg: 'rgba(168,85,247,0.2)',  color: '#c084fc', label: 'TCP' },
+                'MASSA':   { bg: 'rgba(59,130,246,0.2)',  color: '#60a5fa', label: 'MASSA' },
+                'PCC':     { bg: 'rgba(245,158,11,0.2)',  color: '#fbbf24', label: 'PCC' },
+                'GDE':     { bg: 'rgba(16,185,129,0.2)',  color: '#34d399', label: 'GDE' },
+                'DISPUTA': { bg: 'rgba(251,146,60,0.2)',  color: '#fb923c', label: 'DISPUTA' },
+                'NEUTRO':  { bg: 'rgba(100,116,139,0.1)', color: '#94a3b8', label: 'NEUTRO' },
+            };
+            function factionBadge(f) {
+                const fc = factionColors[f] || factionColors['NEUTRO'];
+                return `<span style="background:${fc.bg};color:${fc.color};border:1px solid ${fc.color};border-radius:4px;padding:2px 6px;font-size:0.7rem;font-weight:600;">${fc.label}</span>`;
+            }
+            const tbody = $('#ranking-table tbody');
+            tbody.empty();
+
+            // Ordenação rigorosa por score
+            const sorted = nodes.sort((a, b) => b.risk_score - a.risk_score).slice(0, 15);
+
+            sorted.forEach((node, index) => {
+                const score = Number(node.risk_score || 0);
+                const statusNorm = String(node.status_label || '').toUpperCase();
+                let riskClass = 'risk-low';
+                if (statusNorm === 'CRÍTICO' || statusNorm === 'CRITICO') {
+                    riskClass = 'risk-high';
+                } else if (statusNorm === 'ALTO' || statusNorm === 'MODERADO') {
+                    riskClass = 'risk-medium';
+                }
+                
+                // Mapeamento de Tendência Real
+                let trendIcon = '<i class="fas fa-minus text-muted"></i>';
+                if (node.trend === 'up') trendIcon = '<i class="fas fa-arrow-up text-danger"></i>';
+                if (node.trend === 'down') trendIcon = '<i class="fas fa-arrow-down text-success"></i>';
+
+                // Mapeamento de Região
+                const regionMap = { 'fortaleza': 'Capital', 'rmf': 'RMF', 'interior': 'Interior' };
+                const regionLabel = regionMap[node.region_type] || 'Interior';
+
+                // --- CONSTRUÇÃO DO CONTEÚDO DO POPOVER (APENAS DADOS REAIS) ---
+                const m = node.metrics;
+                const evidenceHtml = `
+                    <div class='popover-content-wrapper'>
+                        <div class='mb-2 pb-2'>
+                            <div class='text-primary fw-bold small mb-2' style='letter-spacing: 0.5px;'>RELATÓRIO DE EVIDÊNCIAS:</div>
+                            <div class='d-flex justify-content-between mb-1'>
+                                <span class='small text-muted'>CVLI/Tensão (14d):</span>
+                                <span class='small fw-bold'>${m.cvli_7d}</span>
+                            </div>
+                            <div class='d-flex justify-content-between mb-1'>
+                                <span class='small text-muted'>Índice de Tensão:</span>
+                                <span class='small fw-bold'>${m.tension}</span>
+                            </div>
+                            <div class='d-flex justify-content-between mb-1'>
+                                <span class='small text-muted'>Eventos Críticos:</span>
+                                <span class='small fw-bold'>${m.events_count}</span>
+                            </div>
+                            ${m.event_types.length ? `
+                            <div class='mt-2 pt-2 border-top border-secondary'>
+                                <div class='text-warning small fw-bold mb-1'>ALERTAS DETECTADOS:</div>
+                                <div class='small text-white-50'>${m.event_types.join(', ')}</div>
+                            </div>` : ''}
+                            <div class='mt-2 pt-2 border-top border-secondary'>
+                                <div class='text-info small fw-bold mb-1'>FACÇÃO PREDOMINANTE:</div>
+                                <div class='small text-white-50'>${factionBadge(node.faction)}</div>
+                            </div>
+                        </div>
+                    </div>`;
+
+                // Título com botão de fechar explícito e estilizado
+                const popoverTitle = `
+                    <div class='d-flex justify-content-between align-items-center w-100'>
+                        <span style='font-size: 0.85rem;'>Justificativa: ${node.name}</span>
+                        <button type='button' class='btn-close btn-close-white' style='font-size: 0.95rem; padding: 0.05rem 0.35rem; color: #ffffff; background: transparent; border: 0; cursor: pointer;' onclick='closeAllPopovers()'>×</button>
+                    </div>`;
+                
+                const popoverAttr = `data-bs-container="body" data-bs-toggle="popover" data-bs-placement="left" data-bs-trigger="click" data-bs-html="true" data-bs-title="${popoverTitle.replace(/"/g, '&quot;')}" data-bs-content="${evidenceHtml.replace(/"/g, '&quot;')}"`;
+
+                const html = `
+                    <tr>
+                        <td class="fw-bold text-muted">#${index + 1}</td>
+                        <td>
+                            <div class="fw-semibold">${node.name}</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted)">${factionBadge(node.faction)}</div>
+                        </td>
+                        <td><span class="badge bg-dark border border-secondary">${regionLabel}</span></td>
+                        <td class="fw-bold">${score.toFixed(1)} pts</td>
+                        <td class="text-center">${trendIcon}</td>
+                        <td><span class="risk-badge ${riskClass} btn-popover-trigger" ${popoverAttr} style="cursor:pointer;">${node.status_label}</span></td>
+                    </tr>
+                `;
+                tbody.append(html);
+            });
+
+            // Inicializar Popovers
+            const popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'));
+            popoverTriggerList.map(function (popoverTriggerEl) {
+                popoverTriggerEl.addEventListener('click', function (e) {
+                    $('.btn-popover-trigger').not(this).popover('hide');
+                });
+                return new bootstrap.Popover(popoverTriggerEl);
+            });
+        }
+
+        async function loadEventsFeed() {
+            try {
+                // Endpoint que retorna os eventos brutos
+                const resp = await fetch('/api/exogenous-events'); 
+                const events = await resp.json();
+                
+                const feed = $('#events-feed');
+                feed.empty();
+
+                if (!events || events.length === 0) {
+                    feed.append('<div class="p-4 text-center text-muted">Nenhum evento crítico recente detectado.</div>');
+                    return;
+                }
+
+                // Mostrar últimos 20
+                events.slice(0, 20).forEach(ev => {
+                    const time = ev.timestamp || ev.date || '--:--';
+                    const nature = ev.natureza || 'Evento Exógeno';
+                    const severity = ev.conflict_severity === 'HIGH' ? 'text-danger' : 'text-warning';
+                    
+                    const html = `
+                        <div class="event-item">
+                            <div class="event-time"><i class="far fa-clock"></i> ${time}</div>
+                            <div class="event-title ${severity}">${nature}</div>
+                            <div class="event-desc">
+                                <strong>${ev.bairro || ev.municipio}:</strong> ${ev.resumo || ev.descricao}
+                            </div>
+                        </div>
+                    `;
+                    feed.append(html);
+                });
+            } catch (e) {
+                $('#events-feed').append('<div class="p-4 text-center text-danger">Falha ao carregar feed de inteligência.</div>');
+            }
+        }
+
+        // Filtros de Região
+        $('.filter-btn').click(function() {
+            $('.filter-btn').removeClass('active');
+            $(this).addClass('active');
+            currentRegion = $(this).data('region');
+            initDashboard();
+        });
+
+        // Função global para fechar todos os popovers
+        function closeAllPopovers() {
+            $('.btn-popover-trigger').popover('hide');
+        }
+
+        // Fechar ao clicar fora
+        $(document).on('click', function (e) {
+            // Se o clique não for no badge e não for dentro de um popover
+            if (!$(e.target).closest('.btn-popover-trigger').length && !$(e.target).closest('.popover').length) {
+                closeAllPopovers();
+            }
+        });
+
+        $(document).ready(initDashboard);
+    </script>
+</body>
+</html>
+
+

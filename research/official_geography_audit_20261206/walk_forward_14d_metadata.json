@@ -1,0 +1,12 @@
+{
+  "checkpoint_train_end": "2026-06-30",
+  "checkpoint_val_end": "2026-08-29",
+  "evaluation_start": "2026-09-01",
+  "evaluation_last_target_date": "2026-12-02",
+  "stride_days": 7,
+  "horizon_days": 14,
+  "windows": 12,
+  "top40_source": "same official CSV and same tactical filter",
+  "all_official_source": "same official CSV and same tactical filter",
+  "user_production_data_modified": false
+}
